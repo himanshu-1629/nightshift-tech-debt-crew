@@ -1,0 +1,662 @@
+{
+  "startedAt": "2026-12-22T09:20:09.857Z",
+  "lastUpdatedAt": "2026-12-22T15:34:02.947Z",
+  "baseBranch": "main",
+  "inProgress": null,
+  "fixed": [
+    {
+      "issueKey": "AaKcy9yeXg_YN7gobX0z",
+      "relPath": "backend/src/controllers/marketController.ts",
+      "branch": "nightshift/fix-aakcy9yexg_yn7gobx0z",
+      "pushed": true,
+      "files": [
+        "backend/src/controllers/marketController.ts"
+      ],
+      "message": "Prefer `Number.parseInt` over `parseInt`.",
+      "timestamp": "2026-12-22T09:21:15.865Z"
+    },
+    {
+      "issueKey": "AaKcy9zjXg_YN7gobX1J",
+      "relPath": "frontend/src/components/modules/TalentAtlasModule.tsx",
+      "branch": "nightshift/fix-aakcy9zjxg_yn7gobx1j",
+      "pushed": true,
+      "files": [
+        "frontend/src/components/modules/TalentAtlasModule.tsx"
+      ],
+      "message": "Avoid non-native interactive elements. If using native HTML is not possible, add an appropriate role and support for tabbing, mouse, keyboard, and touch inputs to an interactive content element.",
+      "timestamp": "2026-12-22T09:27:56.296Z"
+    },
+    {
+      "issueKey": "AaKcy90cXg_YN7gobX1m",
+      "relPath": "frontend/src/components/modules/WhatIfModule.tsx",
+      "branch": "nightshift/fix-aakcy90cxg_yn7gobx1m",
+      "pushed": true,
+      "files": [
+        "frontend/src/components/modules/WhatIfModule.tsx"
+      ],
+      "message": "A form label must be associated with a control.",
+      "timestamp": "2026-12-22T09:47:53.274Z"
+    },
+    {
+      "issueKey": "AaKcy90fXg_YN7gobX1p",
+      "relPath": "frontend/src/components/modules/AptitudeModule.tsx",
+      "branch": "nightshift/fix-aakcy90fxg_yn7gobx1p",
+      "pushed": true,
+      "files": [
+        "frontend/src/components/modules/AptitudeModule.tsx"
+      ],
+      "message": "Comments inside children section of tag should be placed inside braces",
+      "timestamp": "2026-12-22T10:05:40.658Z"
+    },
+    {
+      "issueKey": "AaKcy90YXg_YN7gobX1h",
+      "relPath": "frontend/src/components/modules/DiscoveryModule.tsx",
+      "branch": "nightshift/fix-aakcy90yxg_yn7gobx1h",
+      "pushed": true,
+      "files": [
+        "frontend/src/components/modules/DiscoveryModule.tsx"
+      ],
+      "message": "Comments inside children section of tag should be placed inside braces",
+      "timestamp": "2026-12-22T10:12:07.743Z"
+    },
+    {
+      "issueKey": "AaKcy9zpXg_YN7gobX1M",
+      "relPath": "frontend/src/components/modules/DecisionArchitecturePipeline.tsx",
+      "branch": "nightshift/fix-aakcy9zpxg_yn7gobx1m",
+      "pushed": true,
+      "files": [
+        "frontend/src/components/modules/DecisionArchitecturePipeline.tsx"
+      ],
+      "message": "Avoid non-native interactive elements. If using native HTML is not possible, add an appropriate role and support for tabbing, mouse, keyboard, and touch inputs to an interactive content element.",
+      "timestamp": "2026-12-22T10:17:49.544Z"
+    },
+    {
+      "issueKey": "AaKcy90RXg_YN7gobX1a",
+      "relPath": "frontend/src/components/modules/OnboardingModule.tsx",
+      "branch": "nightshift/fix-aakcy90rxg_yn7gobx1a",
+      "pushed": true,
+      "files": [
+        "frontend/src/components/modules/OnboardingModule.tsx"
+      ],
+      "message": "Avoid non-native interactive elements. If using native HTML is not possible, add an appropriate role and support for tabbing, mouse, keyboard, and touch inputs to an interactive content element.",
+      "timestamp": "2026-12-22T10:23:20.512Z"
+    },
+    {
+      "issueKey": "AaKcy9zjXg_YN7gobX1K",
+      "relPath": "frontend/src/components/modules/TalentAtlasModule.tsx",
+      "branch": "nightshift/fix-aakcy9zjxg_yn7gobx1k",
+      "pushed": true,
+      "files": [
+        "frontend/src/components/modules/TalentAtlasModule.tsx"
+      ],
+      "message": "Avoid non-native interactive elements. If using native HTML is not possible, add an appropriate role and support for tabbing, mouse, keyboard, and touch inputs to an interactive content element.",
+      "timestamp": "2026-12-22T10:40:03.611Z"
+    },
+    {
+      "issueKey": "AaKcy9zjXg_YN7gobX1L",
+      "relPath": "frontend/src/components/modules/TalentAtlasModule.tsx",
+      "branch": "nightshift/fix-aakcy9zjxg_yn7gobx1l",
+      "pushed": true,
+      "files": [
+        "frontend/src/components/modules/TalentAtlasModule.tsx"
+      ],
+      "message": "Avoid non-native interactive elements. If using native HTML is not possible, add an appropriate role and support for tabbing, mouse, keyboard, and touch inputs to an interactive content element.",
+      "timestamp": "2026-12-22T10:45:34.366Z"
+    },
+    {
+      "issueKey": "AaKcy90jXg_YN7gobX1r",
+      "relPath": "frontend/src/components/portal/ParentInvitePortal.tsx",
+      "branch": "nightshift/fix-aakcy90jxg_yn7gobx1r",
+      "pushed": true,
+      "files": [
+        "frontend/src/components/portal/ParentInvitePortal.tsx"
+      ],
+      "message": "Avoid non-native interactive elements. If using native HTML is not possible, add an appropriate role and support for tabbing, mouse, keyboard, and touch inputs to an interactive content element.",
+      "timestamp": "2026-12-22T11:43:00.600Z"
+    },
+    {
+      "issueKey": "AaKcy90jXg_YN7gobX1s",
+      "relPath": "frontend/src/components/portal/ParentInvitePortal.tsx",
+      "branch": "nightshift/fix-aakcy90jxg_yn7gobx1s",
+      "pushed": true,
+      "files": [
+        "frontend/src/components/portal/ParentInvitePortal.tsx"
+      ],
+      "message": "A form label must be associated with a control.",
+      "timestamp": "2026-12-22T11:48:25.623Z"
+    },
+    {
+      "issueKey": "AaKcy90jXg_YN7gobX1t",
+      "relPath": "frontend/src/components/portal/ParentInvitePortal.tsx",
+      "branch": "nightshift/fix-aakcy90jxg_yn7gobx1t",
+      "pushed": true,
+      "files": [
+        "frontend/src/components/portal/ParentInvitePortal.tsx"
+      ],
+      "message": "A form label must be associated with a control.",
+      "timestamp": "2026-12-22T11:56:30.486Z"
+    },
+    {
+      "issueKey": "AaKcy90zXg_YN7gobX18",
+      "relPath": "frontend/src/components/AssessmentGateModal.tsx",
+      "branch": "nightshift/fix-aakcy90zxg_yn7gobx18",
+      "pushed": true,
+      "files": [
+        "frontend/src/components/AssessmentGateModal.tsx"
+      ],
+      "message": "Avoid non-native interactive elements. If using native HTML is not possible, add an appropriate role and support for tabbing, mouse, keyboard, and touch inputs to an interactive content element.",
+      "timestamp": "2026-12-22T12:03:25.836Z"
+    },
+    {
+      "issueKey": "AaKcy90zXg_YN7gobX19",
+      "relPath": "frontend/src/components/AssessmentGateModal.tsx",
+      "branch": "nightshift/fix-aakcy90zxg_yn7gobx19",
+      "pushed": true,
+      "files": [
+        "frontend/src/components/AssessmentGateModal.tsx"
+      ],
+      "message": "Avoid non-native interactive elements. If using native HTML is not possible, add an appropriate role and support for tabbing, mouse, keyboard, and touch inputs to an interactive content element.",
+      "timestamp": "2026-12-22T12:11:02.751Z"
+    },
+    {
+      "issueKey": "AaKcy90wXg_YN7gobX17",
+      "relPath": "frontend/src/components/SubNavStepper.tsx",
+      "branch": "nightshift/fix-aakcy90wxg_yn7gobx17",
+      "pushed": true,
+      "files": [
+        "frontend/src/components/SubNavStepper.tsx"
+      ],
+      "message": "Avoid non-native interactive elements. If using native HTML is not possible, add an appropriate role and support for tabbing, mouse, keyboard, and touch inputs to an interactive content element.",
+      "timestamp": "2026-12-22T12:17:00.070Z"
+    },
+    {
+      "issueKey": "AaKcy90qXg_YN7gobX10",
+      "relPath": "frontend/src/components/CognitiveCoreVisualizer.tsx",
+      "branch": "nightshift/fix-aakcy90qxg_yn7gobx10",
+      "pushed": true,
+      "files": [
+        "frontend/src/components/CognitiveCoreVisualizer.tsx"
+      ],
+      "message": "Avoid non-native interactive elements. If using native HTML is not possible, add an appropriate role and support for tabbing, mouse, keyboard, and touch inputs to an interactive content element.",
+      "timestamp": "2026-12-22T12:22:30.354Z"
+    },
+    {
+      "issueKey": "AaKcy90mXg_YN7gobX1w",
+      "relPath": "frontend/src/components/RefractionSpectrumInteractive.tsx",
+      "branch": "nightshift/fix-aakcy90mxg_yn7gobx1w",
+      "pushed": true,
+      "files": [
+        "frontend/src/components/RefractionSpectrumInteractive.tsx"
+      ],
+      "message": "Avoid non-native interactive elements. If using native HTML is not possible, add an appropriate role and support for tabbing, mouse, keyboard, and touch inputs to an interactive content element.",
+      "timestamp": "2026-12-22T12:27:59.936Z"
+    },
+    {
+      "issueKey": "AaKcy90sXg_YN7gobX12",
+      "relPath": "frontend/src/components/SessionResumeHud.tsx",
+      "branch": "nightshift/fix-aakcy90sxg_yn7gobx12",
+      "pushed": true,
+      "files": [
+        "frontend/src/components/SessionResumeHud.tsx"
+      ],
+      "message": "Avoid non-native interactive elements. If using native HTML is not possible, add an appropriate role and support for tabbing, mouse, keyboard, and touch inputs to an interactive content element.",
+      "timestamp": "2026-12-22T12:39:14.267Z"
+    },
+    {
+      "issueKey": "AaKcy90sXg_YN7gobX13",
+      "relPath": "frontend/src/components/SessionResumeHud.tsx",
+      "branch": "nightshift/fix-aakcy90sxg_yn7gobx13",
+      "pushed": true,
+      "files": [
+        "frontend/src/components/SessionResumeHud.tsx"
+      ],
+      "message": "Avoid non-native interactive elements. If using native HTML is not possible, add an appropriate role and support for tabbing, mouse, keyboard, and touch inputs to an interactive content element.",
+      "timestamp": "2026-12-22T12:44:53.721Z"
+    },
+    {
+      "issueKey": "AaKcy90sXg_YN7gobX14",
+      "relPath": "frontend/src/components/SessionResumeHud.tsx",
+      "branch": "nightshift/fix-aakcy90sxg_yn7gobx14",
+      "pushed": true,
+      "files": [
+        "frontend/src/components/SessionResumeHud.tsx"
+      ],
+      "message": "Avoid non-native interactive elements. If using native HTML is not possible, add an appropriate role and support for tabbing, mouse, keyboard, and touch inputs to an interactive content element.",
+      "timestamp": "2026-12-22T12:50:16.091Z"
+    },
+    {
+      "issueKey": "AaKcy90sXg_YN7gobX15",
+      "relPath": "frontend/src/components/SessionResumeHud.tsx",
+      "branch": "nightshift/fix-aakcy90sxg_yn7gobx15",
+      "pushed": true,
+      "files": [
+        "frontend/src/components/SessionResumeHud.tsx"
+      ],
+      "message": "Avoid non-native interactive elements. If using native HTML is not possible, add an appropriate role and support for tabbing, mouse, keyboard, and touch inputs to an interactive content element.",
+      "timestamp": "2026-12-22T12:55:58.715Z"
+    },
+    {
+      "issueKey": "AaKcy90vXg_YN7gobX16",
+      "relPath": "frontend/src/components/Header.tsx",
+      "branch": "nightshift/fix-aakcy90vxg_yn7gobx16",
+      "pushed": true,
+      "files": [
+        "frontend/src/components/Header.tsx"
+      ],
+      "message": "Avoid non-native interactive elements. If using native HTML is not possible, add an appropriate role and support for tabbing, mouse, keyboard, and touch inputs to an interactive content element.",
+      "timestamp": "2026-12-22T13:12:22.358Z"
+    },
+    {
+      "issueKey": "AaKcy90OXg_YN7gobX1N",
+      "relPath": "frontend/src/components/modules/ParentModule.tsx",
+      "branch": "nightshift/fix-aakcy90oxg_yn7gobx1n",
+      "pushed": true,
+      "files": [
+        "frontend/src/components/modules/ParentModule.tsx"
+      ],
+      "message": "A form label must be associated with a control.",
+      "timestamp": "2026-12-22T13:33:41.754Z"
+    },
+    {
+      "issueKey": "AaKcy90OXg_YN7gobX1O",
+      "relPath": "frontend/src/components/modules/ParentModule.tsx",
+      "branch": "nightshift/fix-aakcy90oxg_yn7gobx1o",
+      "pushed": true,
+      "files": [
+        "frontend/src/components/modules/ParentModule.tsx"
+      ],
+      "message": "A form label must be associated with a control.",
+      "timestamp": "2026-12-22T13:39:17.036Z"
+    },
+    {
+      "issueKey": "AaKcy90OXg_YN7gobX1P",
+      "relPath": "frontend/src/components/modules/ParentModule.tsx",
+      "branch": "nightshift/fix-aakcy90oxg_yn7gobx1p",
+      "pushed": true,
+      "files": [
+        "frontend/src/components/modules/ParentModule.tsx"
+      ],
+      "message": "A form label must be associated with a control.",
+      "timestamp": "2026-12-22T13:45:01.801Z"
+    },
+    {
+      "issueKey": "AaKcy90OXg_YN7gobX1Q",
+      "relPath": "frontend/src/components/modules/ParentModule.tsx",
+      "branch": "nightshift/fix-aakcy90oxg_yn7gobx1q",
+      "pushed": true,
+      "files": [
+        "frontend/src/components/modules/ParentModule.tsx"
+      ],
+      "message": "A form label must be associated with a control.",
+      "timestamp": "2026-12-22T13:50:32.706Z"
+    },
+    {
+      "issueKey": "AaKcy90OXg_YN7gobX1R",
+      "relPath": "frontend/src/components/modules/ParentModule.tsx",
+      "branch": "nightshift/fix-aakcy90oxg_yn7gobx1r",
+      "pushed": true,
+      "files": [
+        "frontend/src/components/modules/ParentModule.tsx"
+      ],
+      "message": "A form label must be associated with a control.",
+      "timestamp": "2026-12-22T13:56:41.194Z"
+    },
+    {
+      "issueKey": "AaKcy90OXg_YN7gobX1S",
+      "relPath": "frontend/src/components/modules/ParentModule.tsx",
+      "branch": "nightshift/fix-aakcy90oxg_yn7gobx1s",
+      "pushed": true,
+      "files": [
+        "frontend/src/components/modules/ParentModule.tsx"
+      ],
+      "message": "A form label must be associated with a control.",
+      "timestamp": "2026-12-22T14:04:37.019Z"
+    },
+    {
+      "issueKey": "AaKcy90OXg_YN7gobX1T",
+      "relPath": "frontend/src/components/modules/ParentModule.tsx",
+      "branch": "nightshift/fix-aakcy90oxg_yn7gobx1t",
+      "pushed": true,
+      "files": [
+        "frontend/src/components/modules/ParentModule.tsx"
+      ],
+      "message": "A form label must be associated with a control.",
+      "timestamp": "2026-12-22T14:11:12.886Z"
+    },
+    {
+      "issueKey": "AaKcy90OXg_YN7gobX1U",
+      "relPath": "frontend/src/components/modules/ParentModule.tsx",
+      "branch": "nightshift/fix-aakcy90oxg_yn7gobx1u",
+      "pushed": true,
+      "files": [
+        "frontend/src/components/modules/ParentModule.tsx"
+      ],
+      "message": "A form label must be associated with a control.",
+      "timestamp": "2026-12-22T14:17:01.156Z"
+    },
+    {
+      "issueKey": "AaKcy90TXg_YN7gobX1f",
+      "relPath": "frontend/src/components/modules/CareerTwinModule.tsx",
+      "branch": "nightshift/fix-aakcy90txg_yn7gobx1f",
+      "pushed": true,
+      "files": [
+        "frontend/src/components/modules/CareerTwinModule.tsx"
+      ],
+      "message": "Avoid non-native interactive elements. If using native HTML is not possible, add an appropriate role and support for tabbing, mouse, keyboard, and touch inputs to an interactive content element.",
+      "timestamp": "2026-12-22T14:24:25.062Z"
+    },
+    {
+      "issueKey": "AaKcy90cXg_YN7gobX1i",
+      "relPath": "frontend/src/components/modules/WhatIfModule.tsx",
+      "branch": "nightshift/fix-aakcy90cxg_yn7gobx1i",
+      "pushed": true,
+      "files": [
+        "frontend/src/components/modules/WhatIfModule.tsx"
+      ],
+      "message": "A form label must be associated with a control.",
+      "timestamp": "2026-12-22T14:30:04.009Z"
+    },
+    {
+      "issueKey": "AaKcy90cXg_YN7gobX1j",
+      "relPath": "frontend/src/components/modules/WhatIfModule.tsx",
+      "branch": "nightshift/fix-aakcy90cxg_yn7gobx1j",
+      "pushed": true,
+      "files": [
+        "frontend/src/components/modules/WhatIfModule.tsx"
+      ],
+      "message": "A form label must be associated with a control.",
+      "timestamp": "2026-12-22T14:37:41.703Z"
+    },
+    {
+      "issueKey": "AaKcy90cXg_YN7gobX1k",
+      "relPath": "frontend/src/components/modules/WhatIfModule.tsx",
+      "branch": "nightshift/fix-aakcy90cxg_yn7gobx1k",
+      "pushed": true,
+      "files": [
+        "frontend/src/components/modules/WhatIfModule.tsx"
+      ],
+      "message": "A form label must be associated with a control.",
+      "timestamp": "2026-12-22T14:46:50.189Z"
+    },
+    {
+      "issueKey": "AaKcy90cXg_YN7gobX1l",
+      "relPath": "frontend/src/components/modules/WhatIfModule.tsx",
+      "branch": "nightshift/fix-aakcy90cxg_yn7gobx1l",
+      "pushed": true,
+      "files": [
+        "frontend/src/components/modules/WhatIfModule.tsx"
+      ],
+      "message": "A form label must be associated with a control.",
+      "timestamp": "2026-12-22T14:55:04.547Z"
+    },
+    {
+      "issueKey": "AaKcy90lXg_YN7gobX1u",
+      "relPath": "frontend/src/components/DualPlaneConstraintVisualizer.tsx",
+      "branch": "nightshift/fix-aakcy90lxg_yn7gobx1u",
+      "pushed": true,
+      "files": [
+        "frontend/src/components/DualPlaneConstraintVisualizer.tsx"
+      ],
+      "message": "A form label must be associated with a control.",
+      "timestamp": "2026-12-22T15:01:37.560Z"
+    },
+    {
+      "issueKey": "AaKcy90lXg_YN7gobX1v",
+      "relPath": "frontend/src/components/DualPlaneConstraintVisualizer.tsx",
+      "branch": "nightshift/fix-aakcy90lxg_yn7gobx1v",
+      "pushed": true,
+      "files": [
+        "frontend/src/components/DualPlaneConstraintVisualizer.tsx"
+      ],
+      "message": "A form label must be associated with a control.",
+      "timestamp": "2026-12-22T15:08:04.555Z"
+    },
+    {
+      "issueKey": "AaKcy90oXg_YN7gobX1x",
+      "relPath": "frontend/src/components/TrajectoryBifurcationInteractive.tsx",
+      "branch": "nightshift/fix-aakcy90oxg_yn7gobx1x",
+      "pushed": true,
+      "files": [
+        "frontend/src/components/TrajectoryBifurcationInteractive.tsx"
+      ],
+      "message": "A form label must be associated with a control.",
+      "timestamp": "2026-12-22T15:14:22.850Z"
+    },
+    {
+      "issueKey": "AaKcy90oXg_YN7gobX1z",
+      "relPath": "frontend/src/components/TrajectoryBifurcationInteractive.tsx",
+      "branch": "nightshift/fix-aakcy90oxg_yn7gobx1z",
+      "pushed": true,
+      "files": [
+        "frontend/src/components/TrajectoryBifurcationInteractive.tsx"
+      ],
+      "message": "A form label must be associated with a control.",
+      "timestamp": "2026-12-22T15:28:55.880Z"
+    }
+  ],
+  "crashRecovered": [
+    {
+      "issueKey": "AaKcy9yeXg_YN7gobX0y",
+      "relPath": "backend/src/controllers/marketController.ts",
+      "branch": "nightshift/fix-aakcy9yexg_yn7gobx0y",
+      "pushed": true,
+      "files": [
+        "backend/src/controllers/marketController.ts"
+      ],
+      "message": "Prefer `Number.parseInt` over `parseInt`.",
+      "timestamp": "2026-12-22T09:26:31.891Z"
+    },
+    {
+      "issueKey": "AaKcy90jXg_YN7gobX1q",
+      "relPath": "frontend/src/components/portal/ParentInvitePortal.tsx",
+      "branch": "nightshift/fix-aakcy90jxg_yn7gobx1q",
+      "pushed": true,
+      "files": [
+        "frontend/src/components/portal/ParentInvitePortal.tsx"
+      ],
+      "message": "Promises must be awaited, end with a call to .catch, end with a call to .then with a rejection handler or be explicitly marked as ignored with the `void` operator.",
+      "timestamp": "2026-12-22T11:37:02.394Z"
+    }
+  ],
+  "failed": [
+    {
+      "issueKey": "AaKcy9zaXg_YN7gobX1I",
+      "relPath": "frontend/src/components/modules/RoadmapModule.tsx",
+      "reason": "Command failed: tirion --prompt Fix SonarQube issue AaKcy9zaXg_YN7gobX1I in frontend/src/components/modules/RoadmapModule.tsx around line 1646: Avoid non-native interactive elements. If using native HTML is not possible, add an appropriate role and support for tabbing, mouse, keyboard, and touch inp",
+      "timestamp": "2026-12-22T09:42:11.919Z"
+    },
+    {
+      "issueKey": "AaKcy90cXg_YN7gobX1n",
+      "relPath": "frontend/src/components/modules/WhatIfModule.tsx",
+      "reason": "Command failed: tirion --prompt Fix SonarQube issue AaKcy90cXg_YN7gobX1n in frontend/src/components/modules/WhatIfModule.tsx around line 778: Avoid non-native interactive elements. If using native HTML is not possible, add an appropriate role and support for tabbing, mouse, keyboard, and touch input",
+      "timestamp": "2026-12-22T09:53:34.805Z"
+    },
+    {
+      "issueKey": "AaKcy9zRXg_YN7gobX1F",
+      "relPath": "frontend/src/components/modules/RecommendationsModule.tsx",
+      "reason": "Command failed: npx --no-install oxlint src/components/modules/RecommendationsModule.tsx",
+      "timestamp": "2026-12-22T09:59:27.936Z"
+    },
+    {
+      "issueKey": "AaKcy90fXg_YN7gobX1o",
+      "relPath": "frontend/src/components/modules/AptitudeModule.tsx",
+      "reason": "Command failed: tirion --prompt Fix SonarQube issue AaKcy90fXg_YN7gobX1o in frontend/src/components/modules/AptitudeModule.tsx around line 107: Prefer `Number.parseInt` over `parseInt`.. Make the smallest clean fix only in frontend/src/components/modules/AptitudeModule.tsx. Do not touch .env, auth, ",
+      "timestamp": "2026-12-22T10:29:10.503Z"
+    },
+    {
+      "issueKey": "AaKcy90YXg_YN7gobX1g",
+      "relPath": "frontend/src/components/modules/DiscoveryModule.tsx",
+      "reason": "Command failed: tirion --prompt Fix SonarQube issue AaKcy90YXg_YN7gobX1g in frontend/src/components/modules/DiscoveryModule.tsx around line 139: Prefer `Number.parseInt` over `parseInt`.. Make the smallest clean fix only in frontend/src/components/modules/DiscoveryModule.tsx. Do not touch .env, auth",
+      "timestamp": "2026-12-22T10:34:24.428Z"
+    },
+    {
+      "issueKey": "AaKcy90sXg_YN7gobX11",
+      "relPath": "frontend/src/components/SessionResumeHud.tsx",
+      "reason": "Command failed: tirion --prompt Fix SonarQube issue AaKcy90sXg_YN7gobX11 in frontend/src/components/SessionResumeHud.tsx around line 179: Avoid non-native interactive elements. If using native HTML is not possible, add an appropriate role and support for tabbing, mouse, keyboard, and touch inputs to",
+      "timestamp": "2026-12-22T12:33:49.463Z"
+    },
+    {
+      "issueKey": "AaKcy9zRXg_YN7gobX1G",
+      "relPath": "frontend/src/components/modules/RecommendationsModule.tsx",
+      "reason": "Command failed: npx --no-install oxlint src/components/modules/RecommendationsModule.tsx",
+      "timestamp": "2026-12-22T13:01:19.819Z"
+    },
+    {
+      "issueKey": "AaKcy9zRXg_YN7gobX1H",
+      "relPath": "frontend/src/components/modules/RecommendationsModule.tsx",
+      "reason": "Command failed: tirion --prompt Fix SonarQube issue AaKcy9zRXg_YN7gobX1H in frontend/src/components/modules/RecommendationsModule.tsx around line 633: Avoid non-native interactive elements. If using native HTML is not possible, add an appropriate role and support for tabbing, mouse, keyboard, and to",
+      "timestamp": "2026-12-22T13:07:03.579Z"
+    },
+    {
+      "issueKey": "AaKcy9zJXg_YN7gobX1B",
+      "relPath": "backend/src/engine/scoringEngine.ts",
+      "reason": "Command failed: tirion --prompt Fix SonarQube issue AaKcy9zJXg_YN7gobX1B in backend/src/engine/scoringEngine.ts around line 273: Prefer `Number.isNaN` over `isNaN`.. Make the smallest clean fix only in backend/src/engine/scoringEngine.ts. Do not touch .env, auth, security, or config files. Do not co",
+      "timestamp": "2026-12-22T13:19:45.592Z"
+    },
+    {
+      "issueKey": "AaKcy9zEXg_YN7gobX07",
+      "relPath": "backend/src/validators/parentValidators.ts",
+      "reason": "Command failed: tirion --prompt Fix SonarQube issue AaKcy9zEXg_YN7gobX07 in backend/src/validators/parentValidators.ts around line 36: Simplify this regular expression to reduce its runtime, as it has super-linear performance due to backtracking.. Make the smallest clean fix only in backend/src/vali",
+      "timestamp": "2026-12-22T13:27:43.593Z"
+    },
+    {
+      "issueKey": "AaKcy90oXg_YN7gobX1y",
+      "relPath": "frontend/src/components/TrajectoryBifurcationInteractive.tsx",
+      "reason": "Command failed: tirion --prompt Fix SonarQube issue AaKcy90oXg_YN7gobX1y in frontend/src/components/TrajectoryBifurcationInteractive.tsx around line 88: A form label must be associated with a control.. Make the smallest clean fix only in frontend/src/components/TrajectoryBifurcationInteractive.tsx. ",
+      "timestamp": "2026-12-22T15:20:50.949Z"
+    },
+    {
+      "issueKey": "AaKcy90RXg_YN7gobX1W",
+      "relPath": "frontend/src/components/modules/OnboardingModule.tsx",
+      "reason": "Command failed: tirion --prompt Fix SonarQube issue AaKcy90RXg_YN7gobX1W in frontend/src/components/modules/OnboardingModule.tsx around line 200: A form label must be associated with a control.. Make the smallest clean fix only in frontend/src/components/modules/OnboardingModule.tsx. Do not touch .e",
+      "timestamp": "2026-12-22T15:34:02.898Z"
+    }
+  ],
+  "skipped": [
+    {
+      "key": "AaKcy9yiXg_YN7gobX00",
+      "relPath": "backend/src/controllers/parentController.ts",
+      "reason": "Security issue (VULNERABILITY) left for human review"
+    },
+    {
+      "key": "AaKcy90OXg_YN7gobX1V",
+      "relPath": "frontend/src/components/modules/ParentModule.tsx",
+      "reason": "Security issue (VULNERABILITY) left for human review"
+    },
+    {
+      "key": "AaKcy9zAXg_YN7gobX03",
+      "relPath": "backend/src/middleware/auth.ts",
+      "reason": "Security issue (VULNERABILITY) left for human review"
+    },
+    {
+      "key": "AaKcy9ylXg_YN7gobX01",
+      "relPath": "backend/src/controllers/skillsRoadmapController.ts",
+      "reason": "Security issue (VULNERABILITY) left for human review"
+    },
+    {
+      "key": "AaKcy9ylXg_YN7gobX02",
+      "relPath": "backend/src/controllers/skillsRoadmapController.ts",
+      "reason": "Security issue (VULNERABILITY) left for human review"
+    },
+    {
+      "key": "AaKcy904Xg_YN7gobX2D",
+      "relPath": "frontend/src/utils/sessionManager.ts",
+      "reason": "Security issue (VULNERABILITY) left for human review"
+    },
+    {
+      "key": "AaKcy904Xg_YN7gobX2C",
+      "relPath": "frontend/src/utils/sessionManager.ts",
+      "reason": "Security issue (VULNERABILITY) left for human review"
+    },
+    {
+      "key": "AaKcy908Xg_YN7gobX2E",
+      "relPath": "frontend/src/services/api.ts",
+      "reason": "Security issue (VULNERABILITY) left for human review"
+    },
+    {
+      "key": "AaKcy901Xg_YN7gobX1-",
+      "relPath": "frontend/src/components/auth/AuthModal.tsx",
+      "reason": "Sensitive/config path blocked: frontend/src/components/auth/AuthModal.tsx"
+    },
+    {
+      "key": "AaKcy901Xg_YN7gobX1_",
+      "relPath": "frontend/src/components/auth/AuthModal.tsx",
+      "reason": "Sensitive/config path blocked: frontend/src/components/auth/AuthModal.tsx"
+    },
+    {
+      "key": "AaKcy901Xg_YN7gobX2A",
+      "relPath": "frontend/src/components/auth/AuthModal.tsx",
+      "reason": "Sensitive/config path blocked: frontend/src/components/auth/AuthModal.tsx"
+    },
+    {
+      "key": "AaKcy901Xg_YN7gobX2B",
+      "relPath": "frontend/src/components/auth/AuthModal.tsx",
+      "reason": "Sensitive/config path blocked: frontend/src/components/auth/AuthModal.tsx"
+    },
+    {
+      "key": "AaKcy9yYXg_YN7gobX0x",
+      "relPath": "backend/src/controllers/careerController.ts",
+      "reason": "Security issue (VULNERABILITY) left for human review"
+    },
+    {
+      "key": "AaKcy9yYXg_YN7gobX0v",
+      "relPath": "backend/src/controllers/careerController.ts",
+      "reason": "Security issue (VULNERABILITY) left for human review"
+    },
+    {
+      "key": "AaKcy9yYXg_YN7gobX0w",
+      "relPath": "backend/src/controllers/careerController.ts",
+      "reason": "Security issue (VULNERABILITY) left for human review"
+    },
+    {
+      "key": "AaKcy9zLXg_YN7gobX1E",
+      "relPath": "backend/scripts/sync_market_data.py",
+      "reason": "Security issue (VULNERABILITY) left for human review"
+    },
+    {
+      "key": "AaKcy9zLXg_YN7gobX1D",
+      "relPath": "backend/scripts/sync_market_data.py",
+      "reason": "Security issue (VULNERABILITY) left for human review"
+    },
+    {
+      "key": "AaKcy9zLXg_YN7gobX1C",
+      "relPath": "backend/scripts/sync_market_data.py",
+      "reason": "Security issue (VULNERABILITY) left for human review"
+    },
+    {
+      "key": "AaKcy9zFXg_YN7gobX08",
+      "relPath": "backend/src/app.ts",
+      "reason": "Security issue (VULNERABILITY) left for human review"
+    },
+    {
+      "key": "AaKcy9zFXg_YN7gobX09",
+      "relPath": "backend/src/app.ts",
+      "reason": "Security issue (VULNERABILITY) left for human review"
+    },
+    {
+      "key": "AaKcy9zBXg_YN7gobX04",
+      "relPath": "backend/src/middleware/errorHandler.ts",
+      "reason": "Security issue (VULNERABILITY) left for human review"
+    },
+    {
+      "key": "AaKcy9zDXg_YN7gobX06",
+      "relPath": "backend/src/validators/authValidators.ts",
+      "reason": "Sensitive/config path blocked: backend/src/validators/authValidators.ts"
+    },
+    {
+      "key": "AaKcy9zGXg_YN7gobX0_",
+      "relPath": "backend/src/config/db.ts",
+      "reason": "Security issue (CODE_SMELL) left for human review"
+    },
+    {
+      "key": "AaKcy9zGXg_YN7gobX1A",
+      "relPath": "backend/src/config/db.ts",
+      "reason": "Security issue (CODE_SMELL) left for human review"
+    },
+    {
+      "key": "AaKcy9zGXg_YN7gobX0-",
+      "relPath": "backend/src/config/db.ts",
+      "reason": "Security issue (VULNERABILITY) left for human review"
+    }
+  ]
+}

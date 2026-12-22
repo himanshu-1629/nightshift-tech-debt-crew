@@ -1,0 +1,979 @@
+[2026-12-22T09:20:09.856Z] === Tech Debt Night Crew Started ===
+[2026-12-22T09:20:09.884Z] Stage 1 (Scanner): Fetching open issues from SonarQube Cloud for himanshu-1629_ALIGNX...
+[2026-12-22T09:20:11.758Z] Stage 1 (Scanner): Fetched 91 open issues (total reported: 91).
+[2026-12-22T09:20:11.759Z] Stage 2 (Gatekeeper): Evaluating 91 issues...
+[2026-12-22T09:20:11.759Z] [GATEKEEPER] SKIP AaKcy9yiXg_YN7gobX00 -> Security issue (VULNERABILITY) left for human review
+[2026-12-22T09:20:11.760Z] [GATEKEEPER] SKIP AaKcy90OXg_YN7gobX1V -> Security issue (VULNERABILITY) left for human review
+[2026-12-22T09:20:11.760Z] [GATEKEEPER] SAFE AaKcy9yeXg_YN7gobX0y -> backend/src/controllers/marketController.ts:520
+[2026-12-22T09:20:11.761Z] [GATEKEEPER] SAFE AaKcy9yeXg_YN7gobX0z -> backend/src/controllers/marketController.ts:521
+[2026-12-22T09:20:11.761Z] [GATEKEEPER] SKIP AaKcy9zAXg_YN7gobX03 -> Security issue (VULNERABILITY) left for human review
+[2026-12-22T09:20:11.761Z] [GATEKEEPER] SAFE AaKcy9zjXg_YN7gobX1J -> frontend/src/components/modules/TalentAtlasModule.tsx:928
+[2026-12-22T09:20:11.761Z] [GATEKEEPER] SKIP AaKcy9ylXg_YN7gobX01 -> Security issue (VULNERABILITY) left for human review
+[2026-12-22T09:20:11.761Z] [GATEKEEPER] SKIP AaKcy9ylXg_YN7gobX02 -> Security issue (VULNERABILITY) left for human review
+[2026-12-22T09:20:11.761Z] [GATEKEEPER] SAFE AaKcy9zaXg_YN7gobX1I -> frontend/src/components/modules/RoadmapModule.tsx:1646
+[2026-12-22T09:20:11.761Z] [GATEKEEPER] SAFE AaKcy90cXg_YN7gobX1m -> frontend/src/components/modules/WhatIfModule.tsx:600
+[2026-12-22T09:20:11.761Z] [GATEKEEPER] SAFE AaKcy90cXg_YN7gobX1n -> frontend/src/components/modules/WhatIfModule.tsx:778
+[2026-12-22T09:20:11.761Z] [GATEKEEPER] SAFE AaKcy9zRXg_YN7gobX1F -> frontend/src/components/modules/RecommendationsModule.tsx:301
+[2026-12-22T09:20:11.762Z] [GATEKEEPER] SAFE AaKcy90fXg_YN7gobX1p -> frontend/src/components/modules/AptitudeModule.tsx:396
+[2026-12-22T09:20:11.762Z] [GATEKEEPER] SAFE AaKcy90YXg_YN7gobX1h -> frontend/src/components/modules/DiscoveryModule.tsx:849
+[2026-12-22T09:20:11.762Z] [GATEKEEPER] SAFE AaKcy9zpXg_YN7gobX1M -> frontend/src/components/modules/DecisionArchitecturePipeline.tsx:504
+[2026-12-22T09:20:11.762Z] [GATEKEEPER] SAFE AaKcy90RXg_YN7gobX1a -> frontend/src/components/modules/OnboardingModule.tsx:274
+[2026-12-22T09:20:11.762Z] [GATEKEEPER] SKIP AaKcy904Xg_YN7gobX2D -> Security issue (VULNERABILITY) left for human review
+[2026-12-22T09:20:11.762Z] [GATEKEEPER] SKIP AaKcy904Xg_YN7gobX2C -> Security issue (VULNERABILITY) left for human review
+[2026-12-22T09:20:11.762Z] [GATEKEEPER] SAFE AaKcy90fXg_YN7gobX1o -> frontend/src/components/modules/AptitudeModule.tsx:107
+[2026-12-22T09:20:11.762Z] [GATEKEEPER] SAFE AaKcy90YXg_YN7gobX1g -> frontend/src/components/modules/DiscoveryModule.tsx:139
+[2026-12-22T09:20:11.762Z] [GATEKEEPER] SAFE AaKcy9zjXg_YN7gobX1K -> frontend/src/components/modules/TalentAtlasModule.tsx:2064
+[2026-12-22T09:20:11.762Z] [GATEKEEPER] SAFE AaKcy9zjXg_YN7gobX1L -> frontend/src/components/modules/TalentAtlasModule.tsx:2078
+[2026-12-22T09:20:11.762Z] [GATEKEEPER] SAFE AaKcy90jXg_YN7gobX1q -> frontend/src/components/portal/ParentInvitePortal.tsx:143
+[2026-12-22T09:20:11.762Z] [GATEKEEPER] SAFE AaKcy90jXg_YN7gobX1r -> frontend/src/components/portal/ParentInvitePortal.tsx:638
+[2026-12-22T09:20:11.762Z] [GATEKEEPER] SAFE AaKcy90jXg_YN7gobX1s -> frontend/src/components/portal/ParentInvitePortal.tsx:661
+[2026-12-22T09:20:11.762Z] [GATEKEEPER] SAFE AaKcy90jXg_YN7gobX1t -> frontend/src/components/portal/ParentInvitePortal.tsx:714
+[2026-12-22T09:20:11.762Z] [GATEKEEPER] SAFE AaKcy90zXg_YN7gobX18 -> frontend/src/components/AssessmentGateModal.tsx:68
+[2026-12-22T09:20:11.762Z] [GATEKEEPER] SAFE AaKcy90zXg_YN7gobX19 -> frontend/src/components/AssessmentGateModal.tsx:86
+[2026-12-22T09:20:11.762Z] [GATEKEEPER] SAFE AaKcy90wXg_YN7gobX17 -> frontend/src/components/SubNavStepper.tsx:49
+[2026-12-22T09:20:11.762Z] [GATEKEEPER] SAFE AaKcy90qXg_YN7gobX10 -> frontend/src/components/CognitiveCoreVisualizer.tsx:246
+[2026-12-22T09:20:11.762Z] [GATEKEEPER] SAFE AaKcy90mXg_YN7gobX1w -> frontend/src/components/RefractionSpectrumInteractive.tsx:140
+[2026-12-22T09:20:11.763Z] [GATEKEEPER] SAFE AaKcy90sXg_YN7gobX11 -> frontend/src/components/SessionResumeHud.tsx:179
+[2026-12-22T09:20:11.763Z] [GATEKEEPER] SAFE AaKcy90sXg_YN7gobX12 -> frontend/src/components/SessionResumeHud.tsx:200
+[2026-12-22T09:20:11.763Z] [GATEKEEPER] SAFE AaKcy90sXg_YN7gobX13 -> frontend/src/components/SessionResumeHud.tsx:221
+[2026-12-22T09:20:11.763Z] [GATEKEEPER] SAFE AaKcy90sXg_YN7gobX14 -> frontend/src/components/SessionResumeHud.tsx:242
+[2026-12-22T09:20:11.763Z] [GATEKEEPER] SAFE AaKcy90sXg_YN7gobX15 -> frontend/src/components/SessionResumeHud.tsx:263
+[2026-12-22T09:20:11.763Z] [GATEKEEPER] SAFE AaKcy9zRXg_YN7gobX1G -> frontend/src/components/modules/RecommendationsModule.tsx:432
+[2026-12-22T09:20:11.763Z] [GATEKEEPER] SAFE AaKcy9zRXg_YN7gobX1H -> frontend/src/components/modules/RecommendationsModule.tsx:633
+[2026-12-22T09:20:11.763Z] [GATEKEEPER] SAFE AaKcy90vXg_YN7gobX16 -> frontend/src/components/Header.tsx:145
+[2026-12-22T09:20:11.763Z] [GATEKEEPER] SAFE AaKcy9zJXg_YN7gobX1B -> backend/src/engine/scoringEngine.ts:273
+[2026-12-22T09:20:11.763Z] [GATEKEEPER] SAFE AaKcy9zEXg_YN7gobX07 -> backend/src/validators/parentValidators.ts:36
+[2026-12-22T09:20:11.763Z] [GATEKEEPER] SKIP AaKcy908Xg_YN7gobX2E -> Security issue (VULNERABILITY) left for human review
+[2026-12-22T09:20:11.763Z] [GATEKEEPER] SAFE AaKcy90OXg_YN7gobX1N -> frontend/src/components/modules/ParentModule.tsx:1497
+[2026-12-22T09:20:11.763Z] [GATEKEEPER] SAFE AaKcy90OXg_YN7gobX1O -> frontend/src/components/modules/ParentModule.tsx:1520
+[2026-12-22T09:20:11.763Z] [GATEKEEPER] SAFE AaKcy90OXg_YN7gobX1P -> frontend/src/components/modules/ParentModule.tsx:1542
+[2026-12-22T09:20:11.763Z] [GATEKEEPER] SAFE AaKcy90OXg_YN7gobX1Q -> frontend/src/components/modules/ParentModule.tsx:1641
+[2026-12-22T09:20:11.764Z] [GATEKEEPER] SAFE AaKcy90OXg_YN7gobX1R -> frontend/src/components/modules/ParentModule.tsx:1665
+[2026-12-22T09:20:11.764Z] [GATEKEEPER] SAFE AaKcy90OXg_YN7gobX1S -> frontend/src/components/modules/ParentModule.tsx:1689
+[2026-12-22T09:20:11.764Z] [GATEKEEPER] SAFE AaKcy90OXg_YN7gobX1T -> frontend/src/components/modules/ParentModule.tsx:1718
+[2026-12-22T09:20:11.764Z] [GATEKEEPER] SAFE AaKcy90OXg_YN7gobX1U -> frontend/src/components/modules/ParentModule.tsx:1738
+[2026-12-22T09:20:11.764Z] [GATEKEEPER] SKIP AaKcy901Xg_YN7gobX1- -> Sensitive/config path blocked: frontend/src/components/auth/AuthModal.tsx
+[2026-12-22T09:20:11.764Z] [GATEKEEPER] SKIP AaKcy901Xg_YN7gobX1_ -> Sensitive/config path blocked: frontend/src/components/auth/AuthModal.tsx
+[2026-12-22T09:20:11.764Z] [GATEKEEPER] SKIP AaKcy901Xg_YN7gobX2A -> Sensitive/config path blocked: frontend/src/components/auth/AuthModal.tsx
+[2026-12-22T09:20:11.764Z] [GATEKEEPER] SKIP AaKcy901Xg_YN7gobX2B -> Sensitive/config path blocked: frontend/src/components/auth/AuthModal.tsx
+[2026-12-22T09:20:11.764Z] [GATEKEEPER] SAFE AaKcy90TXg_YN7gobX1f -> frontend/src/components/modules/CareerTwinModule.tsx:277
+[2026-12-22T09:20:11.764Z] [GATEKEEPER] SAFE AaKcy90cXg_YN7gobX1i -> frontend/src/components/modules/WhatIfModule.tsx:443
+[2026-12-22T09:20:11.764Z] [GATEKEEPER] SAFE AaKcy90cXg_YN7gobX1j -> frontend/src/components/modules/WhatIfModule.tsx:473
+[2026-12-22T09:20:11.764Z] [GATEKEEPER] SAFE AaKcy90cXg_YN7gobX1k -> frontend/src/components/modules/WhatIfModule.tsx:510
+[2026-12-22T09:20:11.764Z] [GATEKEEPER] SAFE AaKcy90cXg_YN7gobX1l -> frontend/src/components/modules/WhatIfModule.tsx:542
+[2026-12-22T09:20:11.764Z] [GATEKEEPER] SAFE AaKcy90lXg_YN7gobX1u -> frontend/src/components/DualPlaneConstraintVisualizer.tsx:155
+[2026-12-22T09:20:11.765Z] [GATEKEEPER] SAFE AaKcy90lXg_YN7gobX1v -> frontend/src/components/DualPlaneConstraintVisualizer.tsx:178
+[2026-12-22T09:20:11.765Z] [GATEKEEPER] SAFE AaKcy90oXg_YN7gobX1x -> frontend/src/components/TrajectoryBifurcationInteractive.tsx:69
+[2026-12-22T09:20:11.765Z] [GATEKEEPER] SAFE AaKcy90oXg_YN7gobX1y -> frontend/src/components/TrajectoryBifurcationInteractive.tsx:88
+[2026-12-22T09:20:11.765Z] [GATEKEEPER] SAFE AaKcy90oXg_YN7gobX1z -> frontend/src/components/TrajectoryBifurcationInteractive.tsx:107
+[2026-12-22T09:20:11.765Z] [GATEKEEPER] SAFE AaKcy90RXg_YN7gobX1W -> frontend/src/components/modules/OnboardingModule.tsx:200
+[2026-12-22T09:20:11.765Z] [GATEKEEPER] SAFE AaKcy90RXg_YN7gobX1X -> frontend/src/components/modules/OnboardingModule.tsx:221
+[2026-12-22T09:20:11.765Z] [GATEKEEPER] SAFE AaKcy90RXg_YN7gobX1Y -> frontend/src/components/modules/OnboardingModule.tsx:242
+[2026-12-22T09:20:11.765Z] [GATEKEEPER] SAFE AaKcy90RXg_YN7gobX1Z -> frontend/src/components/modules/OnboardingModule.tsx:263
+[2026-12-22T09:20:11.765Z] [GATEKEEPER] SAFE AaKcy90RXg_YN7gobX1b -> frontend/src/components/modules/OnboardingModule.tsx:307
+[2026-12-22T09:20:11.765Z] [GATEKEEPER] SAFE AaKcy90RXg_YN7gobX1c -> frontend/src/components/modules/OnboardingModule.tsx:331
+[2026-12-22T09:20:11.765Z] [GATEKEEPER] SAFE AaKcy90RXg_YN7gobX1d -> frontend/src/components/modules/OnboardingModule.tsx:358
+[2026-12-22T09:20:11.765Z] [GATEKEEPER] SAFE AaKcy90RXg_YN7gobX1e -> frontend/src/components/modules/OnboardingModule.tsx:380
+[2026-12-22T09:20:11.765Z] [GATEKEEPER] SKIP AaKcy9yYXg_YN7gobX0x -> Security issue (VULNERABILITY) left for human review
+[2026-12-22T09:20:11.765Z] [GATEKEEPER] SKIP AaKcy9yYXg_YN7gobX0v -> Security issue (VULNERABILITY) left for human review
+[2026-12-22T09:20:11.766Z] [GATEKEEPER] SKIP AaKcy9yYXg_YN7gobX0w -> Security issue (VULNERABILITY) left for human review
+[2026-12-22T09:20:11.766Z] [GATEKEEPER] SAFE AaKcy9yTXg_YN7gobX0t -> backend/src/services/llmService.ts:129
+[2026-12-22T09:20:11.766Z] [GATEKEEPER] SAFE AaKcy9yTXg_YN7gobX0u -> backend/src/services/llmService.ts:209
+[2026-12-22T09:20:11.766Z] [GATEKEEPER] SAFE AaKcy9x-Xg_YN7gobX0r -> backend/engine/dna_generator.py:30
+[2026-12-22T09:20:11.766Z] [GATEKEEPER] SAFE AaKcy9x-Xg_YN7gobX0s -> backend/engine/dna_generator.py:30
+[2026-12-22T09:20:11.766Z] [GATEKEEPER] SKIP AaKcy9zLXg_YN7gobX1E -> Security issue (VULNERABILITY) left for human review
+[2026-12-22T09:20:11.766Z] [GATEKEEPER] SKIP AaKcy9zLXg_YN7gobX1D -> Security issue (VULNERABILITY) left for human review
+[2026-12-22T09:20:11.766Z] [GATEKEEPER] SKIP AaKcy9zLXg_YN7gobX1C -> Security issue (VULNERABILITY) left for human review
+[2026-12-22T09:20:11.766Z] [GATEKEEPER] SKIP AaKcy9zFXg_YN7gobX08 -> Security issue (VULNERABILITY) left for human review
+[2026-12-22T09:20:11.766Z] [GATEKEEPER] SKIP AaKcy9zFXg_YN7gobX09 -> Security issue (VULNERABILITY) left for human review
+[2026-12-22T09:20:11.766Z] [GATEKEEPER] SAFE AaKcy9zCXg_YN7gobX05 -> backend/src/index.ts:48
+[2026-12-22T09:20:11.766Z] [GATEKEEPER] SKIP AaKcy9zBXg_YN7gobX04 -> Security issue (VULNERABILITY) left for human review
+[2026-12-22T09:20:11.766Z] [GATEKEEPER] SKIP AaKcy9zDXg_YN7gobX06 -> Sensitive/config path blocked: backend/src/validators/authValidators.ts
+[2026-12-22T09:20:11.766Z] [GATEKEEPER] SKIP AaKcy9zGXg_YN7gobX0_ -> Security issue (CODE_SMELL) left for human review
+[2026-12-22T09:20:11.766Z] [GATEKEEPER] SKIP AaKcy9zGXg_YN7gobX1A -> Security issue (CODE_SMELL) left for human review
+[2026-12-22T09:20:11.766Z] [GATEKEEPER] SKIP AaKcy9zGXg_YN7gobX0- -> Security issue (VULNERABILITY) left for human review
+[2026-12-22T09:20:11.766Z] [GATEKEEPER] SAFE AaKcy9wpXg_YN7gobX0q -> backend/tests/test-db.ts:25
+[2026-12-22T09:20:11.767Z] Processing 2 issue(s) this run (MAX_ISSUES_PER_RUN=2).
+[2026-12-22T09:20:11.786Z] Stage 3 (Worker): Processing AaKcy9yeXg_YN7gobX0y on branch nightshift/fix-aakcy9yexg_yn7gobx0y (backend/src/controllers/marketController.ts:520)
+[2026-12-22T09:20:11.817Z] Spawning tirion CLI for AaKcy9yeXg_YN7gobX0y...
+[2026-12-22T09:20:16.428Z] Issue AaKcy9yeXg_YN7gobX0y failed: Command failed: tirion --prompt Fix SonarQube issue AaKcy9yeXg_YN7gobX0y in backend/src/controllers/marketController.ts around line 520: Prefer `Number.parseInt` over `parseInt`.. Make the smallest clean fix only in backend/src/controllers/marketController.ts. Do not touch .env, auth, security, or config files. Do not commit or push. --format result-json
+[2026-12-22T09:20:16.481Z] Stage 4 (Reporter): Updated /Users/himanshusingh/project/nightshift-tech-debt-crew/runs/morning-report.md.
+[2026-12-22T09:20:16.481Z] Pacing: waiting 5000ms before next issue...
+[2026-12-22T09:20:16.483Z] [INTERRUPT] Received SIGINT — preserving atomic checkpoint at /Users/himanshusingh/project/nightshift-tech-debt-crew/runs/state.json.
+[2026-12-22T09:20:51.166Z] === Tech Debt Night Crew Started ===
+[2026-12-22T09:20:51.189Z] Stage 1 (Scanner): Fetching open issues from SonarQube Cloud for himanshu-1629_ALIGNX...
+[2026-12-22T09:20:52.003Z] Stage 1 (Scanner): Fetched 91 open issues (total reported: 91).
+[2026-12-22T09:20:52.003Z] Stage 2 (Gatekeeper): Evaluating 91 issues...
+[2026-12-22T09:20:52.003Z] [GATEKEEPER] SKIP AaKcy9yiXg_YN7gobX00 -> Security issue (VULNERABILITY) left for human review
+[2026-12-22T09:20:52.004Z] [GATEKEEPER] SKIP AaKcy90OXg_YN7gobX1V -> Security issue (VULNERABILITY) left for human review
+[2026-12-22T09:20:52.004Z] [GATEKEEPER] SAFE AaKcy9yeXg_YN7gobX0z -> backend/src/controllers/marketController.ts:521
+[2026-12-22T09:20:52.004Z] [GATEKEEPER] SKIP AaKcy9zAXg_YN7gobX03 -> Security issue (VULNERABILITY) left for human review
+[2026-12-22T09:20:52.005Z] [GATEKEEPER] SAFE AaKcy9zjXg_YN7gobX1J -> frontend/src/components/modules/TalentAtlasModule.tsx:928
+[2026-12-22T09:20:52.005Z] [GATEKEEPER] SKIP AaKcy9ylXg_YN7gobX01 -> Security issue (VULNERABILITY) left for human review
+[2026-12-22T09:20:52.005Z] [GATEKEEPER] SKIP AaKcy9ylXg_YN7gobX02 -> Security issue (VULNERABILITY) left for human review
+[2026-12-22T09:20:52.005Z] [GATEKEEPER] SAFE AaKcy9zaXg_YN7gobX1I -> frontend/src/components/modules/RoadmapModule.tsx:1646
+[2026-12-22T09:20:52.005Z] [GATEKEEPER] SAFE AaKcy90cXg_YN7gobX1m -> frontend/src/components/modules/WhatIfModule.tsx:600
+[2026-12-22T09:20:52.005Z] [GATEKEEPER] SAFE AaKcy90cXg_YN7gobX1n -> frontend/src/components/modules/WhatIfModule.tsx:778
+[2026-12-22T09:20:52.005Z] [GATEKEEPER] SAFE AaKcy9zRXg_YN7gobX1F -> frontend/src/components/modules/RecommendationsModule.tsx:301
+[2026-12-22T09:20:52.005Z] [GATEKEEPER] SAFE AaKcy90fXg_YN7gobX1p -> frontend/src/components/modules/AptitudeModule.tsx:396
+[2026-12-22T09:20:52.005Z] [GATEKEEPER] SAFE AaKcy90YXg_YN7gobX1h -> frontend/src/components/modules/DiscoveryModule.tsx:849
+[2026-12-22T09:20:52.006Z] [GATEKEEPER] SAFE AaKcy9zpXg_YN7gobX1M -> frontend/src/components/modules/DecisionArchitecturePipeline.tsx:504
+[2026-12-22T09:20:52.006Z] [GATEKEEPER] SAFE AaKcy90RXg_YN7gobX1a -> frontend/src/components/modules/OnboardingModule.tsx:274
+[2026-12-22T09:20:52.006Z] [GATEKEEPER] SKIP AaKcy904Xg_YN7gobX2D -> Security issue (VULNERABILITY) left for human review
+[2026-12-22T09:20:52.006Z] [GATEKEEPER] SKIP AaKcy904Xg_YN7gobX2C -> Security issue (VULNERABILITY) left for human review
+[2026-12-22T09:20:52.006Z] [GATEKEEPER] SAFE AaKcy90fXg_YN7gobX1o -> frontend/src/components/modules/AptitudeModule.tsx:107
+[2026-12-22T09:20:52.006Z] [GATEKEEPER] SAFE AaKcy90YXg_YN7gobX1g -> frontend/src/components/modules/DiscoveryModule.tsx:139
+[2026-12-22T09:20:52.006Z] [GATEKEEPER] SAFE AaKcy9zjXg_YN7gobX1K -> frontend/src/components/modules/TalentAtlasModule.tsx:2064
+[2026-12-22T09:20:52.006Z] [GATEKEEPER] SAFE AaKcy9zjXg_YN7gobX1L -> frontend/src/components/modules/TalentAtlasModule.tsx:2078
+[2026-12-22T09:20:52.006Z] [GATEKEEPER] SAFE AaKcy90jXg_YN7gobX1q -> frontend/src/components/portal/ParentInvitePortal.tsx:143
+[2026-12-22T09:20:52.006Z] [GATEKEEPER] SAFE AaKcy90jXg_YN7gobX1r -> frontend/src/components/portal/ParentInvitePortal.tsx:638
+[2026-12-22T09:20:52.006Z] [GATEKEEPER] SAFE AaKcy90jXg_YN7gobX1s -> frontend/src/components/portal/ParentInvitePortal.tsx:661
+[2026-12-22T09:20:52.006Z] [GATEKEEPER] SAFE AaKcy90jXg_YN7gobX1t -> frontend/src/components/portal/ParentInvitePortal.tsx:714
+[2026-12-22T09:20:52.006Z] [GATEKEEPER] SAFE AaKcy90zXg_YN7gobX18 -> frontend/src/components/AssessmentGateModal.tsx:68
+[2026-12-22T09:20:52.006Z] [GATEKEEPER] SAFE AaKcy90zXg_YN7gobX19 -> frontend/src/components/AssessmentGateModal.tsx:86
+[2026-12-22T09:20:52.006Z] [GATEKEEPER] SAFE AaKcy90wXg_YN7gobX17 -> frontend/src/components/SubNavStepper.tsx:49
+[2026-12-22T09:20:52.007Z] [GATEKEEPER] SAFE AaKcy90qXg_YN7gobX10 -> frontend/src/components/CognitiveCoreVisualizer.tsx:246
+[2026-12-22T09:20:52.007Z] [GATEKEEPER] SAFE AaKcy90mXg_YN7gobX1w -> frontend/src/components/RefractionSpectrumInteractive.tsx:140
+[2026-12-22T09:20:52.007Z] [GATEKEEPER] SAFE AaKcy90sXg_YN7gobX11 -> frontend/src/components/SessionResumeHud.tsx:179
+[2026-12-22T09:20:52.007Z] [GATEKEEPER] SAFE AaKcy90sXg_YN7gobX12 -> frontend/src/components/SessionResumeHud.tsx:200
+[2026-12-22T09:20:52.007Z] [GATEKEEPER] SAFE AaKcy90sXg_YN7gobX13 -> frontend/src/components/SessionResumeHud.tsx:221
+[2026-12-22T09:20:52.007Z] [GATEKEEPER] SAFE AaKcy90sXg_YN7gobX14 -> frontend/src/components/SessionResumeHud.tsx:242
+[2026-12-22T09:20:52.007Z] [GATEKEEPER] SAFE AaKcy90sXg_YN7gobX15 -> frontend/src/components/SessionResumeHud.tsx:263
+[2026-12-22T09:20:52.007Z] [GATEKEEPER] SAFE AaKcy9zRXg_YN7gobX1G -> frontend/src/components/modules/RecommendationsModule.tsx:432
+[2026-12-22T09:20:52.007Z] [GATEKEEPER] SAFE AaKcy9zRXg_YN7gobX1H -> frontend/src/components/modules/RecommendationsModule.tsx:633
+[2026-12-22T09:20:52.007Z] [GATEKEEPER] SAFE AaKcy90vXg_YN7gobX16 -> frontend/src/components/Header.tsx:145
+[2026-12-22T09:20:52.007Z] [GATEKEEPER] SAFE AaKcy9zJXg_YN7gobX1B -> backend/src/engine/scoringEngine.ts:273
+[2026-12-22T09:20:52.007Z] [GATEKEEPER] SAFE AaKcy9zEXg_YN7gobX07 -> backend/src/validators/parentValidators.ts:36
+[2026-12-22T09:20:52.007Z] [GATEKEEPER] SKIP AaKcy908Xg_YN7gobX2E -> Security issue (VULNERABILITY) left for human review
+[2026-12-22T09:20:52.007Z] [GATEKEEPER] SAFE AaKcy90OXg_YN7gobX1N -> frontend/src/components/modules/ParentModule.tsx:1497
+[2026-12-22T09:20:52.007Z] [GATEKEEPER] SAFE AaKcy90OXg_YN7gobX1O -> frontend/src/components/modules/ParentModule.tsx:1520
+[2026-12-22T09:20:52.007Z] [GATEKEEPER] SAFE AaKcy90OXg_YN7gobX1P -> frontend/src/components/modules/ParentModule.tsx:1542
+[2026-12-22T09:20:52.007Z] [GATEKEEPER] SAFE AaKcy90OXg_YN7gobX1Q -> frontend/src/components/modules/ParentModule.tsx:1641
+[2026-12-22T09:20:52.007Z] [GATEKEEPER] SAFE AaKcy90OXg_YN7gobX1R -> frontend/src/components/modules/ParentModule.tsx:1665
+[2026-12-22T09:20:52.008Z] [GATEKEEPER] SAFE AaKcy90OXg_YN7gobX1S -> frontend/src/components/modules/ParentModule.tsx:1689
+[2026-12-22T09:20:52.008Z] [GATEKEEPER] SAFE AaKcy90OXg_YN7gobX1T -> frontend/src/components/modules/ParentModule.tsx:1718
+[2026-12-22T09:20:52.008Z] [GATEKEEPER] SAFE AaKcy90OXg_YN7gobX1U -> frontend/src/components/modules/ParentModule.tsx:1738
+[2026-12-22T09:20:52.008Z] [GATEKEEPER] SKIP AaKcy901Xg_YN7gobX1- -> Sensitive/config path blocked: frontend/src/components/auth/AuthModal.tsx
+[2026-12-22T09:20:52.008Z] [GATEKEEPER] SKIP AaKcy901Xg_YN7gobX1_ -> Sensitive/config path blocked: frontend/src/components/auth/AuthModal.tsx
+[2026-12-22T09:20:52.008Z] [GATEKEEPER] SKIP AaKcy901Xg_YN7gobX2A -> Sensitive/config path blocked: frontend/src/components/auth/AuthModal.tsx
+[2026-12-22T09:20:52.008Z] [GATEKEEPER] SKIP AaKcy901Xg_YN7gobX2B -> Sensitive/config path blocked: frontend/src/components/auth/AuthModal.tsx
+[2026-12-22T09:20:52.008Z] [GATEKEEPER] SAFE AaKcy90TXg_YN7gobX1f -> frontend/src/components/modules/CareerTwinModule.tsx:277
+[2026-12-22T09:20:52.008Z] [GATEKEEPER] SAFE AaKcy90cXg_YN7gobX1i -> frontend/src/components/modules/WhatIfModule.tsx:443
+[2026-12-22T09:20:52.008Z] [GATEKEEPER] SAFE AaKcy90cXg_YN7gobX1j -> frontend/src/components/modules/WhatIfModule.tsx:473
+[2026-12-22T09:20:52.008Z] [GATEKEEPER] SAFE AaKcy90cXg_YN7gobX1k -> frontend/src/components/modules/WhatIfModule.tsx:510
+[2026-12-22T09:20:52.008Z] [GATEKEEPER] SAFE AaKcy90cXg_YN7gobX1l -> frontend/src/components/modules/WhatIfModule.tsx:542
+[2026-12-22T09:20:52.008Z] [GATEKEEPER] SAFE AaKcy90lXg_YN7gobX1u -> frontend/src/components/DualPlaneConstraintVisualizer.tsx:155
+[2026-12-22T09:20:52.008Z] [GATEKEEPER] SAFE AaKcy90lXg_YN7gobX1v -> frontend/src/components/DualPlaneConstraintVisualizer.tsx:178
+[2026-12-22T09:20:52.008Z] [GATEKEEPER] SAFE AaKcy90oXg_YN7gobX1x -> frontend/src/components/TrajectoryBifurcationInteractive.tsx:69
+[2026-12-22T09:20:52.008Z] [GATEKEEPER] SAFE AaKcy90oXg_YN7gobX1y -> frontend/src/components/TrajectoryBifurcationInteractive.tsx:88
+[2026-12-22T09:20:52.008Z] [GATEKEEPER] SAFE AaKcy90oXg_YN7gobX1z -> frontend/src/components/TrajectoryBifurcationInteractive.tsx:107
+[2026-12-22T09:20:52.008Z] [GATEKEEPER] SAFE AaKcy90RXg_YN7gobX1W -> frontend/src/components/modules/OnboardingModule.tsx:200
+[2026-12-22T09:20:52.008Z] [GATEKEEPER] SAFE AaKcy90RXg_YN7gobX1X -> frontend/src/components/modules/OnboardingModule.tsx:221
+[2026-12-22T09:20:52.008Z] [GATEKEEPER] SAFE AaKcy90RXg_YN7gobX1Y -> frontend/src/components/modules/OnboardingModule.tsx:242
+[2026-12-22T09:20:52.008Z] [GATEKEEPER] SAFE AaKcy90RXg_YN7gobX1Z -> frontend/src/components/modules/OnboardingModule.tsx:263
+[2026-12-22T09:20:52.009Z] [GATEKEEPER] SAFE AaKcy90RXg_YN7gobX1b -> frontend/src/components/modules/OnboardingModule.tsx:307
+[2026-12-22T09:20:52.009Z] [GATEKEEPER] SAFE AaKcy90RXg_YN7gobX1c -> frontend/src/components/modules/OnboardingModule.tsx:331
+[2026-12-22T09:20:52.009Z] [GATEKEEPER] SAFE AaKcy90RXg_YN7gobX1d -> frontend/src/components/modules/OnboardingModule.tsx:358
+[2026-12-22T09:20:52.009Z] [GATEKEEPER] SAFE AaKcy90RXg_YN7gobX1e -> frontend/src/components/modules/OnboardingModule.tsx:380
+[2026-12-22T09:20:52.009Z] [GATEKEEPER] SKIP AaKcy9yYXg_YN7gobX0x -> Security issue (VULNERABILITY) left for human review
+[2026-12-22T09:20:52.009Z] [GATEKEEPER] SKIP AaKcy9yYXg_YN7gobX0v -> Security issue (VULNERABILITY) left for human review
+[2026-12-22T09:20:52.009Z] [GATEKEEPER] SKIP AaKcy9yYXg_YN7gobX0w -> Security issue (VULNERABILITY) left for human review
+[2026-12-22T09:20:52.009Z] [GATEKEEPER] SAFE AaKcy9yTXg_YN7gobX0t -> backend/src/services/llmService.ts:129
+[2026-12-22T09:20:52.009Z] [GATEKEEPER] SAFE AaKcy9yTXg_YN7gobX0u -> backend/src/services/llmService.ts:209
+[2026-12-22T09:20:52.009Z] [GATEKEEPER] SAFE AaKcy9x-Xg_YN7gobX0r -> backend/engine/dna_generator.py:30
+[2026-12-22T09:20:52.009Z] [GATEKEEPER] SAFE AaKcy9x-Xg_YN7gobX0s -> backend/engine/dna_generator.py:30
+[2026-12-22T09:20:52.009Z] [GATEKEEPER] SKIP AaKcy9zLXg_YN7gobX1E -> Security issue (VULNERABILITY) left for human review
+[2026-12-22T09:20:52.009Z] [GATEKEEPER] SKIP AaKcy9zLXg_YN7gobX1D -> Security issue (VULNERABILITY) left for human review
+[2026-12-22T09:20:52.009Z] [GATEKEEPER] SKIP AaKcy9zLXg_YN7gobX1C -> Security issue (VULNERABILITY) left for human review
+[2026-12-22T09:20:52.009Z] [GATEKEEPER] SKIP AaKcy9zFXg_YN7gobX08 -> Security issue (VULNERABILITY) left for human review
+[2026-12-22T09:20:52.009Z] [GATEKEEPER] SKIP AaKcy9zFXg_YN7gobX09 -> Security issue (VULNERABILITY) left for human review
+[2026-12-22T09:20:52.009Z] [GATEKEEPER] SAFE AaKcy9zCXg_YN7gobX05 -> backend/src/index.ts:48
+[2026-12-22T09:20:52.009Z] [GATEKEEPER] SKIP AaKcy9zBXg_YN7gobX04 -> Security issue (VULNERABILITY) left for human review
+[2026-12-22T09:20:52.009Z] [GATEKEEPER] SKIP AaKcy9zDXg_YN7gobX06 -> Sensitive/config path blocked: backend/src/validators/authValidators.ts
+[2026-12-22T09:20:52.009Z] [GATEKEEPER] SKIP AaKcy9zGXg_YN7gobX0_ -> Security issue (CODE_SMELL) left for human review
+[2026-12-22T09:20:52.009Z] [GATEKEEPER] SKIP AaKcy9zGXg_YN7gobX1A -> Security issue (CODE_SMELL) left for human review
+[2026-12-22T09:20:52.009Z] [GATEKEEPER] SKIP AaKcy9zGXg_YN7gobX0- -> Security issue (VULNERABILITY) left for human review
+[2026-12-22T09:20:52.010Z] [GATEKEEPER] SAFE AaKcy9wpXg_YN7gobX0q -> backend/tests/test-db.ts:25
+[2026-12-22T09:20:52.010Z] Processing 2 issue(s) this run (MAX_ISSUES_PER_RUN=2).
+[2026-12-22T09:20:52.030Z] Stage 3 (Worker): Processing AaKcy9yeXg_YN7gobX0z on branch nightshift/fix-aakcy9yexg_yn7gobx0z (backend/src/controllers/marketController.ts:521)
+[2026-12-22T09:20:52.058Z] Spawning tirion CLI for AaKcy9yeXg_YN7gobX0z...
+[2026-12-22T09:21:10.867Z] Running "npm run typecheck" inside backend/...
+[2026-12-22T09:21:12.109Z] Running "npm run build" inside backend/...
+[2026-12-22T09:21:15.836Z] Pushed nightshift/fix-aakcy9yexg_yn7gobx0z to origin.
+[2026-12-22T09:21:15.865Z] Stage 4 (Verifier): Completed AaKcy9yeXg_YN7gobX0z (fixed).
+[2026-12-22T09:21:15.866Z] Stage 4 (Reporter): Updated /Users/himanshusingh/project/nightshift-tech-debt-crew/runs/morning-report.md.
+[2026-12-22T09:21:15.866Z] Pacing: waiting 5000ms before next issue...
+[2026-12-22T09:21:20.895Z] Stage 3 (Worker): Processing AaKcy9zjXg_YN7gobX1J on branch nightshift/fix-aakcy9zjxg_yn7gobx1j (frontend/src/components/modules/TalentAtlasModule.tsx:928)
+[2026-12-22T09:21:20.932Z] Spawning tirion CLI for AaKcy9zjXg_YN7gobX1J...
+[2026-12-22T09:21:42.453Z] Running "npm run build" inside frontend/...
+[2026-12-22T09:21:44.278Z] Running "npm run lint" inside frontend/...
+[2026-12-22T09:21:44.579Z] Issue AaKcy9zjXg_YN7gobX1J failed: Command failed: npm run lint
+[2026-12-22T09:21:44.616Z] Stage 4 (Reporter): Updated /Users/himanshusingh/project/nightshift-tech-debt-crew/runs/morning-report.md.
+[2026-12-22T09:21:44.616Z] Stage 4 (Reporter): Updated /Users/himanshusingh/project/nightshift-tech-debt-crew/runs/morning-report.md.
+[2026-12-22T09:21:44.616Z] === Tech Debt Night Crew Completed ===
+[2026-12-22T09:25:41.435Z] === Tech Debt Night Crew Started ===
+[2026-12-22T09:25:41.458Z] Stage 1 (Scanner): Fetching open issues from SonarQube Cloud for himanshu-1629_ALIGNX...
+[2026-12-22T09:25:42.239Z] Stage 1 (Scanner): Fetched 91 open issues (total reported: 91).
+[2026-12-22T09:25:42.240Z] Stage 2 (Gatekeeper): Evaluating 91 issues...
+[2026-12-22T09:25:42.240Z] [GATEKEEPER] SKIP AaKcy9yiXg_YN7gobX00 -> Security issue (VULNERABILITY) left for human review
+[2026-12-22T09:25:42.241Z] [GATEKEEPER] SKIP AaKcy90OXg_YN7gobX1V -> Security issue (VULNERABILITY) left for human review
+[2026-12-22T09:25:42.241Z] [GATEKEEPER] SAFE AaKcy9yeXg_YN7gobX0y -> backend/src/controllers/marketController.ts:520
+[2026-12-22T09:25:42.241Z] [GATEKEEPER] SKIP AaKcy9zAXg_YN7gobX03 -> Security issue (VULNERABILITY) left for human review
+[2026-12-22T09:25:42.242Z] [GATEKEEPER] SAFE AaKcy9zjXg_YN7gobX1J -> frontend/src/components/modules/TalentAtlasModule.tsx:928
+[2026-12-22T09:25:42.242Z] [GATEKEEPER] SKIP AaKcy9ylXg_YN7gobX01 -> Security issue (VULNERABILITY) left for human review
+[2026-12-22T09:25:42.242Z] [GATEKEEPER] SKIP AaKcy9ylXg_YN7gobX02 -> Security issue (VULNERABILITY) left for human review
+[2026-12-22T09:25:42.242Z] [GATEKEEPER] SAFE AaKcy9zaXg_YN7gobX1I -> frontend/src/components/modules/RoadmapModule.tsx:1646
+[2026-12-22T09:25:42.243Z] [GATEKEEPER] SAFE AaKcy90cXg_YN7gobX1m -> frontend/src/components/modules/WhatIfModule.tsx:600
+[2026-12-22T09:25:42.243Z] [GATEKEEPER] SAFE AaKcy90cXg_YN7gobX1n -> frontend/src/components/modules/WhatIfModule.tsx:778
+[2026-12-22T09:25:42.243Z] [GATEKEEPER] SAFE AaKcy9zRXg_YN7gobX1F -> frontend/src/components/modules/RecommendationsModule.tsx:301
+[2026-12-22T09:25:42.243Z] [GATEKEEPER] SAFE AaKcy90fXg_YN7gobX1p -> frontend/src/components/modules/AptitudeModule.tsx:396
+[2026-12-22T09:25:42.243Z] [GATEKEEPER] SAFE AaKcy90YXg_YN7gobX1h -> frontend/src/components/modules/DiscoveryModule.tsx:849
+[2026-12-22T09:25:42.243Z] [GATEKEEPER] SAFE AaKcy9zpXg_YN7gobX1M -> frontend/src/components/modules/DecisionArchitecturePipeline.tsx:504
+[2026-12-22T09:25:42.244Z] [GATEKEEPER] SAFE AaKcy90RXg_YN7gobX1a -> frontend/src/components/modules/OnboardingModule.tsx:274
+[2026-12-22T09:25:42.244Z] [GATEKEEPER] SKIP AaKcy904Xg_YN7gobX2D -> Security issue (VULNERABILITY) left for human review
+[2026-12-22T09:25:42.244Z] [GATEKEEPER] SKIP AaKcy904Xg_YN7gobX2C -> Security issue (VULNERABILITY) left for human review
+[2026-12-22T09:25:42.244Z] [GATEKEEPER] SAFE AaKcy90fXg_YN7gobX1o -> frontend/src/components/modules/AptitudeModule.tsx:107
+[2026-12-22T09:25:42.244Z] [GATEKEEPER] SAFE AaKcy90YXg_YN7gobX1g -> frontend/src/components/modules/DiscoveryModule.tsx:139
+[2026-12-22T09:25:42.244Z] [GATEKEEPER] SAFE AaKcy9zjXg_YN7gobX1K -> frontend/src/components/modules/TalentAtlasModule.tsx:2064
+[2026-12-22T09:25:42.244Z] [GATEKEEPER] SAFE AaKcy9zjXg_YN7gobX1L -> frontend/src/components/modules/TalentAtlasModule.tsx:2078
+[2026-12-22T09:25:42.244Z] [GATEKEEPER] SAFE AaKcy90jXg_YN7gobX1q -> frontend/src/components/portal/ParentInvitePortal.tsx:143
+[2026-12-22T09:25:42.244Z] [GATEKEEPER] SAFE AaKcy90jXg_YN7gobX1r -> frontend/src/components/portal/ParentInvitePortal.tsx:638
+[2026-12-22T09:25:42.244Z] [GATEKEEPER] SAFE AaKcy90jXg_YN7gobX1s -> frontend/src/components/portal/ParentInvitePortal.tsx:661
+[2026-12-22T09:25:42.244Z] [GATEKEEPER] SAFE AaKcy90jXg_YN7gobX1t -> frontend/src/components/portal/ParentInvitePortal.tsx:714
+[2026-12-22T09:25:42.245Z] [GATEKEEPER] SAFE AaKcy90zXg_YN7gobX18 -> frontend/src/components/AssessmentGateModal.tsx:68
+[2026-12-22T09:25:42.245Z] [GATEKEEPER] SAFE AaKcy90zXg_YN7gobX19 -> frontend/src/components/AssessmentGateModal.tsx:86
+[2026-12-22T09:25:42.245Z] [GATEKEEPER] SAFE AaKcy90wXg_YN7gobX17 -> frontend/src/components/SubNavStepper.tsx:49
+[2026-12-22T09:25:42.245Z] [GATEKEEPER] SAFE AaKcy90qXg_YN7gobX10 -> frontend/src/components/CognitiveCoreVisualizer.tsx:246
+[2026-12-22T09:25:42.245Z] [GATEKEEPER] SAFE AaKcy90mXg_YN7gobX1w -> frontend/src/components/RefractionSpectrumInteractive.tsx:140
+[2026-12-22T09:25:42.245Z] [GATEKEEPER] SAFE AaKcy90sXg_YN7gobX11 -> frontend/src/components/SessionResumeHud.tsx:179
+[2026-12-22T09:25:42.245Z] [GATEKEEPER] SAFE AaKcy90sXg_YN7gobX12 -> frontend/src/components/SessionResumeHud.tsx:200
+[2026-12-22T09:25:42.245Z] [GATEKEEPER] SAFE AaKcy90sXg_YN7gobX13 -> frontend/src/components/SessionResumeHud.tsx:221
+[2026-12-22T09:25:42.245Z] [GATEKEEPER] SAFE AaKcy90sXg_YN7gobX14 -> frontend/src/components/SessionResumeHud.tsx:242
+[2026-12-22T09:25:42.245Z] [GATEKEEPER] SAFE AaKcy90sXg_YN7gobX15 -> frontend/src/components/SessionResumeHud.tsx:263
+[2026-12-22T09:25:42.245Z] [GATEKEEPER] SAFE AaKcy9zRXg_YN7gobX1G -> frontend/src/components/modules/RecommendationsModule.tsx:432
+[2026-12-22T09:25:42.245Z] [GATEKEEPER] SAFE AaKcy9zRXg_YN7gobX1H -> frontend/src/components/modules/RecommendationsModule.tsx:633
+[2026-12-22T09:25:42.246Z] [GATEKEEPER] SAFE AaKcy90vXg_YN7gobX16 -> frontend/src/components/Header.tsx:145
+[2026-12-22T09:25:42.246Z] [GATEKEEPER] SAFE AaKcy9zJXg_YN7gobX1B -> backend/src/engine/scoringEngine.ts:273
+[2026-12-22T09:25:42.246Z] [GATEKEEPER] SAFE AaKcy9zEXg_YN7gobX07 -> backend/src/validators/parentValidators.ts:36
+[2026-12-22T09:25:42.246Z] [GATEKEEPER] SKIP AaKcy908Xg_YN7gobX2E -> Security issue (VULNERABILITY) left for human review
+[2026-12-22T09:25:42.246Z] [GATEKEEPER] SAFE AaKcy90OXg_YN7gobX1N -> frontend/src/components/modules/ParentModule.tsx:1497
+[2026-12-22T09:25:42.246Z] [GATEKEEPER] SAFE AaKcy90OXg_YN7gobX1O -> frontend/src/components/modules/ParentModule.tsx:1520
+[2026-12-22T09:25:42.246Z] [GATEKEEPER] SAFE AaKcy90OXg_YN7gobX1P -> frontend/src/components/modules/ParentModule.tsx:1542
+[2026-12-22T09:25:42.246Z] [GATEKEEPER] SAFE AaKcy90OXg_YN7gobX1Q -> frontend/src/components/modules/ParentModule.tsx:1641
+[2026-12-22T09:25:42.246Z] [GATEKEEPER] SAFE AaKcy90OXg_YN7gobX1R -> frontend/src/components/modules/ParentModule.tsx:1665
+[2026-12-22T09:25:42.246Z] [GATEKEEPER] SAFE AaKcy90OXg_YN7gobX1S -> frontend/src/components/modules/ParentModule.tsx:1689
+[2026-12-22T09:25:42.246Z] [GATEKEEPER] SAFE AaKcy90OXg_YN7gobX1T -> frontend/src/components/modules/ParentModule.tsx:1718
+[2026-12-22T09:25:42.246Z] [GATEKEEPER] SAFE AaKcy90OXg_YN7gobX1U -> frontend/src/components/modules/ParentModule.tsx:1738
+[2026-12-22T09:25:42.246Z] [GATEKEEPER] SKIP AaKcy901Xg_YN7gobX1- -> Sensitive/config path blocked: frontend/src/components/auth/AuthModal.tsx
+[2026-12-22T09:25:42.247Z] [GATEKEEPER] SKIP AaKcy901Xg_YN7gobX1_ -> Sensitive/config path blocked: frontend/src/components/auth/AuthModal.tsx
+[2026-12-22T09:25:42.247Z] [GATEKEEPER] SKIP AaKcy901Xg_YN7gobX2A -> Sensitive/config path blocked: frontend/src/components/auth/AuthModal.tsx
+[2026-12-22T09:25:42.247Z] [GATEKEEPER] SKIP AaKcy901Xg_YN7gobX2B -> Sensitive/config path blocked: frontend/src/components/auth/AuthModal.tsx
+[2026-12-22T09:25:42.247Z] [GATEKEEPER] SAFE AaKcy90TXg_YN7gobX1f -> frontend/src/components/modules/CareerTwinModule.tsx:277
+[2026-12-22T09:25:42.247Z] [GATEKEEPER] SAFE AaKcy90cXg_YN7gobX1i -> frontend/src/components/modules/WhatIfModule.tsx:443
+[2026-12-22T09:25:42.247Z] [GATEKEEPER] SAFE AaKcy90cXg_YN7gobX1j -> frontend/src/components/modules/WhatIfModule.tsx:473
+[2026-12-22T09:25:42.247Z] [GATEKEEPER] SAFE AaKcy90cXg_YN7gobX1k -> frontend/src/components/modules/WhatIfModule.tsx:510
+[2026-12-22T09:25:42.247Z] [GATEKEEPER] SAFE AaKcy90cXg_YN7gobX1l -> frontend/src/components/modules/WhatIfModule.tsx:542
+[2026-12-22T09:25:42.247Z] [GATEKEEPER] SAFE AaKcy90lXg_YN7gobX1u -> frontend/src/components/DualPlaneConstraintVisualizer.tsx:155
+[2026-12-22T09:25:42.247Z] [GATEKEEPER] SAFE AaKcy90lXg_YN7gobX1v -> frontend/src/components/DualPlaneConstraintVisualizer.tsx:178
+[2026-12-22T09:25:42.247Z] [GATEKEEPER] SAFE AaKcy90oXg_YN7gobX1x -> frontend/src/components/TrajectoryBifurcationInteractive.tsx:69
+[2026-12-22T09:25:42.247Z] [GATEKEEPER] SAFE AaKcy90oXg_YN7gobX1y -> frontend/src/components/TrajectoryBifurcationInteractive.tsx:88
+[2026-12-22T09:25:42.247Z] [GATEKEEPER] SAFE AaKcy90oXg_YN7gobX1z -> frontend/src/components/TrajectoryBifurcationInteractive.tsx:107
+[2026-12-22T09:25:42.247Z] [GATEKEEPER] SAFE AaKcy90RXg_YN7gobX1W -> frontend/src/components/modules/OnboardingModule.tsx:200
+[2026-12-22T09:25:42.248Z] [GATEKEEPER] SAFE AaKcy90RXg_YN7gobX1X -> frontend/src/components/modules/OnboardingModule.tsx:221
+[2026-12-22T09:25:42.248Z] [GATEKEEPER] SAFE AaKcy90RXg_YN7gobX1Y -> frontend/src/components/modules/OnboardingModule.tsx:242
+[2026-12-22T09:25:42.248Z] [GATEKEEPER] SAFE AaKcy90RXg_YN7gobX1Z -> frontend/src/components/modules/OnboardingModule.tsx:263
+[2026-12-22T09:25:42.248Z] [GATEKEEPER] SAFE AaKcy90RXg_YN7gobX1b -> frontend/src/components/modules/OnboardingModule.tsx:307
+[2026-12-22T09:25:42.248Z] [GATEKEEPER] SAFE AaKcy90RXg_YN7gobX1c -> frontend/src/components/modules/OnboardingModule.tsx:331
+[2026-12-22T09:25:42.248Z] [GATEKEEPER] SAFE AaKcy90RXg_YN7gobX1d -> frontend/src/components/modules/OnboardingModule.tsx:358
+[2026-12-22T09:25:42.248Z] [GATEKEEPER] SAFE AaKcy90RXg_YN7gobX1e -> frontend/src/components/modules/OnboardingModule.tsx:380
+[2026-12-22T09:25:42.248Z] [GATEKEEPER] SKIP AaKcy9yYXg_YN7gobX0x -> Security issue (VULNERABILITY) left for human review
+[2026-12-22T09:25:42.248Z] [GATEKEEPER] SKIP AaKcy9yYXg_YN7gobX0v -> Security issue (VULNERABILITY) left for human review
+[2026-12-22T09:25:42.248Z] [GATEKEEPER] SKIP AaKcy9yYXg_YN7gobX0w -> Security issue (VULNERABILITY) left for human review
+[2026-12-22T09:25:42.248Z] [GATEKEEPER] SAFE AaKcy9yTXg_YN7gobX0t -> backend/src/services/llmService.ts:129
+[2026-12-22T09:25:42.248Z] [GATEKEEPER] SAFE AaKcy9yTXg_YN7gobX0u -> backend/src/services/llmService.ts:209
+[2026-12-22T09:25:42.248Z] [GATEKEEPER] SAFE AaKcy9x-Xg_YN7gobX0r -> backend/engine/dna_generator.py:30
+[2026-12-22T09:25:42.248Z] [GATEKEEPER] SAFE AaKcy9x-Xg_YN7gobX0s -> backend/engine/dna_generator.py:30
+[2026-12-22T09:25:42.248Z] [GATEKEEPER] SKIP AaKcy9zLXg_YN7gobX1E -> Security issue (VULNERABILITY) left for human review
+[2026-12-22T09:25:42.248Z] [GATEKEEPER] SKIP AaKcy9zLXg_YN7gobX1D -> Security issue (VULNERABILITY) left for human review
+[2026-12-22T09:25:42.248Z] [GATEKEEPER] SKIP AaKcy9zLXg_YN7gobX1C -> Security issue (VULNERABILITY) left for human review
+[2026-12-22T09:25:42.249Z] [GATEKEEPER] SKIP AaKcy9zFXg_YN7gobX08 -> Security issue (VULNERABILITY) left for human review
+[2026-12-22T09:25:42.249Z] [GATEKEEPER] SKIP AaKcy9zFXg_YN7gobX09 -> Security issue (VULNERABILITY) left for human review
+[2026-12-22T09:25:42.249Z] [GATEKEEPER] SAFE AaKcy9zCXg_YN7gobX05 -> backend/src/index.ts:48
+[2026-12-22T09:25:42.249Z] [GATEKEEPER] SKIP AaKcy9zBXg_YN7gobX04 -> Security issue (VULNERABILITY) left for human review
+[2026-12-22T09:25:42.249Z] [GATEKEEPER] SKIP AaKcy9zDXg_YN7gobX06 -> Sensitive/config path blocked: backend/src/validators/authValidators.ts
+[2026-12-22T09:25:42.249Z] [GATEKEEPER] SKIP AaKcy9zGXg_YN7gobX0_ -> Security issue (CODE_SMELL) left for human review
+[2026-12-22T09:25:42.249Z] [GATEKEEPER] SKIP AaKcy9zGXg_YN7gobX1A -> Security issue (CODE_SMELL) left for human review
+[2026-12-22T09:25:42.249Z] [GATEKEEPER] SKIP AaKcy9zGXg_YN7gobX0- -> Security issue (VULNERABILITY) left for human review
+[2026-12-22T09:25:42.249Z] [GATEKEEPER] SAFE AaKcy9wpXg_YN7gobX0q -> backend/tests/test-db.ts:25
+[2026-12-22T09:25:42.250Z] Processing 2 issue(s) this run (MAX_ISSUES_PER_RUN=2).
+[2026-12-22T09:25:42.275Z] Stage 3 (Worker): Processing AaKcy9yeXg_YN7gobX0y on branch nightshift/fix-aakcy9yexg_yn7gobx0y (backend/src/controllers/marketController.ts:520)
+[2026-12-22T09:25:42.305Z] Spawning tirion CLI for AaKcy9yeXg_YN7gobX0y...
+[2026-12-22T09:25:45.152Z] [INTERRUPT] Preserving inProgress checkpoint for AaKcy9yeXg_YN7gobX0y.
+[2026-12-22T09:26:03.114Z] === Tech Debt Night Crew Started ===
+[2026-12-22T09:26:03.126Z] [CRASH-RECOVERY] Found interrupted issue in state.json: AaKcy9yeXg_YN7gobX0y
+[2026-12-22T09:26:03.138Z] Stage 1 (Scanner): Fetching open issues from SonarQube Cloud for himanshu-1629_ALIGNX...
+[2026-12-22T09:26:05.515Z] Stage 1 (Scanner): Fetched 91 open issues (total reported: 91).
+[2026-12-22T09:26:05.515Z] Stage 2 (Gatekeeper): Evaluating 91 issues...
+[2026-12-22T09:26:05.516Z] [GATEKEEPER] SKIP AaKcy9yiXg_YN7gobX00 -> Security issue (VULNERABILITY) left for human review
+[2026-12-22T09:26:05.516Z] [GATEKEEPER] SKIP AaKcy90OXg_YN7gobX1V -> Security issue (VULNERABILITY) left for human review
+[2026-12-22T09:26:05.517Z] [GATEKEEPER] SKIP AaKcy9zAXg_YN7gobX03 -> Security issue (VULNERABILITY) left for human review
+[2026-12-22T09:26:05.517Z] [GATEKEEPER] SAFE AaKcy9zjXg_YN7gobX1J -> frontend/src/components/modules/TalentAtlasModule.tsx:928
+[2026-12-22T09:26:05.519Z] [GATEKEEPER] SKIP AaKcy9ylXg_YN7gobX01 -> Security issue (VULNERABILITY) left for human review
+[2026-12-22T09:26:05.519Z] [GATEKEEPER] SKIP AaKcy9ylXg_YN7gobX02 -> Security issue (VULNERABILITY) left for human review
+[2026-12-22T09:26:05.519Z] [GATEKEEPER] SAFE AaKcy9zaXg_YN7gobX1I -> frontend/src/components/modules/RoadmapModule.tsx:1646
+[2026-12-22T09:26:05.520Z] [GATEKEEPER] SAFE AaKcy90cXg_YN7gobX1m -> frontend/src/components/modules/WhatIfModule.tsx:600
+[2026-12-22T09:26:05.520Z] [GATEKEEPER] SAFE AaKcy90cXg_YN7gobX1n -> frontend/src/components/modules/WhatIfModule.tsx:778
+[2026-12-22T09:26:05.520Z] [GATEKEEPER] SAFE AaKcy9zRXg_YN7gobX1F -> frontend/src/components/modules/RecommendationsModule.tsx:301
+[2026-12-22T09:26:05.520Z] [GATEKEEPER] SAFE AaKcy90fXg_YN7gobX1p -> frontend/src/components/modules/AptitudeModule.tsx:396
+[2026-12-22T09:26:05.520Z] [GATEKEEPER] SAFE AaKcy90YXg_YN7gobX1h -> frontend/src/components/modules/DiscoveryModule.tsx:849
+[2026-12-22T09:26:05.520Z] [GATEKEEPER] SAFE AaKcy9zpXg_YN7gobX1M -> frontend/src/components/modules/DecisionArchitecturePipeline.tsx:504
+[2026-12-22T09:26:05.520Z] [GATEKEEPER] SAFE AaKcy90RXg_YN7gobX1a -> frontend/src/components/modules/OnboardingModule.tsx:274
+[2026-12-22T09:26:05.520Z] [GATEKEEPER] SKIP AaKcy904Xg_YN7gobX2D -> Security issue (VULNERABILITY) left for human review
+[2026-12-22T09:26:05.520Z] [GATEKEEPER] SKIP AaKcy904Xg_YN7gobX2C -> Security issue (VULNERABILITY) left for human review
+[2026-12-22T09:26:05.521Z] [GATEKEEPER] SAFE AaKcy90fXg_YN7gobX1o -> frontend/src/components/modules/AptitudeModule.tsx:107
+[2026-12-22T09:26:05.521Z] [GATEKEEPER] SAFE AaKcy90YXg_YN7gobX1g -> frontend/src/components/modules/DiscoveryModule.tsx:139
+[2026-12-22T09:26:05.521Z] [GATEKEEPER] SAFE AaKcy9zjXg_YN7gobX1K -> frontend/src/components/modules/TalentAtlasModule.tsx:2064
+[2026-12-22T09:26:05.521Z] [GATEKEEPER] SAFE AaKcy9zjXg_YN7gobX1L -> frontend/src/components/modules/TalentAtlasModule.tsx:2078
+[2026-12-22T09:26:05.521Z] [GATEKEEPER] SAFE AaKcy90jXg_YN7gobX1q -> frontend/src/components/portal/ParentInvitePortal.tsx:143
+[2026-12-22T09:26:05.521Z] [GATEKEEPER] SAFE AaKcy90jXg_YN7gobX1r -> frontend/src/components/portal/ParentInvitePortal.tsx:638
+[2026-12-22T09:26:05.521Z] [GATEKEEPER] SAFE AaKcy90jXg_YN7gobX1s -> frontend/src/components/portal/ParentInvitePortal.tsx:661
+[2026-12-22T09:26:05.521Z] [GATEKEEPER] SAFE AaKcy90jXg_YN7gobX1t -> frontend/src/components/portal/ParentInvitePortal.tsx:714
+[2026-12-22T09:26:05.521Z] [GATEKEEPER] SAFE AaKcy90zXg_YN7gobX18 -> frontend/src/components/AssessmentGateModal.tsx:68
+[2026-12-22T09:26:05.521Z] [GATEKEEPER] SAFE AaKcy90zXg_YN7gobX19 -> frontend/src/components/AssessmentGateModal.tsx:86
+[2026-12-22T09:26:05.521Z] [GATEKEEPER] SAFE AaKcy90wXg_YN7gobX17 -> frontend/src/components/SubNavStepper.tsx:49
+[2026-12-22T09:26:05.522Z] [GATEKEEPER] SAFE AaKcy90qXg_YN7gobX10 -> frontend/src/components/CognitiveCoreVisualizer.tsx:246
+[2026-12-22T09:26:05.522Z] [GATEKEEPER] SAFE AaKcy90mXg_YN7gobX1w -> frontend/src/components/RefractionSpectrumInteractive.tsx:140
+[2026-12-22T09:26:05.522Z] [GATEKEEPER] SAFE AaKcy90sXg_YN7gobX11 -> frontend/src/components/SessionResumeHud.tsx:179
+[2026-12-22T09:26:05.522Z] [GATEKEEPER] SAFE AaKcy90sXg_YN7gobX12 -> frontend/src/components/SessionResumeHud.tsx:200
+[2026-12-22T09:26:05.522Z] [GATEKEEPER] SAFE AaKcy90sXg_YN7gobX13 -> frontend/src/components/SessionResumeHud.tsx:221
+[2026-12-22T09:26:05.522Z] [GATEKEEPER] SAFE AaKcy90sXg_YN7gobX14 -> frontend/src/components/SessionResumeHud.tsx:242
+[2026-12-22T09:26:05.522Z] [GATEKEEPER] SAFE AaKcy90sXg_YN7gobX15 -> frontend/src/components/SessionResumeHud.tsx:263
+[2026-12-22T09:26:05.522Z] [GATEKEEPER] SAFE AaKcy9zRXg_YN7gobX1G -> frontend/src/components/modules/RecommendationsModule.tsx:432
+[2026-12-22T09:26:05.522Z] [GATEKEEPER] SAFE AaKcy9zRXg_YN7gobX1H -> frontend/src/components/modules/RecommendationsModule.tsx:633
+[2026-12-22T09:26:05.522Z] [GATEKEEPER] SAFE AaKcy90vXg_YN7gobX16 -> frontend/src/components/Header.tsx:145
+[2026-12-22T09:26:05.522Z] [GATEKEEPER] SAFE AaKcy9zJXg_YN7gobX1B -> backend/src/engine/scoringEngine.ts:273
+[2026-12-22T09:26:05.522Z] [GATEKEEPER] SAFE AaKcy9zEXg_YN7gobX07 -> backend/src/validators/parentValidators.ts:36
+[2026-12-22T09:26:05.523Z] [GATEKEEPER] SKIP AaKcy908Xg_YN7gobX2E -> Security issue (VULNERABILITY) left for human review
+[2026-12-22T09:26:05.523Z] [GATEKEEPER] SAFE AaKcy90OXg_YN7gobX1N -> frontend/src/components/modules/ParentModule.tsx:1497
+[2026-12-22T09:26:05.523Z] [GATEKEEPER] SAFE AaKcy90OXg_YN7gobX1O -> frontend/src/components/modules/ParentModule.tsx:1520
+[2026-12-22T09:26:05.523Z] [GATEKEEPER] SAFE AaKcy90OXg_YN7gobX1P -> frontend/src/components/modules/ParentModule.tsx:1542
+[2026-12-22T09:26:05.523Z] [GATEKEEPER] SAFE AaKcy90OXg_YN7gobX1Q -> frontend/src/components/modules/ParentModule.tsx:1641
+[2026-12-22T09:26:05.523Z] [GATEKEEPER] SAFE AaKcy90OXg_YN7gobX1R -> frontend/src/components/modules/ParentModule.tsx:1665
+[2026-12-22T09:26:05.523Z] [GATEKEEPER] SAFE AaKcy90OXg_YN7gobX1S -> frontend/src/components/modules/ParentModule.tsx:1689
+[2026-12-22T09:26:05.523Z] [GATEKEEPER] SAFE AaKcy90OXg_YN7gobX1T -> frontend/src/components/modules/ParentModule.tsx:1718
+[2026-12-22T09:26:05.523Z] [GATEKEEPER] SAFE AaKcy90OXg_YN7gobX1U -> frontend/src/components/modules/ParentModule.tsx:1738
+[2026-12-22T09:26:05.523Z] [GATEKEEPER] SKIP AaKcy901Xg_YN7gobX1- -> Sensitive/config path blocked: frontend/src/components/auth/AuthModal.tsx
+[2026-12-22T09:26:05.523Z] [GATEKEEPER] SKIP AaKcy901Xg_YN7gobX1_ -> Sensitive/config path blocked: frontend/src/components/auth/AuthModal.tsx
+[2026-12-22T09:26:05.523Z] [GATEKEEPER] SKIP AaKcy901Xg_YN7gobX2A -> Sensitive/config path blocked: frontend/src/components/auth/AuthModal.tsx
+[2026-12-22T09:26:05.523Z] [GATEKEEPER] SKIP AaKcy901Xg_YN7gobX2B -> Sensitive/config path blocked: frontend/src/components/auth/AuthModal.tsx
+[2026-12-22T09:26:05.523Z] [GATEKEEPER] SAFE AaKcy90TXg_YN7gobX1f -> frontend/src/components/modules/CareerTwinModule.tsx:277
+[2026-12-22T09:26:05.523Z] [GATEKEEPER] SAFE AaKcy90cXg_YN7gobX1i -> frontend/src/components/modules/WhatIfModule.tsx:443
+[2026-12-22T09:26:05.524Z] [GATEKEEPER] SAFE AaKcy90cXg_YN7gobX1j -> frontend/src/components/modules/WhatIfModule.tsx:473
+[2026-12-22T09:26:05.524Z] [GATEKEEPER] SAFE AaKcy90cXg_YN7gobX1k -> frontend/src/components/modules/WhatIfModule.tsx:510
+[2026-12-22T09:26:05.524Z] [GATEKEEPER] SAFE AaKcy90cXg_YN7gobX1l -> frontend/src/components/modules/WhatIfModule.tsx:542
+[2026-12-22T09:26:05.524Z] [GATEKEEPER] SAFE AaKcy90lXg_YN7gobX1u -> frontend/src/components/DualPlaneConstraintVisualizer.tsx:155
+[2026-12-22T09:26:05.524Z] [GATEKEEPER] SAFE AaKcy90lXg_YN7gobX1v -> frontend/src/components/DualPlaneConstraintVisualizer.tsx:178
+[2026-12-22T09:26:05.524Z] [GATEKEEPER] SAFE AaKcy90oXg_YN7gobX1x -> frontend/src/components/TrajectoryBifurcationInteractive.tsx:69
+[2026-12-22T09:26:05.524Z] [GATEKEEPER] SAFE AaKcy90oXg_YN7gobX1y -> frontend/src/components/TrajectoryBifurcationInteractive.tsx:88
+[2026-12-22T09:26:05.524Z] [GATEKEEPER] SAFE AaKcy90oXg_YN7gobX1z -> frontend/src/components/TrajectoryBifurcationInteractive.tsx:107
+[2026-12-22T09:26:05.524Z] [GATEKEEPER] SAFE AaKcy90RXg_YN7gobX1W -> frontend/src/components/modules/OnboardingModule.tsx:200
+[2026-12-22T09:26:05.524Z] [GATEKEEPER] SAFE AaKcy90RXg_YN7gobX1X -> frontend/src/components/modules/OnboardingModule.tsx:221
+[2026-12-22T09:26:05.524Z] [GATEKEEPER] SAFE AaKcy90RXg_YN7gobX1Y -> frontend/src/components/modules/OnboardingModule.tsx:242
+[2026-12-22T09:26:05.524Z] [GATEKEEPER] SAFE AaKcy90RXg_YN7gobX1Z -> frontend/src/components/modules/OnboardingModule.tsx:263
+[2026-12-22T09:26:05.524Z] [GATEKEEPER] SAFE AaKcy90RXg_YN7gobX1b -> frontend/src/components/modules/OnboardingModule.tsx:307
+[2026-12-22T09:26:05.524Z] [GATEKEEPER] SAFE AaKcy90RXg_YN7gobX1c -> frontend/src/components/modules/OnboardingModule.tsx:331
+[2026-12-22T09:26:05.525Z] [GATEKEEPER] SAFE AaKcy90RXg_YN7gobX1d -> frontend/src/components/modules/OnboardingModule.tsx:358
+[2026-12-22T09:26:05.525Z] [GATEKEEPER] SAFE AaKcy90RXg_YN7gobX1e -> frontend/src/components/modules/OnboardingModule.tsx:380
+[2026-12-22T09:26:05.525Z] [GATEKEEPER] SKIP AaKcy9yYXg_YN7gobX0x -> Security issue (VULNERABILITY) left for human review
+[2026-12-22T09:26:05.525Z] [GATEKEEPER] SKIP AaKcy9yYXg_YN7gobX0v -> Security issue (VULNERABILITY) left for human review
+[2026-12-22T09:26:05.525Z] [GATEKEEPER] SKIP AaKcy9yYXg_YN7gobX0w -> Security issue (VULNERABILITY) left for human review
+[2026-12-22T09:26:05.525Z] [GATEKEEPER] SAFE AaKcy9yTXg_YN7gobX0t -> backend/src/services/llmService.ts:129
+[2026-12-22T09:26:05.525Z] [GATEKEEPER] SAFE AaKcy9yTXg_YN7gobX0u -> backend/src/services/llmService.ts:209
+[2026-12-22T09:26:05.525Z] [GATEKEEPER] SAFE AaKcy9x-Xg_YN7gobX0r -> backend/engine/dna_generator.py:30
+[2026-12-22T09:26:05.525Z] [GATEKEEPER] SAFE AaKcy9x-Xg_YN7gobX0s -> backend/engine/dna_generator.py:30
+[2026-12-22T09:26:05.525Z] [GATEKEEPER] SKIP AaKcy9zLXg_YN7gobX1E -> Security issue (VULNERABILITY) left for human review
+[2026-12-22T09:26:05.525Z] [GATEKEEPER] SKIP AaKcy9zLXg_YN7gobX1D -> Security issue (VULNERABILITY) left for human review
+[2026-12-22T09:26:05.525Z] [GATEKEEPER] SKIP AaKcy9zLXg_YN7gobX1C -> Security issue (VULNERABILITY) left for human review
+[2026-12-22T09:26:05.526Z] [GATEKEEPER] SKIP AaKcy9zFXg_YN7gobX08 -> Security issue (VULNERABILITY) left for human review
+[2026-12-22T09:26:05.526Z] [GATEKEEPER] SKIP AaKcy9zFXg_YN7gobX09 -> Security issue (VULNERABILITY) left for human review
+[2026-12-22T09:26:05.526Z] [GATEKEEPER] SAFE AaKcy9zCXg_YN7gobX05 -> backend/src/index.ts:48
+[2026-12-22T09:26:05.526Z] [GATEKEEPER] SKIP AaKcy9zBXg_YN7gobX04 -> Security issue (VULNERABILITY) left for human review
+[2026-12-22T09:26:05.526Z] [GATEKEEPER] SKIP AaKcy9zDXg_YN7gobX06 -> Sensitive/config path blocked: backend/src/validators/authValidators.ts
+[2026-12-22T09:26:05.526Z] [GATEKEEPER] SKIP AaKcy9zGXg_YN7gobX0_ -> Security issue (CODE_SMELL) left for human review
+[2026-12-22T09:26:05.526Z] [GATEKEEPER] SKIP AaKcy9zGXg_YN7gobX1A -> Security issue (CODE_SMELL) left for human review
+[2026-12-22T09:26:05.526Z] [GATEKEEPER] SKIP AaKcy9zGXg_YN7gobX0- -> Security issue (VULNERABILITY) left for human review
+[2026-12-22T09:26:05.526Z] [GATEKEEPER] SAFE AaKcy9wpXg_YN7gobX0q -> backend/tests/test-db.ts:25
+[2026-12-22T09:26:05.527Z] Processing 2 issue(s) this run (MAX_ISSUES_PER_RUN=2).
+[2026-12-22T09:26:05.548Z] Stage 3 (Worker) [CRASH-RECOVERY]: Resuming AaKcy9yeXg_YN7gobX0y on branch nightshift/fix-aakcy9yexg_yn7gobx0y (backend/src/controllers/marketController.ts:520)
+[2026-12-22T09:26:05.594Z] Spawning tirion CLI for AaKcy9yeXg_YN7gobX0y...
+[2026-12-22T09:26:26.964Z] Running "npm run typecheck" inside backend/...
+[2026-12-22T09:26:28.187Z] Running "npm run build" inside backend/...
+[2026-12-22T09:26:31.864Z] Pushed nightshift/fix-aakcy9yexg_yn7gobx0y to origin.
+[2026-12-22T09:26:31.891Z] Stage 4 (Verifier): Completed AaKcy9yeXg_YN7gobX0y (crash-recovered).
+[2026-12-22T09:26:31.892Z] Stage 4 (Reporter): Updated /Users/himanshusingh/project/nightshift-tech-debt-crew/runs/morning-report.md.
+[2026-12-22T09:26:31.892Z] Pacing: waiting 5000ms before next issue...
+[2026-12-22T09:26:36.924Z] Stage 3 (Worker): Processing AaKcy9zjXg_YN7gobX1J on branch nightshift/fix-aakcy9zjxg_yn7gobx1j (frontend/src/components/modules/TalentAtlasModule.tsx:928)
+[2026-12-22T09:26:36.958Z] Spawning tirion CLI for AaKcy9zjXg_YN7gobX1J...
+[2026-12-22T09:27:51.732Z] Running "npm run build" inside frontend/...
+[2026-12-22T09:27:53.515Z] Running scoped oxlint on: src/components/modules/TalentAtlasModule.tsx
+[2026-12-22T09:27:56.268Z] Pushed nightshift/fix-aakcy9zjxg_yn7gobx1j to origin.
+[2026-12-22T09:27:56.296Z] Stage 4 (Verifier): Completed AaKcy9zjXg_YN7gobX1J (fixed).
+[2026-12-22T09:27:56.296Z] Stage 4 (Reporter): Updated /Users/himanshusingh/project/nightshift-tech-debt-crew/runs/morning-report.md.
+[2026-12-22T09:27:56.297Z] Stage 4 (Reporter): Updated /Users/himanshusingh/project/nightshift-tech-debt-crew/runs/morning-report.md.
+[2026-12-22T09:27:56.297Z] === Tech Debt Night Crew Completed ===
+[2026-12-22T09:40:09.056Z] === Tech Debt Night Crew Started ===
+[2026-12-22T09:40:09.496Z] Stage 1 (Scanner): Fetching open issues from SonarQube Cloud for himanshu-1629_ALIGNX...
+[2026-12-22T09:40:09.917Z] Stage 1 (Scanner): Fetched 91 open issues (total reported: 91).
+[2026-12-22T09:40:09.918Z] Stage 2 (Gatekeeper): Evaluating 91 issues...
+[2026-12-22T09:40:09.918Z] [GATEKEEPER] SKIP AaKcy9yiXg_YN7gobX00 -> Security issue (VULNERABILITY) left for human review
+[2026-12-22T09:40:09.918Z] [GATEKEEPER] SKIP AaKcy90OXg_YN7gobX1V -> Security issue (VULNERABILITY) left for human review
+[2026-12-22T09:40:09.918Z] [GATEKEEPER] SKIP AaKcy9zAXg_YN7gobX03 -> Security issue (VULNERABILITY) left for human review
+[2026-12-22T09:40:09.918Z] [GATEKEEPER] SKIP AaKcy9ylXg_YN7gobX01 -> Security issue (VULNERABILITY) left for human review
+[2026-12-22T09:40:09.919Z] [GATEKEEPER] SKIP AaKcy9ylXg_YN7gobX02 -> Security issue (VULNERABILITY) left for human review
+[2026-12-22T09:40:09.919Z] [GATEKEEPER] SAFE AaKcy9zaXg_YN7gobX1I -> frontend/src/components/modules/RoadmapModule.tsx:1646
+[2026-12-22T09:40:09.919Z] [GATEKEEPER] SAFE AaKcy90cXg_YN7gobX1m -> frontend/src/components/modules/WhatIfModule.tsx:600
+[2026-12-22T09:40:09.920Z] [GATEKEEPER] SAFE AaKcy90cXg_YN7gobX1n -> frontend/src/components/modules/WhatIfModule.tsx:778
+[2026-12-22T09:40:09.920Z] [GATEKEEPER] SAFE AaKcy9zRXg_YN7gobX1F -> frontend/src/components/modules/RecommendationsModule.tsx:301
+[2026-12-22T09:40:09.920Z] [GATEKEEPER] SAFE AaKcy90fXg_YN7gobX1p -> frontend/src/components/modules/AptitudeModule.tsx:396
+[2026-12-22T09:40:09.920Z] [GATEKEEPER] SAFE AaKcy90YXg_YN7gobX1h -> frontend/src/components/modules/DiscoveryModule.tsx:849
+[2026-12-22T09:40:09.920Z] [GATEKEEPER] SAFE AaKcy9zpXg_YN7gobX1M -> frontend/src/components/modules/DecisionArchitecturePipeline.tsx:504
+[2026-12-22T09:40:09.920Z] [GATEKEEPER] SAFE AaKcy90RXg_YN7gobX1a -> frontend/src/components/modules/OnboardingModule.tsx:274
+[2026-12-22T09:40:09.920Z] [GATEKEEPER] SKIP AaKcy904Xg_YN7gobX2D -> Security issue (VULNERABILITY) left for human review
+[2026-12-22T09:40:09.920Z] [GATEKEEPER] SKIP AaKcy904Xg_YN7gobX2C -> Security issue (VULNERABILITY) left for human review
+[2026-12-22T09:40:09.920Z] [GATEKEEPER] SAFE AaKcy90fXg_YN7gobX1o -> frontend/src/components/modules/AptitudeModule.tsx:107
+[2026-12-22T09:40:09.920Z] [GATEKEEPER] SAFE AaKcy90YXg_YN7gobX1g -> frontend/src/components/modules/DiscoveryModule.tsx:139
+[2026-12-22T09:40:09.921Z] [GATEKEEPER] SAFE AaKcy9zjXg_YN7gobX1K -> frontend/src/components/modules/TalentAtlasModule.tsx:2064
+[2026-12-22T09:40:09.921Z] [GATEKEEPER] SAFE AaKcy9zjXg_YN7gobX1L -> frontend/src/components/modules/TalentAtlasModule.tsx:2078
+[2026-12-22T09:40:09.921Z] [GATEKEEPER] SAFE AaKcy90jXg_YN7gobX1q -> frontend/src/components/portal/ParentInvitePortal.tsx:143
+[2026-12-22T09:40:09.921Z] [GATEKEEPER] SAFE AaKcy90jXg_YN7gobX1r -> frontend/src/components/portal/ParentInvitePortal.tsx:638
+[2026-12-22T09:40:09.921Z] [GATEKEEPER] SAFE AaKcy90jXg_YN7gobX1s -> frontend/src/components/portal/ParentInvitePortal.tsx:661
+[2026-12-22T09:40:09.921Z] [GATEKEEPER] SAFE AaKcy90jXg_YN7gobX1t -> frontend/src/components/portal/ParentInvitePortal.tsx:714
+[2026-12-22T09:40:09.921Z] [GATEKEEPER] SAFE AaKcy90zXg_YN7gobX18 -> frontend/src/components/AssessmentGateModal.tsx:68
+[2026-12-22T09:40:09.921Z] [GATEKEEPER] SAFE AaKcy90zXg_YN7gobX19 -> frontend/src/components/AssessmentGateModal.tsx:86
+[2026-12-22T09:40:09.921Z] [GATEKEEPER] SAFE AaKcy90wXg_YN7gobX17 -> frontend/src/components/SubNavStepper.tsx:49
+[2026-12-22T09:40:09.921Z] [GATEKEEPER] SAFE AaKcy90qXg_YN7gobX10 -> frontend/src/components/CognitiveCoreVisualizer.tsx:246
+[2026-12-22T09:40:09.921Z] [GATEKEEPER] SAFE AaKcy90mXg_YN7gobX1w -> frontend/src/components/RefractionSpectrumInteractive.tsx:140
+[2026-12-22T09:40:09.921Z] [GATEKEEPER] SAFE AaKcy90sXg_YN7gobX11 -> frontend/src/components/SessionResumeHud.tsx:179
+[2026-12-22T09:40:09.921Z] [GATEKEEPER] SAFE AaKcy90sXg_YN7gobX12 -> frontend/src/components/SessionResumeHud.tsx:200
+[2026-12-22T09:40:09.922Z] [GATEKEEPER] SAFE AaKcy90sXg_YN7gobX13 -> frontend/src/components/SessionResumeHud.tsx:221
+[2026-12-22T09:40:09.922Z] [GATEKEEPER] SAFE AaKcy90sXg_YN7gobX14 -> frontend/src/components/SessionResumeHud.tsx:242
+[2026-12-22T09:40:09.922Z] [GATEKEEPER] SAFE AaKcy90sXg_YN7gobX15 -> frontend/src/components/SessionResumeHud.tsx:263
+[2026-12-22T09:40:09.922Z] [GATEKEEPER] SAFE AaKcy9zRXg_YN7gobX1G -> frontend/src/components/modules/RecommendationsModule.tsx:432
+[2026-12-22T09:40:09.922Z] [GATEKEEPER] SAFE AaKcy9zRXg_YN7gobX1H -> frontend/src/components/modules/RecommendationsModule.tsx:633
+[2026-12-22T09:40:09.922Z] [GATEKEEPER] SAFE AaKcy90vXg_YN7gobX16 -> frontend/src/components/Header.tsx:145
+[2026-12-22T09:40:09.922Z] [GATEKEEPER] SAFE AaKcy9zJXg_YN7gobX1B -> backend/src/engine/scoringEngine.ts:273
+[2026-12-22T09:40:09.922Z] [GATEKEEPER] SAFE AaKcy9zEXg_YN7gobX07 -> backend/src/validators/parentValidators.ts:36
+[2026-12-22T09:40:09.922Z] [GATEKEEPER] SKIP AaKcy908Xg_YN7gobX2E -> Security issue (VULNERABILITY) left for human review
+[2026-12-22T09:40:09.922Z] [GATEKEEPER] SAFE AaKcy90OXg_YN7gobX1N -> frontend/src/components/modules/ParentModule.tsx:1497
+[2026-12-22T09:40:09.922Z] [GATEKEEPER] SAFE AaKcy90OXg_YN7gobX1O -> frontend/src/components/modules/ParentModule.tsx:1520
+[2026-12-22T09:40:09.922Z] [GATEKEEPER] SAFE AaKcy90OXg_YN7gobX1P -> frontend/src/components/modules/ParentModule.tsx:1542
+[2026-12-22T09:40:09.922Z] [GATEKEEPER] SAFE AaKcy90OXg_YN7gobX1Q -> frontend/src/components/modules/ParentModule.tsx:1641
+[2026-12-22T09:40:09.922Z] [GATEKEEPER] SAFE AaKcy90OXg_YN7gobX1R -> frontend/src/components/modules/ParentModule.tsx:1665
+[2026-12-22T09:40:09.923Z] [GATEKEEPER] SAFE AaKcy90OXg_YN7gobX1S -> frontend/src/components/modules/ParentModule.tsx:1689
+[2026-12-22T09:40:09.923Z] [GATEKEEPER] SAFE AaKcy90OXg_YN7gobX1T -> frontend/src/components/modules/ParentModule.tsx:1718
+[2026-12-22T09:40:09.923Z] [GATEKEEPER] SAFE AaKcy90OXg_YN7gobX1U -> frontend/src/components/modules/ParentModule.tsx:1738
+[2026-12-22T09:40:09.923Z] [GATEKEEPER] SKIP AaKcy901Xg_YN7gobX1- -> Sensitive/config path blocked: frontend/src/components/auth/AuthModal.tsx
+[2026-12-22T09:40:09.923Z] [GATEKEEPER] SKIP AaKcy901Xg_YN7gobX1_ -> Sensitive/config path blocked: frontend/src/components/auth/AuthModal.tsx
+[2026-12-22T09:40:09.923Z] [GATEKEEPER] SKIP AaKcy901Xg_YN7gobX2A -> Sensitive/config path blocked: frontend/src/components/auth/AuthModal.tsx
+[2026-12-22T09:40:09.923Z] [GATEKEEPER] SKIP AaKcy901Xg_YN7gobX2B -> Sensitive/config path blocked: frontend/src/components/auth/AuthModal.tsx
+[2026-12-22T09:40:09.923Z] [GATEKEEPER] SAFE AaKcy90TXg_YN7gobX1f -> frontend/src/components/modules/CareerTwinModule.tsx:277
+[2026-12-22T09:40:09.923Z] [GATEKEEPER] SAFE AaKcy90cXg_YN7gobX1i -> frontend/src/components/modules/WhatIfModule.tsx:443
+[2026-12-22T09:40:09.923Z] [GATEKEEPER] SAFE AaKcy90cXg_YN7gobX1j -> frontend/src/components/modules/WhatIfModule.tsx:473
+[2026-12-22T09:40:09.923Z] [GATEKEEPER] SAFE AaKcy90cXg_YN7gobX1k -> frontend/src/components/modules/WhatIfModule.tsx:510
+[2026-12-22T09:40:09.923Z] [GATEKEEPER] SAFE AaKcy90cXg_YN7gobX1l -> frontend/src/components/modules/WhatIfModule.tsx:542
+[2026-12-22T09:40:09.923Z] [GATEKEEPER] SAFE AaKcy90lXg_YN7gobX1u -> frontend/src/components/DualPlaneConstraintVisualizer.tsx:155
+[2026-12-22T09:40:09.923Z] [GATEKEEPER] SAFE AaKcy90lXg_YN7gobX1v -> frontend/src/components/DualPlaneConstraintVisualizer.tsx:178
+[2026-12-22T09:40:09.924Z] [GATEKEEPER] SAFE AaKcy90oXg_YN7gobX1x -> frontend/src/components/TrajectoryBifurcationInteractive.tsx:69
+[2026-12-22T09:40:09.924Z] [GATEKEEPER] SAFE AaKcy90oXg_YN7gobX1y -> frontend/src/components/TrajectoryBifurcationInteractive.tsx:88
+[2026-12-22T09:40:09.924Z] [GATEKEEPER] SAFE AaKcy90oXg_YN7gobX1z -> frontend/src/components/TrajectoryBifurcationInteractive.tsx:107
+[2026-12-22T09:40:09.924Z] [GATEKEEPER] SAFE AaKcy90RXg_YN7gobX1W -> frontend/src/components/modules/OnboardingModule.tsx:200
+[2026-12-22T09:40:09.924Z] [GATEKEEPER] SAFE AaKcy90RXg_YN7gobX1X -> frontend/src/components/modules/OnboardingModule.tsx:221
+[2026-12-22T09:40:09.924Z] [GATEKEEPER] SAFE AaKcy90RXg_YN7gobX1Y -> frontend/src/components/modules/OnboardingModule.tsx:242
+[2026-12-22T09:40:09.924Z] [GATEKEEPER] SAFE AaKcy90RXg_YN7gobX1Z -> frontend/src/components/modules/OnboardingModule.tsx:263
+[2026-12-22T09:40:09.924Z] [GATEKEEPER] SAFE AaKcy90RXg_YN7gobX1b -> frontend/src/components/modules/OnboardingModule.tsx:307
+[2026-12-22T09:40:09.924Z] [GATEKEEPER] SAFE AaKcy90RXg_YN7gobX1c -> frontend/src/components/modules/OnboardingModule.tsx:331
+[2026-12-22T09:40:09.924Z] [GATEKEEPER] SAFE AaKcy90RXg_YN7gobX1d -> frontend/src/components/modules/OnboardingModule.tsx:358
+[2026-12-22T09:40:09.924Z] [GATEKEEPER] SAFE AaKcy90RXg_YN7gobX1e -> frontend/src/components/modules/OnboardingModule.tsx:380
+[2026-12-22T09:40:09.924Z] [GATEKEEPER] SKIP AaKcy9yYXg_YN7gobX0x -> Security issue (VULNERABILITY) left for human review
+[2026-12-22T09:40:09.924Z] [GATEKEEPER] SKIP AaKcy9yYXg_YN7gobX0v -> Security issue (VULNERABILITY) left for human review
+[2026-12-22T09:40:09.924Z] [GATEKEEPER] SKIP AaKcy9yYXg_YN7gobX0w -> Security issue (VULNERABILITY) left for human review
+[2026-12-22T09:40:09.924Z] [GATEKEEPER] SAFE AaKcy9yTXg_YN7gobX0t -> backend/src/services/llmService.ts:129
+[2026-12-22T09:40:09.924Z] [GATEKEEPER] SAFE AaKcy9yTXg_YN7gobX0u -> backend/src/services/llmService.ts:209
+[2026-12-22T09:40:09.925Z] [GATEKEEPER] SAFE AaKcy9x-Xg_YN7gobX0r -> backend/engine/dna_generator.py:30
+[2026-12-22T09:40:09.925Z] [GATEKEEPER] SAFE AaKcy9x-Xg_YN7gobX0s -> backend/engine/dna_generator.py:30
+[2026-12-22T09:40:09.925Z] [GATEKEEPER] SKIP AaKcy9zLXg_YN7gobX1E -> Security issue (VULNERABILITY) left for human review
+[2026-12-22T09:40:09.925Z] [GATEKEEPER] SKIP AaKcy9zLXg_YN7gobX1D -> Security issue (VULNERABILITY) left for human review
+[2026-12-22T09:40:09.925Z] [GATEKEEPER] SKIP AaKcy9zLXg_YN7gobX1C -> Security issue (VULNERABILITY) left for human review
+[2026-12-22T09:40:09.925Z] [GATEKEEPER] SKIP AaKcy9zFXg_YN7gobX08 -> Security issue (VULNERABILITY) left for human review
+[2026-12-22T09:40:09.925Z] [GATEKEEPER] SKIP AaKcy9zFXg_YN7gobX09 -> Security issue (VULNERABILITY) left for human review
+[2026-12-22T09:40:09.925Z] [GATEKEEPER] SAFE AaKcy9zCXg_YN7gobX05 -> backend/src/index.ts:48
+[2026-12-22T09:40:09.925Z] [GATEKEEPER] SKIP AaKcy9zBXg_YN7gobX04 -> Security issue (VULNERABILITY) left for human review
+[2026-12-22T09:40:09.925Z] [GATEKEEPER] SKIP AaKcy9zDXg_YN7gobX06 -> Sensitive/config path blocked: backend/src/validators/authValidators.ts
+[2026-12-22T09:40:09.925Z] [GATEKEEPER] SKIP AaKcy9zGXg_YN7gobX0_ -> Security issue (CODE_SMELL) left for human review
+[2026-12-22T09:40:09.925Z] [GATEKEEPER] SKIP AaKcy9zGXg_YN7gobX1A -> Security issue (CODE_SMELL) left for human review
+[2026-12-22T09:40:09.925Z] [GATEKEEPER] SKIP AaKcy9zGXg_YN7gobX0- -> Security issue (VULNERABILITY) left for human review
+[2026-12-22T09:40:09.925Z] [GATEKEEPER] SAFE AaKcy9wpXg_YN7gobX0q -> backend/tests/test-db.ts:25
+[2026-12-22T09:40:09.926Z] Processing 63 issue(s) this run (MAX_ISSUES_PER_RUN=100).
+[2026-12-22T09:40:10.201Z] Stage 3 (Worker): Processing AaKcy9zaXg_YN7gobX1I on branch nightshift/fix-aakcy9zaxg_yn7gobx1i (frontend/src/components/modules/RoadmapModule.tsx:1646)
+[2026-12-22T09:40:10.234Z] Spawning tirion CLI for AaKcy9zaXg_YN7gobX1I...
+[2026-12-22T09:42:11.918Z] Issue AaKcy9zaXg_YN7gobX1I failed: Command failed: tirion --prompt Fix SonarQube issue AaKcy9zaXg_YN7gobX1I in frontend/src/components/modules/RoadmapModule.tsx around line 1646: Avoid non-native interactive elements. If using native HTML is not possible, add an appropriate role and support for tabbing, mouse, keyboard, and touch inputs to an interactive content element.. Make the smallest clean fix only in frontend/src/components/modules/RoadmapModule.tsx. Do not touch .env, auth, security, or config files. Do not commit or push. --format result-json
+[2026-12-22T09:42:12.220Z] Stage 4 (Reporter): Updated /Users/himanshusingh/project/nightshift-tech-debt-crew/runs/morning-report.md.
+[2026-12-22T09:42:12.220Z] Pacing: waiting 300000ms before next issue...
+[2026-12-22T09:47:12.786Z] Stage 3 (Worker): Processing AaKcy90cXg_YN7gobX1m on branch nightshift/fix-aakcy90cxg_yn7gobx1m (frontend/src/components/modules/WhatIfModule.tsx:600)
+[2026-12-22T09:47:12.832Z] Spawning tirion CLI for AaKcy90cXg_YN7gobX1m...
+[2026-12-22T09:47:48.603Z] Running "npm run build" inside frontend/...
+[2026-12-22T09:47:50.458Z] Running scoped oxlint on: src/components/modules/WhatIfModule.tsx
+[2026-12-22T09:47:53.241Z] Pushed nightshift/fix-aakcy90cxg_yn7gobx1m to origin.
+[2026-12-22T09:47:53.274Z] Stage 4 (Verifier): Completed AaKcy90cXg_YN7gobX1m (fixed).
+[2026-12-22T09:47:53.275Z] Stage 4 (Reporter): Updated /Users/himanshusingh/project/nightshift-tech-debt-crew/runs/morning-report.md.
+[2026-12-22T09:47:53.275Z] Pacing: waiting 300000ms before next issue...
+[2026-12-22T09:52:54.695Z] Stage 3 (Worker): Processing AaKcy90cXg_YN7gobX1n on branch nightshift/fix-aakcy90cxg_yn7gobx1n (frontend/src/components/modules/WhatIfModule.tsx:778)
+[2026-12-22T09:52:54.734Z] Spawning tirion CLI for AaKcy90cXg_YN7gobX1n...
+[2026-12-22T09:53:34.805Z] Issue AaKcy90cXg_YN7gobX1n failed: Command failed: tirion --prompt Fix SonarQube issue AaKcy90cXg_YN7gobX1n in frontend/src/components/modules/WhatIfModule.tsx around line 778: Avoid non-native interactive elements. If using native HTML is not possible, add an appropriate role and support for tabbing, mouse, keyboard, and touch inputs to an interactive content element.. Make the smallest clean fix only in frontend/src/components/modules/WhatIfModule.tsx. Do not touch .env, auth, security, or config files. Do not commit or push. --format result-json
+[2026-12-22T09:53:35.310Z] Stage 4 (Reporter): Updated /Users/himanshusingh/project/nightshift-tech-debt-crew/runs/morning-report.md.
+[2026-12-22T09:53:35.310Z] Pacing: waiting 300000ms before next issue...
+[2026-12-22T09:58:36.258Z] Stage 3 (Worker): Processing AaKcy9zRXg_YN7gobX1F on branch nightshift/fix-aakcy9zrxg_yn7gobx1f (frontend/src/components/modules/RecommendationsModule.tsx:301)
+[2026-12-22T09:58:36.296Z] Spawning tirion CLI for AaKcy9zRXg_YN7gobX1F...
+[2026-12-22T09:59:25.888Z] Running "npm run build" inside frontend/...
+[2026-12-22T09:59:27.622Z] Running scoped oxlint on: src/components/modules/RecommendationsModule.tsx
+[2026-12-22T09:59:27.936Z] Issue AaKcy9zRXg_YN7gobX1F failed: Command failed: npx --no-install oxlint src/components/modules/RecommendationsModule.tsx
+[2026-12-22T09:59:28.167Z] Stage 4 (Reporter): Updated /Users/himanshusingh/project/nightshift-tech-debt-crew/runs/morning-report.md.
+[2026-12-22T09:59:28.168Z] Pacing: waiting 300000ms before next issue...
+[2026-12-22T10:04:29.283Z] Stage 3 (Worker): Processing AaKcy90fXg_YN7gobX1p on branch nightshift/fix-aakcy90fxg_yn7gobx1p (frontend/src/components/modules/AptitudeModule.tsx:396)
+[2026-12-22T10:04:29.323Z] Spawning tirion CLI for AaKcy90fXg_YN7gobX1p...
+[2026-12-22T10:05:36.317Z] Running "npm run build" inside frontend/...
+[2026-12-22T10:05:38.071Z] Running scoped oxlint on: src/components/modules/AptitudeModule.tsx
+[2026-12-22T10:05:40.626Z] Pushed nightshift/fix-aakcy90fxg_yn7gobx1p to origin.
+[2026-12-22T10:05:40.658Z] Stage 4 (Verifier): Completed AaKcy90fXg_YN7gobX1p (fixed).
+[2026-12-22T10:05:40.659Z] Stage 4 (Reporter): Updated /Users/himanshusingh/project/nightshift-tech-debt-crew/runs/morning-report.md.
+[2026-12-22T10:05:40.659Z] Pacing: waiting 300000ms before next issue...
+[2026-12-22T10:10:41.341Z] Stage 3 (Worker): Processing AaKcy90YXg_YN7gobX1h on branch nightshift/fix-aakcy90yxg_yn7gobx1h (frontend/src/components/modules/DiscoveryModule.tsx:849)
+[2026-12-22T10:10:41.381Z] Spawning tirion CLI for AaKcy90YXg_YN7gobX1h...
+[2026-12-22T10:12:03.572Z] Running "npm run build" inside frontend/...
+[2026-12-22T10:12:05.353Z] Running scoped oxlint on: src/components/modules/DiscoveryModule.tsx
+[2026-12-22T10:12:07.708Z] Pushed nightshift/fix-aakcy90yxg_yn7gobx1h to origin.
+[2026-12-22T10:12:07.744Z] Stage 4 (Verifier): Completed AaKcy90YXg_YN7gobX1h (fixed).
+[2026-12-22T10:12:07.744Z] Stage 4 (Reporter): Updated /Users/himanshusingh/project/nightshift-tech-debt-crew/runs/morning-report.md.
+[2026-12-22T10:12:07.744Z] Pacing: waiting 300000ms before next issue...
+[2026-12-22T10:17:08.390Z] Stage 3 (Worker): Processing AaKcy9zpXg_YN7gobX1M on branch nightshift/fix-aakcy9zpxg_yn7gobx1m (frontend/src/components/modules/DecisionArchitecturePipeline.tsx:504)
+[2026-12-22T10:17:08.431Z] Spawning tirion CLI for AaKcy9zpXg_YN7gobX1M...
+[2026-12-22T10:17:45.200Z] Running "npm run build" inside frontend/...
+[2026-12-22T10:17:46.994Z] Running scoped oxlint on: src/components/modules/DecisionArchitecturePipeline.tsx
+[2026-12-22T10:17:49.510Z] Pushed nightshift/fix-aakcy9zpxg_yn7gobx1m to origin.
+[2026-12-22T10:17:49.544Z] Stage 4 (Verifier): Completed AaKcy9zpXg_YN7gobX1M (fixed).
+[2026-12-22T10:17:49.544Z] Stage 4 (Reporter): Updated /Users/himanshusingh/project/nightshift-tech-debt-crew/runs/morning-report.md.
+[2026-12-22T10:17:49.544Z] Pacing: waiting 300000ms before next issue...
+[2026-12-22T10:22:50.035Z] Stage 3 (Worker): Processing AaKcy90RXg_YN7gobX1a on branch nightshift/fix-aakcy90rxg_yn7gobx1a (frontend/src/components/modules/OnboardingModule.tsx:274)
+[2026-12-22T10:22:50.075Z] Spawning tirion CLI for AaKcy90RXg_YN7gobX1a...
+[2026-12-22T10:23:15.347Z] Running "npm run build" inside frontend/...
+[2026-12-22T10:23:17.173Z] Running scoped oxlint on: src/components/modules/OnboardingModule.tsx
+[2026-12-22T10:23:20.478Z] Pushed nightshift/fix-aakcy90rxg_yn7gobx1a to origin.
+[2026-12-22T10:23:20.512Z] Stage 4 (Verifier): Completed AaKcy90RXg_YN7gobX1a (fixed).
+[2026-12-22T10:23:20.513Z] Stage 4 (Reporter): Updated /Users/himanshusingh/project/nightshift-tech-debt-crew/runs/morning-report.md.
+[2026-12-22T10:23:20.513Z] Pacing: waiting 300000ms before next issue...
+[2026-12-22T10:28:21.294Z] Stage 3 (Worker): Processing AaKcy90fXg_YN7gobX1o on branch nightshift/fix-aakcy90fxg_yn7gobx1o (frontend/src/components/modules/AptitudeModule.tsx:107)
+[2026-12-22T10:28:21.328Z] Spawning tirion CLI for AaKcy90fXg_YN7gobX1o...
+[2026-12-22T10:29:10.502Z] Issue AaKcy90fXg_YN7gobX1o failed: Command failed: tirion --prompt Fix SonarQube issue AaKcy90fXg_YN7gobX1o in frontend/src/components/modules/AptitudeModule.tsx around line 107: Prefer `Number.parseInt` over `parseInt`.. Make the smallest clean fix only in frontend/src/components/modules/AptitudeModule.tsx. Do not touch .env, auth, security, or config files. Do not commit or push. --format result-json
+[2026-12-22T10:29:10.827Z] Stage 4 (Reporter): Updated /Users/himanshusingh/project/nightshift-tech-debt-crew/runs/morning-report.md.
+[2026-12-22T10:29:10.827Z] Pacing: waiting 300000ms before next issue...
+[2026-12-22T10:34:11.573Z] Stage 3 (Worker): Processing AaKcy90YXg_YN7gobX1g on branch nightshift/fix-aakcy90yxg_yn7gobx1g (frontend/src/components/modules/DiscoveryModule.tsx:139)
+[2026-12-22T10:34:11.607Z] Spawning tirion CLI for AaKcy90YXg_YN7gobX1g...
+[2026-12-22T10:34:24.428Z] Issue AaKcy90YXg_YN7gobX1g failed: Command failed: tirion --prompt Fix SonarQube issue AaKcy90YXg_YN7gobX1g in frontend/src/components/modules/DiscoveryModule.tsx around line 139: Prefer `Number.parseInt` over `parseInt`.. Make the smallest clean fix only in frontend/src/components/modules/DiscoveryModule.tsx. Do not touch .env, auth, security, or config files. Do not commit or push. --format result-json
+[2026-12-22T10:34:24.648Z] Stage 4 (Reporter): Updated /Users/himanshusingh/project/nightshift-tech-debt-crew/runs/morning-report.md.
+[2026-12-22T10:34:24.648Z] Pacing: waiting 300000ms before next issue...
+[2026-12-22T10:39:25.048Z] Stage 3 (Worker): Processing AaKcy9zjXg_YN7gobX1K on branch nightshift/fix-aakcy9zjxg_yn7gobx1k (frontend/src/components/modules/TalentAtlasModule.tsx:2064)
+[2026-12-22T10:39:25.082Z] Spawning tirion CLI for AaKcy9zjXg_YN7gobX1K...
+[2026-12-22T10:39:58.775Z] Running "npm run build" inside frontend/...
+[2026-12-22T10:40:00.520Z] Running scoped oxlint on: src/components/modules/TalentAtlasModule.tsx
+[2026-12-22T10:40:03.584Z] Pushed nightshift/fix-aakcy9zjxg_yn7gobx1k to origin.
+[2026-12-22T10:40:03.611Z] Stage 4 (Verifier): Completed AaKcy9zjXg_YN7gobX1K (fixed).
+[2026-12-22T10:40:03.611Z] Stage 4 (Reporter): Updated /Users/himanshusingh/project/nightshift-tech-debt-crew/runs/morning-report.md.
+[2026-12-22T10:40:03.611Z] Pacing: waiting 300000ms before next issue...
+[2026-12-22T10:45:04.688Z] Stage 3 (Worker): Processing AaKcy9zjXg_YN7gobX1L on branch nightshift/fix-aakcy9zjxg_yn7gobx1l (frontend/src/components/modules/TalentAtlasModule.tsx:2078)
+[2026-12-22T10:45:04.718Z] Spawning tirion CLI for AaKcy9zjXg_YN7gobX1L...
+[2026-12-22T10:45:30.056Z] Running "npm run build" inside frontend/...
+[2026-12-22T10:45:31.794Z] Running scoped oxlint on: src/components/modules/TalentAtlasModule.tsx
+[2026-12-22T10:45:34.338Z] Pushed nightshift/fix-aakcy9zjxg_yn7gobx1l to origin.
+[2026-12-22T10:45:34.367Z] Stage 4 (Verifier): Completed AaKcy9zjXg_YN7gobX1L (fixed).
+[2026-12-22T10:45:34.367Z] Stage 4 (Reporter): Updated /Users/himanshusingh/project/nightshift-tech-debt-crew/runs/morning-report.md.
+[2026-12-22T10:45:34.367Z] Pacing: waiting 300000ms before next issue...
+[2026-12-22T10:50:35.051Z] Stage 3 (Worker): Processing AaKcy90jXg_YN7gobX1q on branch nightshift/fix-aakcy90jxg_yn7gobx1q (frontend/src/components/portal/ParentInvitePortal.tsx:143)
+[2026-12-22T10:50:35.085Z] Spawning tirion CLI for AaKcy90jXg_YN7gobX1q...
+[2026-12-22T10:53:36.354Z] [INTERRUPT] Preserving inProgress checkpoint for AaKcy90jXg_YN7gobX1q.
+[2026-12-22T11:34:20.545Z] === Tech Debt Night Crew Started ===
+[2026-12-22T11:34:20.569Z] [CRASH-RECOVERY] Found interrupted issue in state.json: AaKcy90jXg_YN7gobX1q
+[2026-12-22T11:34:21.150Z] Stage 1 (Scanner): Fetching open issues from SonarQube Cloud for himanshu-1629_ALIGNX...
+[2026-12-22T11:34:21.621Z] Stage 1 (Scanner): Fetched 91 open issues (total reported: 91).
+[2026-12-22T11:34:21.622Z] Stage 2 (Gatekeeper): Evaluating 91 issues...
+[2026-12-22T11:34:21.622Z] [GATEKEEPER] SKIP AaKcy9yiXg_YN7gobX00 -> Security issue (VULNERABILITY) left for human review
+[2026-12-22T11:34:21.622Z] [GATEKEEPER] SKIP AaKcy90OXg_YN7gobX1V -> Security issue (VULNERABILITY) left for human review
+[2026-12-22T11:34:21.622Z] [GATEKEEPER] SKIP AaKcy9zAXg_YN7gobX03 -> Security issue (VULNERABILITY) left for human review
+[2026-12-22T11:34:21.622Z] [GATEKEEPER] SKIP AaKcy9ylXg_YN7gobX01 -> Security issue (VULNERABILITY) left for human review
+[2026-12-22T11:34:21.622Z] [GATEKEEPER] SKIP AaKcy9ylXg_YN7gobX02 -> Security issue (VULNERABILITY) left for human review
+[2026-12-22T11:34:21.622Z] [GATEKEEPER] SKIP AaKcy904Xg_YN7gobX2D -> Security issue (VULNERABILITY) left for human review
+[2026-12-22T11:34:21.622Z] [GATEKEEPER] SKIP AaKcy904Xg_YN7gobX2C -> Security issue (VULNERABILITY) left for human review
+[2026-12-22T11:34:21.623Z] [GATEKEEPER] SAFE AaKcy90jXg_YN7gobX1r -> frontend/src/components/portal/ParentInvitePortal.tsx:638
+[2026-12-22T11:34:21.623Z] [GATEKEEPER] SAFE AaKcy90jXg_YN7gobX1s -> frontend/src/components/portal/ParentInvitePortal.tsx:661
+[2026-12-22T11:34:21.623Z] [GATEKEEPER] SAFE AaKcy90jXg_YN7gobX1t -> frontend/src/components/portal/ParentInvitePortal.tsx:714
+[2026-12-22T11:34:21.623Z] [GATEKEEPER] SAFE AaKcy90zXg_YN7gobX18 -> frontend/src/components/AssessmentGateModal.tsx:68
+[2026-12-22T11:34:21.623Z] [GATEKEEPER] SAFE AaKcy90zXg_YN7gobX19 -> frontend/src/components/AssessmentGateModal.tsx:86
+[2026-12-22T11:34:21.624Z] [GATEKEEPER] SAFE AaKcy90wXg_YN7gobX17 -> frontend/src/components/SubNavStepper.tsx:49
+[2026-12-22T11:34:21.624Z] [GATEKEEPER] SAFE AaKcy90qXg_YN7gobX10 -> frontend/src/components/CognitiveCoreVisualizer.tsx:246
+[2026-12-22T11:34:21.624Z] [GATEKEEPER] SAFE AaKcy90mXg_YN7gobX1w -> frontend/src/components/RefractionSpectrumInteractive.tsx:140
+[2026-12-22T11:34:21.624Z] [GATEKEEPER] SAFE AaKcy90sXg_YN7gobX11 -> frontend/src/components/SessionResumeHud.tsx:179
+[2026-12-22T11:34:21.624Z] [GATEKEEPER] SAFE AaKcy90sXg_YN7gobX12 -> frontend/src/components/SessionResumeHud.tsx:200
+[2026-12-22T11:34:21.624Z] [GATEKEEPER] SAFE AaKcy90sXg_YN7gobX13 -> frontend/src/components/SessionResumeHud.tsx:221
+[2026-12-22T11:34:21.624Z] [GATEKEEPER] SAFE AaKcy90sXg_YN7gobX14 -> frontend/src/components/SessionResumeHud.tsx:242
+[2026-12-22T11:34:21.624Z] [GATEKEEPER] SAFE AaKcy90sXg_YN7gobX15 -> frontend/src/components/SessionResumeHud.tsx:263
+[2026-12-22T11:34:21.624Z] [GATEKEEPER] SAFE AaKcy9zRXg_YN7gobX1G -> frontend/src/components/modules/RecommendationsModule.tsx:432
+[2026-12-22T11:34:21.624Z] [GATEKEEPER] SAFE AaKcy9zRXg_YN7gobX1H -> frontend/src/components/modules/RecommendationsModule.tsx:633
+[2026-12-22T11:34:21.624Z] [GATEKEEPER] SAFE AaKcy90vXg_YN7gobX16 -> frontend/src/components/Header.tsx:145
+[2026-12-22T11:34:21.624Z] [GATEKEEPER] SAFE AaKcy9zJXg_YN7gobX1B -> backend/src/engine/scoringEngine.ts:273
+[2026-12-22T11:34:21.624Z] [GATEKEEPER] SAFE AaKcy9zEXg_YN7gobX07 -> backend/src/validators/parentValidators.ts:36
+[2026-12-22T11:34:21.625Z] [GATEKEEPER] SKIP AaKcy908Xg_YN7gobX2E -> Security issue (VULNERABILITY) left for human review
+[2026-12-22T11:34:21.625Z] [GATEKEEPER] SAFE AaKcy90OXg_YN7gobX1N -> frontend/src/components/modules/ParentModule.tsx:1497
+[2026-12-22T11:34:21.625Z] [GATEKEEPER] SAFE AaKcy90OXg_YN7gobX1O -> frontend/src/components/modules/ParentModule.tsx:1520
+[2026-12-22T11:34:21.625Z] [GATEKEEPER] SAFE AaKcy90OXg_YN7gobX1P -> frontend/src/components/modules/ParentModule.tsx:1542
+[2026-12-22T11:34:21.625Z] [GATEKEEPER] SAFE AaKcy90OXg_YN7gobX1Q -> frontend/src/components/modules/ParentModule.tsx:1641
+[2026-12-22T11:34:21.625Z] [GATEKEEPER] SAFE AaKcy90OXg_YN7gobX1R -> frontend/src/components/modules/ParentModule.tsx:1665
+[2026-12-22T11:34:21.625Z] [GATEKEEPER] SAFE AaKcy90OXg_YN7gobX1S -> frontend/src/components/modules/ParentModule.tsx:1689
+[2026-12-22T11:34:21.625Z] [GATEKEEPER] SAFE AaKcy90OXg_YN7gobX1T -> frontend/src/components/modules/ParentModule.tsx:1718
+[2026-12-22T11:34:21.625Z] [GATEKEEPER] SAFE AaKcy90OXg_YN7gobX1U -> frontend/src/components/modules/ParentModule.tsx:1738
+[2026-12-22T11:34:21.625Z] [GATEKEEPER] SKIP AaKcy901Xg_YN7gobX1- -> Sensitive/config path blocked: frontend/src/components/auth/AuthModal.tsx
+[2026-12-22T11:34:21.625Z] [GATEKEEPER] SKIP AaKcy901Xg_YN7gobX1_ -> Sensitive/config path blocked: frontend/src/components/auth/AuthModal.tsx
+[2026-12-22T11:34:21.625Z] [GATEKEEPER] SKIP AaKcy901Xg_YN7gobX2A -> Sensitive/config path blocked: frontend/src/components/auth/AuthModal.tsx
+[2026-12-22T11:34:21.625Z] [GATEKEEPER] SKIP AaKcy901Xg_YN7gobX2B -> Sensitive/config path blocked: frontend/src/components/auth/AuthModal.tsx
+[2026-12-22T11:34:21.625Z] [GATEKEEPER] SAFE AaKcy90TXg_YN7gobX1f -> frontend/src/components/modules/CareerTwinModule.tsx:277
+[2026-12-22T11:34:21.625Z] [GATEKEEPER] SAFE AaKcy90cXg_YN7gobX1i -> frontend/src/components/modules/WhatIfModule.tsx:443
+[2026-12-22T11:34:21.626Z] [GATEKEEPER] SAFE AaKcy90cXg_YN7gobX1j -> frontend/src/components/modules/WhatIfModule.tsx:473
+[2026-12-22T11:34:21.626Z] [GATEKEEPER] SAFE AaKcy90cXg_YN7gobX1k -> frontend/src/components/modules/WhatIfModule.tsx:510
+[2026-12-22T11:34:21.626Z] [GATEKEEPER] SAFE AaKcy90cXg_YN7gobX1l -> frontend/src/components/modules/WhatIfModule.tsx:542
+[2026-12-22T11:34:21.626Z] [GATEKEEPER] SAFE AaKcy90lXg_YN7gobX1u -> frontend/src/components/DualPlaneConstraintVisualizer.tsx:155
+[2026-12-22T11:34:21.626Z] [GATEKEEPER] SAFE AaKcy90lXg_YN7gobX1v -> frontend/src/components/DualPlaneConstraintVisualizer.tsx:178
+[2026-12-22T11:34:21.626Z] [GATEKEEPER] SAFE AaKcy90oXg_YN7gobX1x -> frontend/src/components/TrajectoryBifurcationInteractive.tsx:69
+[2026-12-22T11:34:21.626Z] [GATEKEEPER] SAFE AaKcy90oXg_YN7gobX1y -> frontend/src/components/TrajectoryBifurcationInteractive.tsx:88
+[2026-12-22T11:34:21.626Z] [GATEKEEPER] SAFE AaKcy90oXg_YN7gobX1z -> frontend/src/components/TrajectoryBifurcationInteractive.tsx:107
+[2026-12-22T11:34:21.626Z] [GATEKEEPER] SAFE AaKcy90RXg_YN7gobX1W -> frontend/src/components/modules/OnboardingModule.tsx:200
+[2026-12-22T11:34:21.626Z] [GATEKEEPER] SAFE AaKcy90RXg_YN7gobX1X -> frontend/src/components/modules/OnboardingModule.tsx:221
+[2026-12-22T11:34:21.626Z] [GATEKEEPER] SAFE AaKcy90RXg_YN7gobX1Y -> frontend/src/components/modules/OnboardingModule.tsx:242
+[2026-12-22T11:34:21.626Z] [GATEKEEPER] SAFE AaKcy90RXg_YN7gobX1Z -> frontend/src/components/modules/OnboardingModule.tsx:263
+[2026-12-22T11:34:21.626Z] [GATEKEEPER] SAFE AaKcy90RXg_YN7gobX1b -> frontend/src/components/modules/OnboardingModule.tsx:307
+[2026-12-22T11:34:21.626Z] [GATEKEEPER] SAFE AaKcy90RXg_YN7gobX1c -> frontend/src/components/modules/OnboardingModule.tsx:331
+[2026-12-22T11:34:21.626Z] [GATEKEEPER] SAFE AaKcy90RXg_YN7gobX1d -> frontend/src/components/modules/OnboardingModule.tsx:358
+[2026-12-22T11:34:21.627Z] [GATEKEEPER] SAFE AaKcy90RXg_YN7gobX1e -> frontend/src/components/modules/OnboardingModule.tsx:380
+[2026-12-22T11:34:21.627Z] [GATEKEEPER] SKIP AaKcy9yYXg_YN7gobX0x -> Security issue (VULNERABILITY) left for human review
+[2026-12-22T11:34:21.627Z] [GATEKEEPER] SKIP AaKcy9yYXg_YN7gobX0v -> Security issue (VULNERABILITY) left for human review
+[2026-12-22T11:34:21.627Z] [GATEKEEPER] SKIP AaKcy9yYXg_YN7gobX0w -> Security issue (VULNERABILITY) left for human review
+[2026-12-22T11:34:21.627Z] [GATEKEEPER] SAFE AaKcy9yTXg_YN7gobX0t -> backend/src/services/llmService.ts:129
+[2026-12-22T11:34:21.627Z] [GATEKEEPER] SAFE AaKcy9yTXg_YN7gobX0u -> backend/src/services/llmService.ts:209
+[2026-12-22T11:34:21.627Z] [GATEKEEPER] SAFE AaKcy9x-Xg_YN7gobX0r -> backend/engine/dna_generator.py:30
+[2026-12-22T11:34:21.627Z] [GATEKEEPER] SAFE AaKcy9x-Xg_YN7gobX0s -> backend/engine/dna_generator.py:30
+[2026-12-22T11:34:21.627Z] [GATEKEEPER] SKIP AaKcy9zLXg_YN7gobX1E -> Security issue (VULNERABILITY) left for human review
+[2026-12-22T11:34:21.627Z] [GATEKEEPER] SKIP AaKcy9zLXg_YN7gobX1D -> Security issue (VULNERABILITY) left for human review
+[2026-12-22T11:34:21.627Z] [GATEKEEPER] SKIP AaKcy9zLXg_YN7gobX1C -> Security issue (VULNERABILITY) left for human review
+[2026-12-22T11:34:21.627Z] [GATEKEEPER] SKIP AaKcy9zFXg_YN7gobX08 -> Security issue (VULNERABILITY) left for human review
+[2026-12-22T11:34:21.627Z] [GATEKEEPER] SKIP AaKcy9zFXg_YN7gobX09 -> Security issue (VULNERABILITY) left for human review
+[2026-12-22T11:34:21.627Z] [GATEKEEPER] SAFE AaKcy9zCXg_YN7gobX05 -> backend/src/index.ts:48
+[2026-12-22T11:34:21.627Z] [GATEKEEPER] SKIP AaKcy9zBXg_YN7gobX04 -> Security issue (VULNERABILITY) left for human review
+[2026-12-22T11:34:21.627Z] [GATEKEEPER] SKIP AaKcy9zDXg_YN7gobX06 -> Sensitive/config path blocked: backend/src/validators/authValidators.ts
+[2026-12-22T11:34:21.627Z] [GATEKEEPER] SKIP AaKcy9zGXg_YN7gobX0_ -> Security issue (CODE_SMELL) left for human review
+[2026-12-22T11:34:21.628Z] [GATEKEEPER] SKIP AaKcy9zGXg_YN7gobX1A -> Security issue (CODE_SMELL) left for human review
+[2026-12-22T11:34:21.628Z] [GATEKEEPER] SKIP AaKcy9zGXg_YN7gobX0- -> Security issue (VULNERABILITY) left for human review
+[2026-12-22T11:34:21.628Z] [GATEKEEPER] SAFE AaKcy9wpXg_YN7gobX0q -> backend/tests/test-db.ts:25
+[2026-12-22T11:34:21.628Z] Processing 51 issue(s) this run (MAX_ISSUES_PER_RUN=100).
+[2026-12-22T11:34:21.882Z] Stage 3 (Worker) [CRASH-RECOVERY]: Resuming AaKcy90jXg_YN7gobX1q on branch nightshift/fix-aakcy90jxg_yn7gobx1q (frontend/src/components/portal/ParentInvitePortal.tsx:143)
+[2026-12-22T11:34:21.956Z] Spawning tirion CLI for AaKcy90jXg_YN7gobX1q...
+[2026-12-22T11:36:55.752Z] Running "npm run build" inside frontend/...
+[2026-12-22T11:36:57.835Z] Running scoped oxlint on: src/components/portal/ParentInvitePortal.tsx
+[2026-12-22T11:37:02.376Z] Pushed nightshift/fix-aakcy90jxg_yn7gobx1q to origin.
+[2026-12-22T11:37:02.395Z] Stage 4 (Verifier): Completed AaKcy90jXg_YN7gobX1q (crash-recovered).
+[2026-12-22T11:37:02.395Z] Stage 4 (Reporter): Updated /Users/himanshusingh/project/nightshift-tech-debt-crew/runs/morning-report.md.
+[2026-12-22T11:37:02.395Z] Pacing: waiting 300000ms before next issue...
+[2026-12-22T11:42:02.870Z] Stage 3 (Worker): Processing AaKcy90jXg_YN7gobX1r on branch nightshift/fix-aakcy90jxg_yn7gobx1r (frontend/src/components/portal/ParentInvitePortal.tsx:638)
+[2026-12-22T11:42:02.902Z] Spawning tirion CLI for AaKcy90jXg_YN7gobX1r...
+[2026-12-22T11:42:53.692Z] Running "npm run build" inside frontend/...
+[2026-12-22T11:42:55.403Z] Running scoped oxlint on: src/components/portal/ParentInvitePortal.tsx
+[2026-12-22T11:43:00.574Z] Pushed nightshift/fix-aakcy90jxg_yn7gobx1r to origin.
+[2026-12-22T11:43:00.601Z] Stage 4 (Verifier): Completed AaKcy90jXg_YN7gobX1r (fixed).
+[2026-12-22T11:43:00.601Z] Stage 4 (Reporter): Updated /Users/himanshusingh/project/nightshift-tech-debt-crew/runs/morning-report.md.
+[2026-12-22T11:43:00.601Z] Pacing: waiting 300000ms before next issue...
+[2026-12-22T11:48:01.874Z] Stage 3 (Worker): Processing AaKcy90jXg_YN7gobX1s on branch nightshift/fix-aakcy90jxg_yn7gobx1s (frontend/src/components/portal/ParentInvitePortal.tsx:661)
+[2026-12-22T11:48:01.909Z] Spawning tirion CLI for AaKcy90jXg_YN7gobX1s...
+[2026-12-22T11:48:21.472Z] Running "npm run build" inside frontend/...
+[2026-12-22T11:48:23.190Z] Running scoped oxlint on: src/components/portal/ParentInvitePortal.tsx
+[2026-12-22T11:48:25.594Z] Pushed nightshift/fix-aakcy90jxg_yn7gobx1s to origin.
+[2026-12-22T11:48:25.623Z] Stage 4 (Verifier): Completed AaKcy90jXg_YN7gobX1s (fixed).
+[2026-12-22T11:48:25.624Z] Stage 4 (Reporter): Updated /Users/himanshusingh/project/nightshift-tech-debt-crew/runs/morning-report.md.
+[2026-12-22T11:48:25.624Z] Pacing: waiting 300000ms before next issue...
+[2026-12-22T11:53:26.179Z] Stage 3 (Worker): Processing AaKcy90jXg_YN7gobX1t on branch nightshift/fix-aakcy90jxg_yn7gobx1t (frontend/src/components/portal/ParentInvitePortal.tsx:714)
+[2026-12-22T11:53:26.212Z] Spawning tirion CLI for AaKcy90jXg_YN7gobX1t...
+[2026-12-22T11:56:26.299Z] Running "npm run build" inside frontend/...
+[2026-12-22T11:56:28.001Z] Running scoped oxlint on: src/components/portal/ParentInvitePortal.tsx
+[2026-12-22T11:56:30.459Z] Pushed nightshift/fix-aakcy90jxg_yn7gobx1t to origin.
+[2026-12-22T11:56:30.487Z] Stage 4 (Verifier): Completed AaKcy90jXg_YN7gobX1t (fixed).
+[2026-12-22T11:56:30.487Z] Stage 4 (Reporter): Updated /Users/himanshusingh/project/nightshift-tech-debt-crew/runs/morning-report.md.
+[2026-12-22T11:56:30.487Z] Pacing: waiting 300000ms before next issue...
+[2026-12-22T12:01:31.219Z] Stage 3 (Worker): Processing AaKcy90zXg_YN7gobX18 on branch nightshift/fix-aakcy90zxg_yn7gobx18 (frontend/src/components/AssessmentGateModal.tsx:68)
+[2026-12-22T12:01:31.254Z] Spawning tirion CLI for AaKcy90zXg_YN7gobX18...
+[2026-12-22T12:03:21.615Z] Running "npm run build" inside frontend/...
+[2026-12-22T12:03:23.370Z] Running scoped oxlint on: src/components/AssessmentGateModal.tsx
+[2026-12-22T12:03:25.801Z] Pushed nightshift/fix-aakcy90zxg_yn7gobx18 to origin.
+[2026-12-22T12:03:25.836Z] Stage 4 (Verifier): Completed AaKcy90zXg_YN7gobX18 (fixed).
+[2026-12-22T12:03:25.837Z] Stage 4 (Reporter): Updated /Users/himanshusingh/project/nightshift-tech-debt-crew/runs/morning-report.md.
+[2026-12-22T12:03:25.838Z] Pacing: waiting 300000ms before next issue...
+[2026-12-22T12:08:26.634Z] Stage 3 (Worker): Processing AaKcy90zXg_YN7gobX19 on branch nightshift/fix-aakcy90zxg_yn7gobx19 (frontend/src/components/AssessmentGateModal.tsx:86)
+[2026-12-22T12:08:26.671Z] Spawning tirion CLI for AaKcy90zXg_YN7gobX19...
+[2026-12-22T12:10:58.103Z] Running "npm run build" inside frontend/...
+[2026-12-22T12:10:59.960Z] Running scoped oxlint on: src/components/AssessmentGateModal.tsx
+[2026-12-22T12:11:02.718Z] Pushed nightshift/fix-aakcy90zxg_yn7gobx19 to origin.
+[2026-12-22T12:11:02.752Z] Stage 4 (Verifier): Completed AaKcy90zXg_YN7gobX19 (fixed).
+[2026-12-22T12:11:02.752Z] Stage 4 (Reporter): Updated /Users/himanshusingh/project/nightshift-tech-debt-crew/runs/morning-report.md.
+[2026-12-22T12:11:02.752Z] Pacing: waiting 300000ms before next issue...
+[2026-12-22T12:16:03.437Z] Stage 3 (Worker): Processing AaKcy90wXg_YN7gobX17 on branch nightshift/fix-aakcy90wxg_yn7gobx17 (frontend/src/components/SubNavStepper.tsx:49)
+[2026-12-22T12:16:03.471Z] Spawning tirion CLI for AaKcy90wXg_YN7gobX17...
+[2026-12-22T12:16:55.427Z] Running "npm run build" inside frontend/...
+[2026-12-22T12:16:57.139Z] Running scoped oxlint on: src/components/SubNavStepper.tsx
+[2026-12-22T12:17:00.037Z] Pushed nightshift/fix-aakcy90wxg_yn7gobx17 to origin.
+[2026-12-22T12:17:00.070Z] Stage 4 (Verifier): Completed AaKcy90wXg_YN7gobX17 (fixed).
+[2026-12-22T12:17:00.070Z] Stage 4 (Reporter): Updated /Users/himanshusingh/project/nightshift-tech-debt-crew/runs/morning-report.md.
+[2026-12-22T12:17:00.070Z] Pacing: waiting 300000ms before next issue...
+[2026-12-22T12:22:00.623Z] Stage 3 (Worker): Processing AaKcy90qXg_YN7gobX10 on branch nightshift/fix-aakcy90qxg_yn7gobx10 (frontend/src/components/CognitiveCoreVisualizer.tsx:246)
+[2026-12-22T12:22:00.656Z] Spawning tirion CLI for AaKcy90qXg_YN7gobX10...
+[2026-12-22T12:22:25.696Z] Running "npm run build" inside frontend/...
+[2026-12-22T12:22:27.400Z] Running scoped oxlint on: src/components/CognitiveCoreVisualizer.tsx
+[2026-12-22T12:22:30.325Z] Pushed nightshift/fix-aakcy90qxg_yn7gobx10 to origin.
+[2026-12-22T12:22:30.355Z] Stage 4 (Verifier): Completed AaKcy90qXg_YN7gobX10 (fixed).
+[2026-12-22T12:22:30.355Z] Stage 4 (Reporter): Updated /Users/himanshusingh/project/nightshift-tech-debt-crew/runs/morning-report.md.
+[2026-12-22T12:22:30.355Z] Pacing: waiting 300000ms before next issue...
+[2026-12-22T12:27:31.110Z] Stage 3 (Worker): Processing AaKcy90mXg_YN7gobX1w on branch nightshift/fix-aakcy90mxg_yn7gobx1w (frontend/src/components/RefractionSpectrumInteractive.tsx:140)
+[2026-12-22T12:27:31.150Z] Spawning tirion CLI for AaKcy90mXg_YN7gobX1w...
+[2026-12-22T12:27:55.378Z] Running "npm run build" inside frontend/...
+[2026-12-22T12:27:57.115Z] Running scoped oxlint on: src/components/RefractionSpectrumInteractive.tsx
+[2026-12-22T12:27:59.904Z] Pushed nightshift/fix-aakcy90mxg_yn7gobx1w to origin.
+[2026-12-22T12:27:59.937Z] Stage 4 (Verifier): Completed AaKcy90mXg_YN7gobX1w (fixed).
+[2026-12-22T12:27:59.937Z] Stage 4 (Reporter): Updated /Users/himanshusingh/project/nightshift-tech-debt-crew/runs/morning-report.md.
+[2026-12-22T12:27:59.937Z] Pacing: waiting 300000ms before next issue...
+[2026-12-22T12:33:00.811Z] Stage 3 (Worker): Processing AaKcy90sXg_YN7gobX11 on branch nightshift/fix-aakcy90sxg_yn7gobx11 (frontend/src/components/SessionResumeHud.tsx:179)
+[2026-12-22T12:33:00.849Z] Spawning tirion CLI for AaKcy90sXg_YN7gobX11...
+[2026-12-22T12:33:49.462Z] Issue AaKcy90sXg_YN7gobX11 failed: Command failed: tirion --prompt Fix SonarQube issue AaKcy90sXg_YN7gobX11 in frontend/src/components/SessionResumeHud.tsx around line 179: Avoid non-native interactive elements. If using native HTML is not possible, add an appropriate role and support for tabbing, mouse, keyboard, and touch inputs to an interactive content element.. Make the smallest clean fix only in frontend/src/components/SessionResumeHud.tsx. Do not touch .env, auth, security, or config files. Do not commit or push. --format result-json
+[2026-12-22T12:33:49.886Z] Stage 4 (Reporter): Updated /Users/himanshusingh/project/nightshift-tech-debt-crew/runs/morning-report.md.
+[2026-12-22T12:33:49.887Z] Pacing: waiting 300000ms before next issue...
+[2026-12-22T12:38:50.427Z] Stage 3 (Worker): Processing AaKcy90sXg_YN7gobX12 on branch nightshift/fix-aakcy90sxg_yn7gobx12 (frontend/src/components/SessionResumeHud.tsx:200)
+[2026-12-22T12:38:50.463Z] Spawning tirion CLI for AaKcy90sXg_YN7gobX12...
+[2026-12-22T12:39:10.096Z] Running "npm run build" inside frontend/...
+[2026-12-22T12:39:11.826Z] Running scoped oxlint on: src/components/SessionResumeHud.tsx
+[2026-12-22T12:39:14.235Z] Pushed nightshift/fix-aakcy90sxg_yn7gobx12 to origin.
+[2026-12-22T12:39:14.267Z] Stage 4 (Verifier): Completed AaKcy90sXg_YN7gobX12 (fixed).
+[2026-12-22T12:39:14.267Z] Stage 4 (Reporter): Updated /Users/himanshusingh/project/nightshift-tech-debt-crew/runs/morning-report.md.
+[2026-12-22T12:39:14.268Z] Pacing: waiting 300000ms before next issue...
+[2026-12-22T12:44:15.035Z] Stage 3 (Worker): Processing AaKcy90sXg_YN7gobX13 on branch nightshift/fix-aakcy90sxg_yn7gobx13 (frontend/src/components/SessionResumeHud.tsx:221)
+[2026-12-22T12:44:15.072Z] Spawning tirion CLI for AaKcy90sXg_YN7gobX13...
+[2026-12-22T12:44:49.017Z] Running "npm run build" inside frontend/...
+[2026-12-22T12:44:50.865Z] Running scoped oxlint on: src/components/SessionResumeHud.tsx
+[2026-12-22T12:44:53.690Z] Pushed nightshift/fix-aakcy90sxg_yn7gobx13 to origin.
+[2026-12-22T12:44:53.721Z] Stage 4 (Verifier): Completed AaKcy90sXg_YN7gobX13 (fixed).
+[2026-12-22T12:44:53.721Z] Stage 4 (Reporter): Updated /Users/himanshusingh/project/nightshift-tech-debt-crew/runs/morning-report.md.
+[2026-12-22T12:44:53.721Z] Pacing: waiting 300000ms before next issue...
+[2026-12-22T12:49:54.438Z] Stage 3 (Worker): Processing AaKcy90sXg_YN7gobX14 on branch nightshift/fix-aakcy90sxg_yn7gobx14 (frontend/src/components/SessionResumeHud.tsx:242)
+[2026-12-22T12:49:54.476Z] Spawning tirion CLI for AaKcy90sXg_YN7gobX14...
+[2026-12-22T12:50:11.636Z] Running "npm run build" inside frontend/...
+[2026-12-22T12:50:13.361Z] Running scoped oxlint on: src/components/SessionResumeHud.tsx
+[2026-12-22T12:50:16.061Z] Pushed nightshift/fix-aakcy90sxg_yn7gobx14 to origin.
+[2026-12-22T12:50:16.092Z] Stage 4 (Verifier): Completed AaKcy90sXg_YN7gobX14 (fixed).
+[2026-12-22T12:50:16.092Z] Stage 4 (Reporter): Updated /Users/himanshusingh/project/nightshift-tech-debt-crew/runs/morning-report.md.
+[2026-12-22T12:50:16.092Z] Pacing: waiting 300000ms before next issue...
+[2026-12-22T12:55:16.644Z] Stage 3 (Worker): Processing AaKcy90sXg_YN7gobX15 on branch nightshift/fix-aakcy90sxg_yn7gobx15 (frontend/src/components/SessionResumeHud.tsx:263)
+[2026-12-22T12:55:16.681Z] Spawning tirion CLI for AaKcy90sXg_YN7gobX15...
+[2026-12-22T12:55:54.075Z] Running "npm run build" inside frontend/...
+[2026-12-22T12:55:55.784Z] Running scoped oxlint on: src/components/SessionResumeHud.tsx
+[2026-12-22T12:55:58.682Z] Pushed nightshift/fix-aakcy90sxg_yn7gobx15 to origin.
+[2026-12-22T12:55:58.715Z] Stage 4 (Verifier): Completed AaKcy90sXg_YN7gobX15 (fixed).
+[2026-12-22T12:55:58.716Z] Stage 4 (Reporter): Updated /Users/himanshusingh/project/nightshift-tech-debt-crew/runs/morning-report.md.
+[2026-12-22T12:55:58.716Z] Pacing: waiting 300000ms before next issue...
+[2026-12-22T13:00:59.485Z] Stage 3 (Worker): Processing AaKcy9zRXg_YN7gobX1G on branch nightshift/fix-aakcy9zrxg_yn7gobx1g (frontend/src/components/modules/RecommendationsModule.tsx:432)
+[2026-12-22T13:00:59.518Z] Spawning tirion CLI for AaKcy9zRXg_YN7gobX1G...
+[2026-12-22T13:01:17.909Z] Running "npm run build" inside frontend/...
+[2026-12-22T13:01:19.625Z] Running scoped oxlint on: src/components/modules/RecommendationsModule.tsx
+[2026-12-22T13:01:19.819Z] Issue AaKcy9zRXg_YN7gobX1G failed: Command failed: npx --no-install oxlint src/components/modules/RecommendationsModule.tsx
+[2026-12-22T13:01:20.094Z] Stage 4 (Reporter): Updated /Users/himanshusingh/project/nightshift-tech-debt-crew/runs/morning-report.md.
+[2026-12-22T13:01:20.094Z] Pacing: waiting 300000ms before next issue...
+[2026-12-22T13:06:20.688Z] Stage 3 (Worker): Processing AaKcy9zRXg_YN7gobX1H on branch nightshift/fix-aakcy9zrxg_yn7gobx1h (frontend/src/components/modules/RecommendationsModule.tsx:633)
+[2026-12-22T13:06:20.722Z] Spawning tirion CLI for AaKcy9zRXg_YN7gobX1H...
+[2026-12-22T13:07:03.579Z] Issue AaKcy9zRXg_YN7gobX1H failed: Command failed: tirion --prompt Fix SonarQube issue AaKcy9zRXg_YN7gobX1H in frontend/src/components/modules/RecommendationsModule.tsx around line 633: Avoid non-native interactive elements. If using native HTML is not possible, add an appropriate role and support for tabbing, mouse, keyboard, and touch inputs to an interactive content element.. Make the smallest clean fix only in frontend/src/components/modules/RecommendationsModule.tsx. Do not touch .env, auth, security, or config files. Do not commit or push. --format result-json
+[2026-12-22T13:07:03.821Z] Stage 4 (Reporter): Updated /Users/himanshusingh/project/nightshift-tech-debt-crew/runs/morning-report.md.
+[2026-12-22T13:07:03.822Z] Pacing: waiting 300000ms before next issue...
+[2026-12-22T13:12:04.359Z] Stage 3 (Worker): Processing AaKcy90vXg_YN7gobX16 on branch nightshift/fix-aakcy90vxg_yn7gobx16 (frontend/src/components/Header.tsx:145)
+[2026-12-22T13:12:04.393Z] Spawning tirion CLI for AaKcy90vXg_YN7gobX16...
+[2026-12-22T13:12:17.707Z] Running "npm run build" inside frontend/...
+[2026-12-22T13:12:19.425Z] Running scoped oxlint on: src/components/Header.tsx
+[2026-12-22T13:12:22.335Z] Pushed nightshift/fix-aakcy90vxg_yn7gobx16 to origin.
+[2026-12-22T13:12:22.359Z] Stage 4 (Verifier): Completed AaKcy90vXg_YN7gobX16 (fixed).
+[2026-12-22T13:12:22.359Z] Stage 4 (Reporter): Updated /Users/himanshusingh/project/nightshift-tech-debt-crew/runs/morning-report.md.
+[2026-12-22T13:12:22.359Z] Pacing: waiting 300000ms before next issue...
+[2026-12-22T13:17:23.150Z] Stage 3 (Worker): Processing AaKcy9zJXg_YN7gobX1B on branch nightshift/fix-aakcy9zjxg_yn7gobx1b (backend/src/engine/scoringEngine.ts:273)
+[2026-12-22T13:17:23.185Z] Spawning tirion CLI for AaKcy9zJXg_YN7gobX1B...
+[2026-12-22T13:19:45.592Z] Issue AaKcy9zJXg_YN7gobX1B failed: Command failed: tirion --prompt Fix SonarQube issue AaKcy9zJXg_YN7gobX1B in backend/src/engine/scoringEngine.ts around line 273: Prefer `Number.isNaN` over `isNaN`.. Make the smallest clean fix only in backend/src/engine/scoringEngine.ts. Do not touch .env, auth, security, or config files. Do not commit or push. --format result-json
+[2026-12-22T13:19:45.890Z] Stage 4 (Reporter): Updated /Users/himanshusingh/project/nightshift-tech-debt-crew/runs/morning-report.md.
+[2026-12-22T13:19:45.890Z] Pacing: waiting 300000ms before next issue...
+[2026-12-22T13:24:46.725Z] Stage 3 (Worker): Processing AaKcy9zEXg_YN7gobX07 on branch nightshift/fix-aakcy9zexg_yn7gobx07 (backend/src/validators/parentValidators.ts:36)
+[2026-12-22T13:24:46.759Z] Spawning tirion CLI for AaKcy9zEXg_YN7gobX07...
+[2026-12-22T13:27:43.592Z] Issue AaKcy9zEXg_YN7gobX07 failed: Command failed: tirion --prompt Fix SonarQube issue AaKcy9zEXg_YN7gobX07 in backend/src/validators/parentValidators.ts around line 36: Simplify this regular expression to reduce its runtime, as it has super-linear performance due to backtracking.. Make the smallest clean fix only in backend/src/validators/parentValidators.ts. Do not touch .env, auth, security, or config files. Do not commit or push. --format result-json
+[2026-12-22T13:27:43.995Z] Stage 4 (Reporter): Updated /Users/himanshusingh/project/nightshift-tech-debt-crew/runs/morning-report.md.
+[2026-12-22T13:27:43.996Z] Pacing: waiting 300000ms before next issue...
+[2026-12-22T13:32:47.768Z] Stage 3 (Worker): Processing AaKcy90OXg_YN7gobX1N on branch nightshift/fix-aakcy90oxg_yn7gobx1n (frontend/src/components/modules/ParentModule.tsx:1497)
+[2026-12-22T13:32:47.802Z] Spawning tirion CLI for AaKcy90OXg_YN7gobX1N...
+[2026-12-22T13:33:34.858Z] Running "npm run build" inside frontend/...
+[2026-12-22T13:33:36.562Z] Running scoped oxlint on: src/components/modules/ParentModule.tsx
+[2026-12-22T13:33:41.729Z] Pushed nightshift/fix-aakcy90oxg_yn7gobx1n to origin.
+[2026-12-22T13:33:41.754Z] Stage 4 (Verifier): Completed AaKcy90OXg_YN7gobX1N (fixed).
+[2026-12-22T13:33:41.754Z] Stage 4 (Reporter): Updated /Users/himanshusingh/project/nightshift-tech-debt-crew/runs/morning-report.md.
+[2026-12-22T13:33:41.754Z] Pacing: waiting 300000ms before next issue...
+[2026-12-22T13:38:43.638Z] Stage 3 (Worker): Processing AaKcy90OXg_YN7gobX1O on branch nightshift/fix-aakcy90oxg_yn7gobx1o (frontend/src/components/modules/ParentModule.tsx:1520)
+[2026-12-22T13:38:43.675Z] Spawning tirion CLI for AaKcy90OXg_YN7gobX1O...
+[2026-12-22T13:39:12.784Z] Running "npm run build" inside frontend/...
+[2026-12-22T13:39:14.501Z] Running scoped oxlint on: src/components/modules/ParentModule.tsx
+[2026-12-22T13:39:17.008Z] Pushed nightshift/fix-aakcy90oxg_yn7gobx1o to origin.
+[2026-12-22T13:39:17.037Z] Stage 4 (Verifier): Completed AaKcy90OXg_YN7gobX1O (fixed).
+[2026-12-22T13:39:17.037Z] Stage 4 (Reporter): Updated /Users/himanshusingh/project/nightshift-tech-debt-crew/runs/morning-report.md.
+[2026-12-22T13:39:17.037Z] Pacing: waiting 300000ms before next issue...
+[2026-12-22T13:44:17.554Z] Stage 3 (Worker): Processing AaKcy90OXg_YN7gobX1P on branch nightshift/fix-aakcy90oxg_yn7gobx1p (frontend/src/components/modules/ParentModule.tsx:1542)
+[2026-12-22T13:44:17.587Z] Spawning tirion CLI for AaKcy90OXg_YN7gobX1P...
+[2026-12-22T13:44:56.766Z] Running "npm run build" inside frontend/...
+[2026-12-22T13:44:58.498Z] Running scoped oxlint on: src/components/modules/ParentModule.tsx
+[2026-12-22T13:45:01.773Z] Pushed nightshift/fix-aakcy90oxg_yn7gobx1p to origin.
+[2026-12-22T13:45:01.801Z] Stage 4 (Verifier): Completed AaKcy90OXg_YN7gobX1P (fixed).
+[2026-12-22T13:45:01.801Z] Stage 4 (Reporter): Updated /Users/himanshusingh/project/nightshift-tech-debt-crew/runs/morning-report.md.
+[2026-12-22T13:45:01.801Z] Pacing: waiting 300000ms before next issue...
+[2026-12-22T13:50:02.951Z] Stage 3 (Worker): Processing AaKcy90OXg_YN7gobX1Q on branch nightshift/fix-aakcy90oxg_yn7gobx1q (frontend/src/components/modules/ParentModule.tsx:1641)
+[2026-12-22T13:50:02.984Z] Spawning tirion CLI for AaKcy90OXg_YN7gobX1Q...
+[2026-12-22T13:50:28.086Z] Running "npm run build" inside frontend/...
+[2026-12-22T13:50:29.814Z] Running scoped oxlint on: src/components/modules/ParentModule.tsx
+[2026-12-22T13:50:32.679Z] Pushed nightshift/fix-aakcy90oxg_yn7gobx1q to origin.
+[2026-12-22T13:50:32.706Z] Stage 4 (Verifier): Completed AaKcy90OXg_YN7gobX1Q (fixed).
+[2026-12-22T13:50:32.707Z] Stage 4 (Reporter): Updated /Users/himanshusingh/project/nightshift-tech-debt-crew/runs/morning-report.md.
+[2026-12-22T13:50:32.707Z] Pacing: waiting 300000ms before next issue...
+[2026-12-22T13:55:40.713Z] [NETWORK] Offline or unreachable — pausing and checking every 30s...
+[2026-12-22T13:56:16.529Z] [NETWORK] Back online — resuming run.
+[2026-12-22T13:56:16.559Z] Stage 3 (Worker): Processing AaKcy90OXg_YN7gobX1R on branch nightshift/fix-aakcy90oxg_yn7gobx1r (frontend/src/components/modules/ParentModule.tsx:1665)
+[2026-12-22T13:56:16.595Z] Spawning tirion CLI for AaKcy90OXg_YN7gobX1R...
+[2026-12-22T13:56:36.888Z] Running "npm run build" inside frontend/...
+[2026-12-22T13:56:38.620Z] Running scoped oxlint on: src/components/modules/ParentModule.tsx
+[2026-12-22T13:56:41.167Z] Pushed nightshift/fix-aakcy90oxg_yn7gobx1r to origin.
+[2026-12-22T13:56:41.195Z] Stage 4 (Verifier): Completed AaKcy90OXg_YN7gobX1R (fixed).
+[2026-12-22T13:56:41.195Z] Stage 4 (Reporter): Updated /Users/himanshusingh/project/nightshift-tech-debt-crew/runs/morning-report.md.
+[2026-12-22T13:56:41.195Z] Pacing: waiting 300000ms before next issue...
+[2026-12-22T14:01:49.197Z] [NETWORK] Offline or unreachable — pausing and checking every 30s...
+[2026-12-22T14:03:41.815Z] [NETWORK] Back online — resuming run.
+[2026-12-22T14:03:41.845Z] Stage 3 (Worker): Processing AaKcy90OXg_YN7gobX1S on branch nightshift/fix-aakcy90oxg_yn7gobx1s (frontend/src/components/modules/ParentModule.tsx:1689)
+[2026-12-22T14:03:41.878Z] Spawning tirion CLI for AaKcy90OXg_YN7gobX1S...
+[2026-12-22T14:04:27.745Z] Running "npm run build" inside frontend/...
+[2026-12-22T14:04:29.481Z] Running scoped oxlint on: src/components/modules/ParentModule.tsx
+[2026-12-22T14:04:36.986Z] Pushed nightshift/fix-aakcy90oxg_yn7gobx1s to origin.
+[2026-12-22T14:04:37.019Z] Stage 4 (Verifier): Completed AaKcy90OXg_YN7gobX1S (fixed).
+[2026-12-22T14:04:37.020Z] Stage 4 (Reporter): Updated /Users/himanshusingh/project/nightshift-tech-debt-crew/runs/morning-report.md.
+[2026-12-22T14:04:37.020Z] Pacing: waiting 300000ms before next issue...
+[2026-12-22T14:09:37.546Z] Stage 3 (Worker): Processing AaKcy90OXg_YN7gobX1T on branch nightshift/fix-aakcy90oxg_yn7gobx1t (frontend/src/components/modules/ParentModule.tsx:1718)
+[2026-12-22T14:09:37.579Z] Spawning tirion CLI for AaKcy90OXg_YN7gobX1T...
+[2026-12-22T14:11:06.901Z] Running "npm run build" inside frontend/...
+[2026-12-22T14:11:08.769Z] Running scoped oxlint on: src/components/modules/ParentModule.tsx
+[2026-12-22T14:11:12.852Z] Pushed nightshift/fix-aakcy90oxg_yn7gobx1t to origin.
+[2026-12-22T14:11:12.886Z] Stage 4 (Verifier): Completed AaKcy90OXg_YN7gobX1T (fixed).
+[2026-12-22T14:11:12.886Z] Stage 4 (Reporter): Updated /Users/himanshusingh/project/nightshift-tech-debt-crew/runs/morning-report.md.
+[2026-12-22T14:11:12.886Z] Pacing: waiting 300000ms before next issue...
+[2026-12-22T14:16:13.744Z] Stage 3 (Worker): Processing AaKcy90OXg_YN7gobX1U on branch nightshift/fix-aakcy90oxg_yn7gobx1u (frontend/src/components/modules/ParentModule.tsx:1738)
+[2026-12-22T14:16:13.783Z] Spawning tirion CLI for AaKcy90OXg_YN7gobX1U...
+[2026-12-22T14:16:50.957Z] Running "npm run build" inside frontend/...
+[2026-12-22T14:16:52.732Z] Running scoped oxlint on: src/components/modules/ParentModule.tsx
+[2026-12-22T14:17:01.123Z] Pushed nightshift/fix-aakcy90oxg_yn7gobx1u to origin.
+[2026-12-22T14:17:01.156Z] Stage 4 (Verifier): Completed AaKcy90OXg_YN7gobX1U (fixed).
+[2026-12-22T14:17:01.158Z] Stage 4 (Reporter): Updated /Users/himanshusingh/project/nightshift-tech-debt-crew/runs/morning-report.md.
+[2026-12-22T14:17:01.158Z] Pacing: waiting 300000ms before next issue...
+[2026-12-22T14:22:02.297Z] Stage 3 (Worker): Processing AaKcy90TXg_YN7gobX1f on branch nightshift/fix-aakcy90txg_yn7gobx1f (frontend/src/components/modules/CareerTwinModule.tsx:277)
+[2026-12-22T14:22:02.334Z] Spawning tirion CLI for AaKcy90TXg_YN7gobX1f...
+[2026-12-22T14:24:19.980Z] Running "npm run build" inside frontend/...
+[2026-12-22T14:24:21.813Z] Running scoped oxlint on: src/components/modules/CareerTwinModule.tsx
+[2026-12-22T14:24:25.024Z] Pushed nightshift/fix-aakcy90txg_yn7gobx1f to origin.
+[2026-12-22T14:24:25.062Z] Stage 4 (Verifier): Completed AaKcy90TXg_YN7gobX1f (fixed).
+[2026-12-22T14:24:25.062Z] Stage 4 (Reporter): Updated /Users/himanshusingh/project/nightshift-tech-debt-crew/runs/morning-report.md.
+[2026-12-22T14:24:25.062Z] Pacing: waiting 300000ms before next issue...
+[2026-12-22T14:29:26.708Z] Stage 3 (Worker): Processing AaKcy90cXg_YN7gobX1i on branch nightshift/fix-aakcy90cxg_yn7gobx1i (frontend/src/components/modules/WhatIfModule.tsx:443)
+[2026-12-22T14:29:26.745Z] Spawning tirion CLI for AaKcy90cXg_YN7gobX1i...
+[2026-12-22T14:29:59.349Z] Running "npm run build" inside frontend/...
+[2026-12-22T14:30:01.116Z] Running scoped oxlint on: src/components/modules/WhatIfModule.tsx
+[2026-12-22T14:30:03.973Z] Pushed nightshift/fix-aakcy90cxg_yn7gobx1i to origin.
+[2026-12-22T14:30:04.010Z] Stage 4 (Verifier): Completed AaKcy90cXg_YN7gobX1i (fixed).
+[2026-12-22T14:30:04.010Z] Stage 4 (Reporter): Updated /Users/himanshusingh/project/nightshift-tech-debt-crew/runs/morning-report.md.
+[2026-12-22T14:30:04.010Z] Pacing: waiting 300000ms before next issue...
+[2026-12-22T14:35:04.992Z] Stage 3 (Worker): Processing AaKcy90cXg_YN7gobX1j on branch nightshift/fix-aakcy90cxg_yn7gobx1j (frontend/src/components/modules/WhatIfModule.tsx:473)
+[2026-12-22T14:35:05.032Z] Spawning tirion CLI for AaKcy90cXg_YN7gobX1j...
+[2026-12-22T14:37:36.797Z] Running "npm run build" inside frontend/...
+[2026-12-22T14:37:38.516Z] Running scoped oxlint on: src/components/modules/WhatIfModule.tsx
+[2026-12-22T14:37:41.661Z] Pushed nightshift/fix-aakcy90cxg_yn7gobx1j to origin.
+[2026-12-22T14:37:41.704Z] Stage 4 (Verifier): Completed AaKcy90cXg_YN7gobX1j (fixed).
+[2026-12-22T14:37:41.704Z] Stage 4 (Reporter): Updated /Users/himanshusingh/project/nightshift-tech-debt-crew/runs/morning-report.md.
+[2026-12-22T14:37:41.704Z] Pacing: waiting 300000ms before next issue...
+[2026-12-22T14:42:49.714Z] [NETWORK] Offline or unreachable — pausing and checking every 30s...
+[2026-12-22T14:43:23.865Z] [NETWORK] Back online — resuming run.
+[2026-12-22T14:43:23.903Z] Stage 3 (Worker): Processing AaKcy90cXg_YN7gobX1k on branch nightshift/fix-aakcy90cxg_yn7gobx1k (frontend/src/components/modules/WhatIfModule.tsx:510)
+[2026-12-22T14:43:23.942Z] Spawning tirion CLI for AaKcy90cXg_YN7gobX1k...
+[2026-12-22T14:46:19.837Z] Running "npm run build" inside frontend/...
+[2026-12-22T14:46:21.750Z] Running scoped oxlint on: src/components/modules/WhatIfModule.tsx
+[2026-12-22T14:46:50.164Z] Pushed nightshift/fix-aakcy90cxg_yn7gobx1k to origin.
+[2026-12-22T14:46:50.189Z] Stage 4 (Verifier): Completed AaKcy90cXg_YN7gobX1k (fixed).
+[2026-12-22T14:46:50.189Z] Stage 4 (Reporter): Updated /Users/himanshusingh/project/nightshift-tech-debt-crew/runs/morning-report.md.
+[2026-12-22T14:46:50.190Z] Pacing: waiting 300000ms before next issue...
+[2026-12-22T14:51:58.192Z] [NETWORK] Offline or unreachable — pausing and checking every 30s...
+[2026-12-22T14:53:08.390Z] [NETWORK] Back online — resuming run.
+[2026-12-22T14:53:08.425Z] Stage 3 (Worker): Processing AaKcy90cXg_YN7gobX1l on branch nightshift/fix-aakcy90cxg_yn7gobx1l (frontend/src/components/modules/WhatIfModule.tsx:542)
+[2026-12-22T14:53:08.465Z] Spawning tirion CLI for AaKcy90cXg_YN7gobX1l...
+[2026-12-22T14:54:57.212Z] Running "npm run build" inside frontend/...
+[2026-12-22T14:54:58.978Z] Running scoped oxlint on: src/components/modules/WhatIfModule.tsx
+[2026-12-22T14:55:04.515Z] Pushed nightshift/fix-aakcy90cxg_yn7gobx1l to origin.
+[2026-12-22T14:55:04.547Z] Stage 4 (Verifier): Completed AaKcy90cXg_YN7gobX1l (fixed).
+[2026-12-22T14:55:04.547Z] Stage 4 (Reporter): Updated /Users/himanshusingh/project/nightshift-tech-debt-crew/runs/morning-report.md.
+[2026-12-22T14:55:04.548Z] Pacing: waiting 300000ms before next issue...
+[2026-12-22T15:00:07.469Z] Stage 3 (Worker): Processing AaKcy90lXg_YN7gobX1u on branch nightshift/fix-aakcy90lxg_yn7gobx1u (frontend/src/components/DualPlaneConstraintVisualizer.tsx:155)
+[2026-12-22T15:00:07.508Z] Spawning tirion CLI for AaKcy90lXg_YN7gobX1u...
+[2026-12-22T15:01:28.461Z] Running "npm run build" inside frontend/...
+[2026-12-22T15:01:30.227Z] Running scoped oxlint on: src/components/DualPlaneConstraintVisualizer.tsx
+[2026-12-22T15:01:37.526Z] Pushed nightshift/fix-aakcy90lxg_yn7gobx1u to origin.
+[2026-12-22T15:01:37.560Z] Stage 4 (Verifier): Completed AaKcy90lXg_YN7gobX1u (fixed).
+[2026-12-22T15:01:37.561Z] Stage 4 (Reporter): Updated /Users/himanshusingh/project/nightshift-tech-debt-crew/runs/morning-report.md.
+[2026-12-22T15:01:37.561Z] Pacing: waiting 300000ms before next issue...
+[2026-12-22T15:06:38.120Z] Stage 3 (Worker): Processing AaKcy90lXg_YN7gobX1v on branch nightshift/fix-aakcy90lxg_yn7gobx1v (frontend/src/components/DualPlaneConstraintVisualizer.tsx:178)
+[2026-12-22T15:06:38.159Z] Spawning tirion CLI for AaKcy90lXg_YN7gobX1v...
+[2026-12-22T15:07:59.963Z] Running "npm run build" inside frontend/...
+[2026-12-22T15:08:01.706Z] Running scoped oxlint on: src/components/DualPlaneConstraintVisualizer.tsx
+[2026-12-22T15:08:04.523Z] Pushed nightshift/fix-aakcy90lxg_yn7gobx1v to origin.
+[2026-12-22T15:08:04.556Z] Stage 4 (Verifier): Completed AaKcy90lXg_YN7gobX1v (fixed).
+[2026-12-22T15:08:04.556Z] Stage 4 (Reporter): Updated /Users/himanshusingh/project/nightshift-tech-debt-crew/runs/morning-report.md.
+[2026-12-22T15:08:04.556Z] Pacing: waiting 300000ms before next issue...
+[2026-12-22T15:13:05.777Z] Stage 3 (Worker): Processing AaKcy90oXg_YN7gobX1x on branch nightshift/fix-aakcy90oxg_yn7gobx1x (frontend/src/components/TrajectoryBifurcationInteractive.tsx:69)
+[2026-12-22T15:13:05.815Z] Spawning tirion CLI for AaKcy90oXg_YN7gobX1x...
+[2026-12-22T15:14:04.019Z] Running "npm run build" inside frontend/...
+[2026-12-22T15:14:05.957Z] Running scoped oxlint on: src/components/TrajectoryBifurcationInteractive.tsx
+[2026-12-22T15:14:22.819Z] Pushed nightshift/fix-aakcy90oxg_yn7gobx1x to origin.
+[2026-12-22T15:14:22.850Z] Stage 4 (Verifier): Completed AaKcy90oXg_YN7gobX1x (fixed).
+[2026-12-22T15:14:22.851Z] Stage 4 (Reporter): Updated /Users/himanshusingh/project/nightshift-tech-debt-crew/runs/morning-report.md.
+[2026-12-22T15:14:22.851Z] Pacing: waiting 300000ms before next issue...
+[2026-12-22T15:19:23.709Z] Stage 3 (Worker): Processing AaKcy90oXg_YN7gobX1y on branch nightshift/fix-aakcy90oxg_yn7gobx1y (frontend/src/components/TrajectoryBifurcationInteractive.tsx:88)
+[2026-12-22T15:19:23.763Z] Spawning tirion CLI for AaKcy90oXg_YN7gobX1y...
+[2026-12-22T15:20:50.949Z] Issue AaKcy90oXg_YN7gobX1y failed: Command failed: tirion --prompt Fix SonarQube issue AaKcy90oXg_YN7gobX1y in frontend/src/components/TrajectoryBifurcationInteractive.tsx around line 88: A form label must be associated with a control.. Make the smallest clean fix only in frontend/src/components/TrajectoryBifurcationInteractive.tsx. Do not touch .env, auth, security, or config files. Do not commit or push. --format result-json
+[2026-12-22T15:20:51.618Z] Stage 4 (Reporter): Updated /Users/himanshusingh/project/nightshift-tech-debt-crew/runs/morning-report.md.
+[2026-12-22T15:20:51.619Z] Pacing: waiting 300000ms before next issue...
+[2026-12-22T15:25:59.597Z] [NETWORK] Offline or unreachable — pausing and checking every 30s...
+[2026-12-22T15:26:31.243Z] [NETWORK] Back online — resuming run.
+[2026-12-22T15:26:31.283Z] Stage 3 (Worker): Processing AaKcy90oXg_YN7gobX1z on branch nightshift/fix-aakcy90oxg_yn7gobx1z (frontend/src/components/TrajectoryBifurcationInteractive.tsx:107)
+[2026-12-22T15:26:31.322Z] Spawning tirion CLI for AaKcy90oXg_YN7gobX1z...
+[2026-12-22T15:28:51.056Z] Running "npm run build" inside frontend/...
+[2026-12-22T15:28:53.044Z] Running scoped oxlint on: src/components/TrajectoryBifurcationInteractive.tsx
+[2026-12-22T15:28:55.855Z] Pushed nightshift/fix-aakcy90oxg_yn7gobx1z to origin.
+[2026-12-22T15:28:55.881Z] Stage 4 (Verifier): Completed AaKcy90oXg_YN7gobX1z (fixed).
+[2026-12-22T15:28:55.881Z] Stage 4 (Reporter): Updated /Users/himanshusingh/project/nightshift-tech-debt-crew/runs/morning-report.md.
+[2026-12-22T15:28:55.881Z] Pacing: waiting 300000ms before next issue...
+[2026-12-22T15:33:56.756Z] Stage 3 (Worker): Processing AaKcy90RXg_YN7gobX1W on branch nightshift/fix-aakcy90rxg_yn7gobx1w (frontend/src/components/modules/OnboardingModule.tsx:200)
+[2026-12-22T15:33:56.794Z] Spawning tirion CLI for AaKcy90RXg_YN7gobX1W...
+[2026-12-22T15:34:02.898Z] Issue AaKcy90RXg_YN7gobX1W failed: Command failed: tirion --prompt Fix SonarQube issue AaKcy90RXg_YN7gobX1W in frontend/src/components/modules/OnboardingModule.tsx around line 200: A form label must be associated with a control.. Make the smallest clean fix only in frontend/src/components/modules/OnboardingModule.tsx. Do not touch .env, auth, security, or config files. Do not commit or push. --format result-json
+[2026-12-22T15:34:03.150Z] Stage 4 (Reporter): Updated /Users/himanshusingh/project/nightshift-tech-debt-crew/runs/morning-report.md.
+[2026-12-22T15:34:03.151Z] Pacing: waiting 300000ms before next issue...
+[2026-12-22T15:37:25.423Z] [INTERRUPT] Received SIGINT — preserving atomic checkpoint at /Users/himanshusingh/project/nightshift-tech-debt-crew/runs/state.json.
