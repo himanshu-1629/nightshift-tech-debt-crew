@@ -1,4 +1,5 @@
 import fs from 'node:fs';
+import os from 'node:os';
 import path from 'node:path';
 import { execFileSync } from 'node:child_process';
 import dotenv from 'dotenv';
@@ -12,6 +13,30 @@ const TARGET_REPO_PATH = path.resolve((process.env.TARGET_REPO_PATH || '').trim(
 const MAX_ISSUES_PER_RUN = Number.parseInt(process.env.MAX_ISSUES_PER_RUN || '2', 10);
 const DELAY_BETWEEN_ISSUES_MS = Number.parseInt(process.env.DELAY_BETWEEN_ISSUES_MS || '5000', 10);
 const TIRION_TIMEOUT_MS = 360000;
+
+const SAFE_BIN_DIRS = [
+  path.dirname(process.execPath),
+  '/opt/homebrew/bin',
+  '/usr/local/bin',
+  '/usr/bin',
+  '/bin',
+  path.join(os.homedir(), '.local', 'bin'),
+  path.join(os.homedir(), '.cargo', 'bin'),
+  path.join(os.homedir(), '.npm-global', 'bin'),
+];
+const BIN_CACHE = new Map();
+
+function resolveBin(name) {
+  if (BIN_CACHE.has(name)) return BIN_CACHE.get(name);
+  for (const dir of SAFE_BIN_DIRS) {
+    const candidate = path.join(dir, name);
+    if (fs.existsSync(candidate)) {
+      BIN_CACHE.set(name, candidate);
+      return candidate;
+    }
+  }
+  throw new Error(`Executable "${name}" not found in configured safe directories.`);
+}
 
 const RUNS_DIR = path.resolve('runs');
 const LOG_FILE = path.join(RUNS_DIR, 'night-shift.log');
@@ -97,7 +122,7 @@ function loadState() {
 }
 
 function git(args) {
-  return execFileSync('git', args, {
+  return execFileSync(resolveBin('git'), args, {
     cwd: TARGET_REPO_PATH,
     encoding: 'utf-8',
     stdio: ['ignore', 'pipe', 'pipe'],
@@ -184,7 +209,7 @@ function runNpmScript(subDirName, scriptName) {
     throw new Error(`Missing ${subDirName}/node_modules — run "npm install" inside ${subDir} first.`);
   }
   logMessage(`Running "npm run ${scriptName}" inside ${subDirName}/...`);
-  execFileSync('npm', ['run', scriptName], {
+  execFileSync(resolveBin('npm'), ['run', scriptName], {
     cwd: subDir,
     stdio: 'inherit',
   });
@@ -206,7 +231,7 @@ function validateChangedFiles(changedFiles) {
       .map((f) => f.slice('frontend/'.length));
     if (frontendFiles.length > 0) {
       logMessage(`Running scoped oxlint on: ${frontendFiles.join(', ')}`);
-      execFileSync('npx', ['--no-install', 'oxlint', ...frontendFiles], {
+      execFileSync(resolveBin('npx'), ['--no-install', 'oxlint', ...frontendFiles], {
         cwd: path.join(TARGET_REPO_PATH, 'frontend'),
         stdio: 'inherit',
       });
@@ -220,7 +245,7 @@ function validateChangedFiles(changedFiles) {
   if (pyFiles.length > 0) {
     logMessage(`Checking Python syntax on: ${pyFiles.join(', ')}`);
     execFileSync(
-      'python3',
+      resolveBin('python3'),
       ['-B', '-c', "import ast, sys; [ast.parse(open(p, encoding='utf-8').read(), p) for p in sys.argv[1:]]", ...pyFiles],
       { cwd: TARGET_REPO_PATH, stdio: 'inherit' }
     );
@@ -286,7 +311,7 @@ function processIssue(issue, state, baseBranch, isResume) {
       `Do not touch .env, auth, security, or config files. Do not commit or push.`;
 
     logMessage(`Spawning tirion CLI for ${issueKey}...`);
-    execFileSync('tirion', ['--prompt', prompt, '--format', 'result-json'], {
+    execFileSync(resolveBin('tirion'), ['--prompt', prompt, '--format', 'result-json'], {
       cwd: TARGET_REPO_PATH,
       stdio: 'inherit',
       timeout: TIRION_TIMEOUT_MS,
