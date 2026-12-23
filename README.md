@@ -66,3 +66,7 @@ See `runs/morning-report.md` for the full itemized report and `runs/night-shift.
 - **Semantic review still matters:** Static builds and typechecks catch syntax/type regressions, not every subtle behavior change (e.g., regex simplification in `llmService.ts` or label targets in `OnboardingModule.tsx`). Keeping fixes on isolated draft PRs keeps a human in the loop before merging.
 - **Pre-existing lint error:** `RecommendationsModule.tsx` has a pre-existing `rules-of-hooks` error caught by scoped `oxlint`, safely blocking auto-commits on that file until fixed manually.
 - **Remote trace export:** Wire a `TraceSink` implementation via `setTraceSink()` to export `traced()` spans alongside local `runs/` artifacts.
+
+## AI Tools Used
+
+Built with Tirion; Gemini was also used for planning, debugging assistance, documentation, and submission copy.
