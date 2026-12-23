@@ -977,3 +977,214 @@
 [2026-12-22T15:34:03.150Z] Stage 4 (Reporter): Updated /Users/himanshusingh/project/nightshift-tech-debt-crew/runs/morning-report.md.
 [2026-12-22T15:34:03.151Z] Pacing: waiting 300000ms before next issue...
 [2026-12-22T15:37:25.423Z] [INTERRUPT] Received SIGINT — preserving atomic checkpoint at /Users/himanshusingh/project/nightshift-tech-debt-crew/runs/state.json.
+[2026-12-22T16:23:33.160Z] === Tech Debt Night Crew Started ===
+[2026-12-22T16:23:34.170Z] Stage 1 (Scanner): Fetching open issues from SonarQube Cloud for himanshu-1629_ALIGNX...
+[2026-12-22T16:23:34.681Z] Stage 1 (Scanner): Fetched 91 open issues (total reported: 91).
+[2026-12-22T16:23:34.681Z] Stage 2 (Gatekeeper): Evaluating 91 issues...
+[2026-12-22T16:23:34.681Z] [GATEKEEPER] SKIP AaKcy9yiXg_YN7gobX00 -> Security issue (VULNERABILITY) left for human review
+[2026-12-22T16:23:34.682Z] [GATEKEEPER] SKIP AaKcy90OXg_YN7gobX1V -> Security issue (VULNERABILITY) left for human review
+[2026-12-22T16:23:34.682Z] [GATEKEEPER] SKIP AaKcy9zAXg_YN7gobX03 -> Security issue (VULNERABILITY) left for human review
+[2026-12-22T16:23:34.682Z] [GATEKEEPER] SKIP AaKcy9ylXg_YN7gobX01 -> Security issue (VULNERABILITY) left for human review
+[2026-12-22T16:23:34.682Z] [GATEKEEPER] SKIP AaKcy9ylXg_YN7gobX02 -> Security issue (VULNERABILITY) left for human review
+[2026-12-22T16:23:34.682Z] [GATEKEEPER] SKIP AaKcy904Xg_YN7gobX2D -> Security issue (VULNERABILITY) left for human review
+[2026-12-22T16:23:34.682Z] [GATEKEEPER] SKIP AaKcy904Xg_YN7gobX2C -> Security issue (VULNERABILITY) left for human review
+[2026-12-22T16:23:34.682Z] [GATEKEEPER] SKIP AaKcy908Xg_YN7gobX2E -> Security issue (VULNERABILITY) left for human review
+[2026-12-22T16:23:34.683Z] [GATEKEEPER] SKIP AaKcy901Xg_YN7gobX1- -> Sensitive/config path blocked: frontend/src/components/auth/AuthModal.tsx
+[2026-12-22T16:23:34.683Z] [GATEKEEPER] SKIP AaKcy901Xg_YN7gobX1_ -> Sensitive/config path blocked: frontend/src/components/auth/AuthModal.tsx
+[2026-12-22T16:23:34.683Z] [GATEKEEPER] SKIP AaKcy901Xg_YN7gobX2A -> Sensitive/config path blocked: frontend/src/components/auth/AuthModal.tsx
+[2026-12-22T16:23:34.683Z] [GATEKEEPER] SKIP AaKcy901Xg_YN7gobX2B -> Sensitive/config path blocked: frontend/src/components/auth/AuthModal.tsx
+[2026-12-22T16:23:34.683Z] [GATEKEEPER] SAFE AaKcy90RXg_YN7gobX1W -> frontend/src/components/modules/OnboardingModule.tsx:200
+[2026-12-22T16:23:34.684Z] [GATEKEEPER] SAFE AaKcy90RXg_YN7gobX1X -> frontend/src/components/modules/OnboardingModule.tsx:221
+[2026-12-22T16:23:34.684Z] [GATEKEEPER] SAFE AaKcy90RXg_YN7gobX1Y -> frontend/src/components/modules/OnboardingModule.tsx:242
+[2026-12-22T16:23:34.684Z] [GATEKEEPER] SAFE AaKcy90RXg_YN7gobX1Z -> frontend/src/components/modules/OnboardingModule.tsx:263
+[2026-12-22T16:23:34.684Z] [GATEKEEPER] SAFE AaKcy90RXg_YN7gobX1b -> frontend/src/components/modules/OnboardingModule.tsx:307
+[2026-12-22T16:23:34.684Z] [GATEKEEPER] SAFE AaKcy90RXg_YN7gobX1c -> frontend/src/components/modules/OnboardingModule.tsx:331
+[2026-12-22T16:23:34.684Z] [GATEKEEPER] SAFE AaKcy90RXg_YN7gobX1d -> frontend/src/components/modules/OnboardingModule.tsx:358
+[2026-12-22T16:23:34.684Z] [GATEKEEPER] SAFE AaKcy90RXg_YN7gobX1e -> frontend/src/components/modules/OnboardingModule.tsx:380
+[2026-12-22T16:23:34.684Z] [GATEKEEPER] SKIP AaKcy9yYXg_YN7gobX0x -> Security issue (VULNERABILITY) left for human review
+[2026-12-22T16:23:34.684Z] [GATEKEEPER] SKIP AaKcy9yYXg_YN7gobX0v -> Security issue (VULNERABILITY) left for human review
+[2026-12-22T16:23:34.684Z] [GATEKEEPER] SKIP AaKcy9yYXg_YN7gobX0w -> Security issue (VULNERABILITY) left for human review
+[2026-12-22T16:23:34.684Z] [GATEKEEPER] SAFE AaKcy9yTXg_YN7gobX0t -> backend/src/services/llmService.ts:129
+[2026-12-22T16:23:34.684Z] [GATEKEEPER] SAFE AaKcy9yTXg_YN7gobX0u -> backend/src/services/llmService.ts:209
+[2026-12-22T16:23:34.684Z] [GATEKEEPER] SAFE AaKcy9x-Xg_YN7gobX0r -> backend/engine/dna_generator.py:30
+[2026-12-22T16:23:34.684Z] [GATEKEEPER] SAFE AaKcy9x-Xg_YN7gobX0s -> backend/engine/dna_generator.py:30
+[2026-12-22T16:23:34.685Z] [GATEKEEPER] SKIP AaKcy9zLXg_YN7gobX1E -> Security issue (VULNERABILITY) left for human review
+[2026-12-22T16:23:34.685Z] [GATEKEEPER] SKIP AaKcy9zLXg_YN7gobX1D -> Security issue (VULNERABILITY) left for human review
+[2026-12-22T16:23:34.685Z] [GATEKEEPER] SKIP AaKcy9zLXg_YN7gobX1C -> Security issue (VULNERABILITY) left for human review
+[2026-12-22T16:23:34.685Z] [GATEKEEPER] SKIP AaKcy9zFXg_YN7gobX08 -> Security issue (VULNERABILITY) left for human review
+[2026-12-22T16:23:34.685Z] [GATEKEEPER] SKIP AaKcy9zFXg_YN7gobX09 -> Security issue (VULNERABILITY) left for human review
+[2026-12-22T16:23:34.685Z] [GATEKEEPER] SAFE AaKcy9zCXg_YN7gobX05 -> backend/src/index.ts:48
+[2026-12-22T16:23:34.685Z] [GATEKEEPER] SKIP AaKcy9zBXg_YN7gobX04 -> Security issue (VULNERABILITY) left for human review
+[2026-12-22T16:23:34.685Z] [GATEKEEPER] SKIP AaKcy9zDXg_YN7gobX06 -> Sensitive/config path blocked: backend/src/validators/authValidators.ts
+[2026-12-22T16:23:34.685Z] [GATEKEEPER] SKIP AaKcy9zGXg_YN7gobX0_ -> Security issue (CODE_SMELL) left for human review
+[2026-12-22T16:23:34.685Z] [GATEKEEPER] SKIP AaKcy9zGXg_YN7gobX1A -> Security issue (CODE_SMELL) left for human review
+[2026-12-22T16:23:34.685Z] [GATEKEEPER] SKIP AaKcy9zGXg_YN7gobX0- -> Security issue (VULNERABILITY) left for human review
+[2026-12-22T16:23:34.685Z] [GATEKEEPER] SAFE AaKcy9wpXg_YN7gobX0q -> backend/tests/test-db.ts:25
+[2026-12-22T16:23:34.686Z] Processing 14 issue(s) this run (MAX_ISSUES_PER_RUN=100).
+[2026-12-22T16:23:35.204Z] Stage 3 (Worker) [CRASH-RECOVERY]: Resuming AaKcy90RXg_YN7gobX1W on branch nightshift/fix-aakcy90rxg_yn7gobx1w (frontend/src/components/modules/OnboardingModule.tsx:200)
+[2026-12-22T16:23:35.260Z] Spawning tirion CLI for AaKcy90RXg_YN7gobX1W...
+[2026-12-22T16:23:37.397Z] Issue AaKcy90RXg_YN7gobX1W failed: Command failed: /Users/himanshusingh/.local/bin/tirion --prompt Fix SonarQube issue AaKcy90RXg_YN7gobX1W in frontend/src/components/modules/OnboardingModule.tsx around line 200: A form label must be associated with a control.. Make the smallest clean fix only in frontend/src/components/modules/OnboardingModule.tsx. Do not touch .env, auth, security, or config files. Do not commit or push. --format result-json
+[2026-12-22T16:23:37.616Z] Stage 4 (Reporter): Updated /Users/himanshusingh/project/nightshift-tech-debt-crew/runs/morning-report.md.
+[2026-12-22T16:23:37.616Z] Pacing: waiting 300000ms before next issue...
+[2026-12-22T16:25:55.673Z] [INTERRUPT] Received SIGINT — preserving atomic checkpoint at /Users/himanshusingh/project/nightshift-tech-debt-crew/runs/state.json.
+[2026-12-23T09:04:51.033Z] === Tech Debt Night Crew Started ===
+[2026-12-23T09:04:52.548Z] Stage 1 (Scanner): Fetching open issues from SonarQube Cloud for himanshu-1629_ALIGNX...
+[2026-12-23T09:04:53.567Z] Stage 1 (Scanner): Fetched 91 open issues (total reported: 91).
+[2026-12-23T09:04:53.568Z] Stage 2 (Gatekeeper): Evaluating 91 issues...
+[2026-12-23T09:04:53.568Z] [GATEKEEPER] SKIP AaKcy9yiXg_YN7gobX00 -> Security issue (VULNERABILITY) left for human review
+[2026-12-23T09:04:53.568Z] [GATEKEEPER] SKIP AaKcy90OXg_YN7gobX1V -> Security issue (VULNERABILITY) left for human review
+[2026-12-23T09:04:53.568Z] [GATEKEEPER] SKIP AaKcy9zAXg_YN7gobX03 -> Security issue (VULNERABILITY) left for human review
+[2026-12-23T09:04:53.568Z] [GATEKEEPER] SKIP AaKcy9ylXg_YN7gobX01 -> Security issue (VULNERABILITY) left for human review
+[2026-12-23T09:04:53.569Z] [GATEKEEPER] SKIP AaKcy9ylXg_YN7gobX02 -> Security issue (VULNERABILITY) left for human review
+[2026-12-23T09:04:53.569Z] [GATEKEEPER] SKIP AaKcy904Xg_YN7gobX2D -> Security issue (VULNERABILITY) left for human review
+[2026-12-23T09:04:53.569Z] [GATEKEEPER] SKIP AaKcy904Xg_YN7gobX2C -> Security issue (VULNERABILITY) left for human review
+[2026-12-23T09:04:53.569Z] [GATEKEEPER] SKIP AaKcy908Xg_YN7gobX2E -> Security issue (VULNERABILITY) left for human review
+[2026-12-23T09:04:53.569Z] [GATEKEEPER] SKIP AaKcy901Xg_YN7gobX1- -> Sensitive/config path blocked: frontend/src/components/auth/AuthModal.tsx
+[2026-12-23T09:04:53.570Z] [GATEKEEPER] SKIP AaKcy901Xg_YN7gobX1_ -> Sensitive/config path blocked: frontend/src/components/auth/AuthModal.tsx
+[2026-12-23T09:04:53.570Z] [GATEKEEPER] SKIP AaKcy901Xg_YN7gobX2A -> Sensitive/config path blocked: frontend/src/components/auth/AuthModal.tsx
+[2026-12-23T09:04:53.570Z] [GATEKEEPER] SKIP AaKcy901Xg_YN7gobX2B -> Sensitive/config path blocked: frontend/src/components/auth/AuthModal.tsx
+[2026-12-23T09:04:53.570Z] [GATEKEEPER] SAFE AaKcy90RXg_YN7gobX1W -> frontend/src/components/modules/OnboardingModule.tsx:200
+[2026-12-23T09:04:53.570Z] [GATEKEEPER] SAFE AaKcy90RXg_YN7gobX1X -> frontend/src/components/modules/OnboardingModule.tsx:221
+[2026-12-23T09:04:53.570Z] [GATEKEEPER] SAFE AaKcy90RXg_YN7gobX1Y -> frontend/src/components/modules/OnboardingModule.tsx:242
+[2026-12-23T09:04:53.570Z] [GATEKEEPER] SAFE AaKcy90RXg_YN7gobX1Z -> frontend/src/components/modules/OnboardingModule.tsx:263
+[2026-12-23T09:04:53.570Z] [GATEKEEPER] SAFE AaKcy90RXg_YN7gobX1b -> frontend/src/components/modules/OnboardingModule.tsx:307
+[2026-12-23T09:04:53.570Z] [GATEKEEPER] SAFE AaKcy90RXg_YN7gobX1c -> frontend/src/components/modules/OnboardingModule.tsx:331
+[2026-12-23T09:04:53.571Z] [GATEKEEPER] SAFE AaKcy90RXg_YN7gobX1d -> frontend/src/components/modules/OnboardingModule.tsx:358
+[2026-12-23T09:04:53.571Z] [GATEKEEPER] SAFE AaKcy90RXg_YN7gobX1e -> frontend/src/components/modules/OnboardingModule.tsx:380
+[2026-12-23T09:04:53.571Z] [GATEKEEPER] SKIP AaKcy9yYXg_YN7gobX0x -> Security issue (VULNERABILITY) left for human review
+[2026-12-23T09:04:53.571Z] [GATEKEEPER] SKIP AaKcy9yYXg_YN7gobX0v -> Security issue (VULNERABILITY) left for human review
+[2026-12-23T09:04:53.571Z] [GATEKEEPER] SKIP AaKcy9yYXg_YN7gobX0w -> Security issue (VULNERABILITY) left for human review
+[2026-12-23T09:04:53.571Z] [GATEKEEPER] SAFE AaKcy9yTXg_YN7gobX0t -> backend/src/services/llmService.ts:129
+[2026-12-23T09:04:53.571Z] [GATEKEEPER] SAFE AaKcy9yTXg_YN7gobX0u -> backend/src/services/llmService.ts:209
+[2026-12-23T09:04:53.571Z] [GATEKEEPER] SAFE AaKcy9x-Xg_YN7gobX0r -> backend/engine/dna_generator.py:30
+[2026-12-23T09:04:53.571Z] [GATEKEEPER] SAFE AaKcy9x-Xg_YN7gobX0s -> backend/engine/dna_generator.py:30
+[2026-12-23T09:04:53.571Z] [GATEKEEPER] SKIP AaKcy9zLXg_YN7gobX1E -> Security issue (VULNERABILITY) left for human review
+[2026-12-23T09:04:53.571Z] [GATEKEEPER] SKIP AaKcy9zLXg_YN7gobX1D -> Security issue (VULNERABILITY) left for human review
+[2026-12-23T09:04:53.571Z] [GATEKEEPER] SKIP AaKcy9zLXg_YN7gobX1C -> Security issue (VULNERABILITY) left for human review
+[2026-12-23T09:04:53.571Z] [GATEKEEPER] SKIP AaKcy9zFXg_YN7gobX08 -> Security issue (VULNERABILITY) left for human review
+[2026-12-23T09:04:53.571Z] [GATEKEEPER] SKIP AaKcy9zFXg_YN7gobX09 -> Security issue (VULNERABILITY) left for human review
+[2026-12-23T09:04:53.571Z] [GATEKEEPER] SAFE AaKcy9zCXg_YN7gobX05 -> backend/src/index.ts:48
+[2026-12-23T09:04:53.572Z] [GATEKEEPER] SKIP AaKcy9zBXg_YN7gobX04 -> Security issue (VULNERABILITY) left for human review
+[2026-12-23T09:04:53.572Z] [GATEKEEPER] SKIP AaKcy9zDXg_YN7gobX06 -> Sensitive/config path blocked: backend/src/validators/authValidators.ts
+[2026-12-23T09:04:53.572Z] [GATEKEEPER] SKIP AaKcy9zGXg_YN7gobX0_ -> Security issue (CODE_SMELL) left for human review
+[2026-12-23T09:04:53.572Z] [GATEKEEPER] SKIP AaKcy9zGXg_YN7gobX1A -> Security issue (CODE_SMELL) left for human review
+[2026-12-23T09:04:53.572Z] [GATEKEEPER] SKIP AaKcy9zGXg_YN7gobX0- -> Security issue (VULNERABILITY) left for human review
+[2026-12-23T09:04:53.572Z] [GATEKEEPER] SAFE AaKcy9wpXg_YN7gobX0q -> backend/tests/test-db.ts:25
+[2026-12-23T09:04:53.572Z] Processing 14 issue(s) this run (MAX_ISSUES_PER_RUN=100).
+[2026-12-23T09:04:54.097Z] Stage 3 (Worker) [CRASH-RECOVERY]: Resuming AaKcy90RXg_YN7gobX1W on branch nightshift/fix-aakcy90rxg_yn7gobx1w (frontend/src/components/modules/OnboardingModule.tsx:200)
+[2026-12-23T09:04:54.147Z] Spawning tirion CLI for AaKcy90RXg_YN7gobX1W...
+[2026-12-23T09:05:16.095Z] Running "npm run build" inside frontend/...
+[2026-12-23T09:05:18.157Z] Running scoped oxlint on: src/components/modules/OnboardingModule.tsx
+[2026-12-23T09:05:21.694Z] Pushed nightshift/fix-aakcy90rxg_yn7gobx1w to origin.
+[2026-12-23T09:05:21.723Z] Stage 4 (Verifier): Completed AaKcy90RXg_YN7gobX1W (crash-recovered).
+[2026-12-23T09:05:21.724Z] Stage 4 (Reporter): Updated /Users/himanshusingh/project/nightshift-tech-debt-crew/runs/morning-report.md.
+[2026-12-23T09:05:21.724Z] Pacing: waiting 300000ms before next issue...
+[2026-12-23T09:10:23.446Z] Stage 3 (Worker): Processing AaKcy90RXg_YN7gobX1X on branch nightshift/fix-aakcy90rxg_yn7gobx1x (frontend/src/components/modules/OnboardingModule.tsx:221)
+[2026-12-23T09:10:23.483Z] Spawning tirion CLI for AaKcy90RXg_YN7gobX1X...
+[2026-12-23T09:12:58.629Z] Running "npm run build" inside frontend/...
+[2026-12-23T09:13:00.347Z] Running scoped oxlint on: src/components/modules/OnboardingModule.tsx
+[2026-12-23T09:13:12.268Z] Pushed nightshift/fix-aakcy90rxg_yn7gobx1x to origin.
+[2026-12-23T09:13:12.298Z] Stage 4 (Verifier): Completed AaKcy90RXg_YN7gobX1X (fixed).
+[2026-12-23T09:13:12.298Z] Stage 4 (Reporter): Updated /Users/himanshusingh/project/nightshift-tech-debt-crew/runs/morning-report.md.
+[2026-12-23T09:13:12.299Z] Pacing: waiting 300000ms before next issue...
+[2026-12-23T09:18:17.340Z] Stage 3 (Worker): Processing AaKcy90RXg_YN7gobX1Y on branch nightshift/fix-aakcy90rxg_yn7gobx1y (frontend/src/components/modules/OnboardingModule.tsx:242)
+[2026-12-23T09:18:17.377Z] Spawning tirion CLI for AaKcy90RXg_YN7gobX1Y...
+[2026-12-23T09:19:04.797Z] Running "npm run build" inside frontend/...
+[2026-12-23T09:19:06.510Z] Running scoped oxlint on: src/components/modules/OnboardingModule.tsx
+[2026-12-23T09:19:09.515Z] Pushed nightshift/fix-aakcy90rxg_yn7gobx1y to origin.
+[2026-12-23T09:19:09.545Z] Stage 4 (Verifier): Completed AaKcy90RXg_YN7gobX1Y (fixed).
+[2026-12-23T09:19:09.546Z] Stage 4 (Reporter): Updated /Users/himanshusingh/project/nightshift-tech-debt-crew/runs/morning-report.md.
+[2026-12-23T09:19:09.546Z] Pacing: waiting 300000ms before next issue...
+[2026-12-23T09:24:10.028Z] Stage 3 (Worker): Processing AaKcy90RXg_YN7gobX1Z on branch nightshift/fix-aakcy90rxg_yn7gobx1z (frontend/src/components/modules/OnboardingModule.tsx:263)
+[2026-12-23T09:24:10.066Z] Spawning tirion CLI for AaKcy90RXg_YN7gobX1Z...
+[2026-12-23T09:24:27.920Z] Running "npm run build" inside frontend/...
+[2026-12-23T09:24:29.624Z] Running scoped oxlint on: src/components/modules/OnboardingModule.tsx
+[2026-12-23T09:24:32.309Z] Pushed nightshift/fix-aakcy90rxg_yn7gobx1z to origin.
+[2026-12-23T09:24:32.339Z] Stage 4 (Verifier): Completed AaKcy90RXg_YN7gobX1Z (fixed).
+[2026-12-23T09:24:32.340Z] Stage 4 (Reporter): Updated /Users/himanshusingh/project/nightshift-tech-debt-crew/runs/morning-report.md.
+[2026-12-23T09:24:32.340Z] Pacing: waiting 300000ms before next issue...
+[2026-12-23T09:29:33.175Z] Stage 3 (Worker): Processing AaKcy90RXg_YN7gobX1b on branch nightshift/fix-aakcy90rxg_yn7gobx1b (frontend/src/components/modules/OnboardingModule.tsx:307)
+[2026-12-23T09:29:33.200Z] Spawning tirion CLI for AaKcy90RXg_YN7gobX1b...
+[2026-12-23T09:33:56.251Z] Running "npm run build" inside frontend/...
+[2026-12-23T09:33:58.066Z] Running scoped oxlint on: src/components/modules/OnboardingModule.tsx
+[2026-12-23T09:34:00.609Z] Pushed nightshift/fix-aakcy90rxg_yn7gobx1b to origin.
+[2026-12-23T09:34:00.636Z] Stage 4 (Verifier): Completed AaKcy90RXg_YN7gobX1b (fixed).
+[2026-12-23T09:34:00.636Z] Stage 4 (Reporter): Updated /Users/himanshusingh/project/nightshift-tech-debt-crew/runs/morning-report.md.
+[2026-12-23T09:34:00.636Z] Pacing: waiting 300000ms before next issue...
+[2026-12-23T09:39:01.703Z] Stage 3 (Worker): Processing AaKcy90RXg_YN7gobX1c on branch nightshift/fix-aakcy90rxg_yn7gobx1c (frontend/src/components/modules/OnboardingModule.tsx:331)
+[2026-12-23T09:39:01.737Z] Spawning tirion CLI for AaKcy90RXg_YN7gobX1c...
+[2026-12-23T09:39:30.397Z] Running "npm run build" inside frontend/...
+[2026-12-23T09:39:32.120Z] Running scoped oxlint on: src/components/modules/OnboardingModule.tsx
+[2026-12-23T09:39:34.600Z] Pushed nightshift/fix-aakcy90rxg_yn7gobx1c to origin.
+[2026-12-23T09:39:34.620Z] Stage 4 (Verifier): Completed AaKcy90RXg_YN7gobX1c (fixed).
+[2026-12-23T09:39:34.620Z] Stage 4 (Reporter): Updated /Users/himanshusingh/project/nightshift-tech-debt-crew/runs/morning-report.md.
+[2026-12-23T09:39:34.620Z] Pacing: waiting 300000ms before next issue...
+[2026-12-23T09:44:35.945Z] Stage 3 (Worker): Processing AaKcy90RXg_YN7gobX1d on branch nightshift/fix-aakcy90rxg_yn7gobx1d (frontend/src/components/modules/OnboardingModule.tsx:358)
+[2026-12-23T09:44:35.973Z] Spawning tirion CLI for AaKcy90RXg_YN7gobX1d...
+[2026-12-23T09:45:24.892Z] Running "npm run build" inside frontend/...
+[2026-12-23T09:45:26.603Z] Running scoped oxlint on: src/components/modules/OnboardingModule.tsx
+[2026-12-23T09:45:29.378Z] Pushed nightshift/fix-aakcy90rxg_yn7gobx1d to origin.
+[2026-12-23T09:45:29.400Z] Stage 4 (Verifier): Completed AaKcy90RXg_YN7gobX1d (fixed).
+[2026-12-23T09:45:29.401Z] Stage 4 (Reporter): Updated /Users/himanshusingh/project/nightshift-tech-debt-crew/runs/morning-report.md.
+[2026-12-23T09:45:29.401Z] Pacing: waiting 300000ms before next issue...
+[2026-12-23T09:50:30.448Z] Stage 3 (Worker): Processing AaKcy90RXg_YN7gobX1e on branch nightshift/fix-aakcy90rxg_yn7gobx1e (frontend/src/components/modules/OnboardingModule.tsx:380)
+[2026-12-23T09:50:30.475Z] Spawning tirion CLI for AaKcy90RXg_YN7gobX1e...
+[2026-12-23T09:50:59.762Z] Running "npm run build" inside frontend/...
+[2026-12-23T09:51:01.473Z] Running scoped oxlint on: src/components/modules/OnboardingModule.tsx
+[2026-12-23T09:51:04.128Z] Pushed nightshift/fix-aakcy90rxg_yn7gobx1e to origin.
+[2026-12-23T09:51:04.140Z] Stage 4 (Verifier): Completed AaKcy90RXg_YN7gobX1e (fixed).
+[2026-12-23T09:51:04.140Z] Stage 4 (Reporter): Updated /Users/himanshusingh/project/nightshift-tech-debt-crew/runs/morning-report.md.
+[2026-12-23T09:51:04.140Z] Pacing: waiting 300000ms before next issue...
+[2026-12-23T09:56:05.803Z] Stage 3 (Worker): Processing AaKcy9yTXg_YN7gobX0t on branch nightshift/fix-aakcy9ytxg_yn7gobx0t (backend/src/services/llmService.ts:129)
+[2026-12-23T09:56:05.835Z] Spawning tirion CLI for AaKcy9yTXg_YN7gobX0t...
+[2026-12-23T10:00:18.015Z] Running "npm run typecheck" inside backend/...
+[2026-12-23T10:00:19.229Z] Running "npm run build" inside backend/...
+[2026-12-23T10:00:22.887Z] Pushed nightshift/fix-aakcy9ytxg_yn7gobx0t to origin.
+[2026-12-23T10:00:22.914Z] Stage 4 (Verifier): Completed AaKcy9yTXg_YN7gobX0t (fixed).
+[2026-12-23T10:00:22.914Z] Stage 4 (Reporter): Updated /Users/himanshusingh/project/nightshift-tech-debt-crew/runs/morning-report.md.
+[2026-12-23T10:00:22.914Z] Pacing: waiting 300000ms before next issue...
+[2026-12-23T10:05:22.920Z] [NETWORK] Offline or unreachable — pausing and checking every 30s...
+[2026-12-23T14:12:56.696Z] [NETWORK] Back online — resuming run.
+[2026-12-23T14:12:56.755Z] Stage 3 (Worker): Processing AaKcy9yTXg_YN7gobX0u on branch nightshift/fix-aakcy9ytxg_yn7gobx0u (backend/src/services/llmService.ts:209)
+[2026-12-23T14:12:56.796Z] Spawning tirion CLI for AaKcy9yTXg_YN7gobX0u...
+[2026-12-23T14:13:43.106Z] Running "npm run typecheck" inside backend/...
+[2026-12-23T14:13:44.308Z] Running "npm run build" inside backend/...
+[2026-12-23T14:13:48.198Z] Pushed nightshift/fix-aakcy9ytxg_yn7gobx0u to origin.
+[2026-12-23T14:13:48.221Z] Stage 4 (Verifier): Completed AaKcy9yTXg_YN7gobX0u (fixed).
+[2026-12-23T14:13:48.222Z] Stage 4 (Reporter): Updated /Users/himanshusingh/project/nightshift-tech-debt-crew/runs/morning-report.md.
+[2026-12-23T14:13:48.222Z] Pacing: waiting 300000ms before next issue...
+[2026-12-23T14:18:49.780Z] Stage 3 (Worker): Processing AaKcy9x-Xg_YN7gobX0r on branch nightshift/fix-aakcy9x-xg_yn7gobx0r (backend/engine/dna_generator.py:30)
+[2026-12-23T14:18:49.819Z] Spawning tirion CLI for AaKcy9x-Xg_YN7gobX0r...
+[2026-12-23T14:19:44.733Z] Running "npm run typecheck" inside backend/...
+[2026-12-23T14:19:45.993Z] Running "npm run build" inside backend/...
+[2026-12-23T14:19:47.250Z] Checking Python syntax on: backend/engine/dna_generator.py
+[2026-12-23T14:19:50.097Z] Pushed nightshift/fix-aakcy9x-xg_yn7gobx0r to origin.
+[2026-12-23T14:19:50.130Z] Stage 4 (Verifier): Completed AaKcy9x-Xg_YN7gobX0r (fixed).
+[2026-12-23T14:19:50.131Z] Stage 4 (Reporter): Updated /Users/himanshusingh/project/nightshift-tech-debt-crew/runs/morning-report.md.
+[2026-12-23T14:19:50.131Z] Pacing: waiting 300000ms before next issue...
+[2026-12-23T14:24:50.926Z] Stage 3 (Worker): Processing AaKcy9x-Xg_YN7gobX0s on branch nightshift/fix-aakcy9x-xg_yn7gobx0s (backend/engine/dna_generator.py:30)
+[2026-12-23T14:24:50.963Z] Spawning tirion CLI for AaKcy9x-Xg_YN7gobX0s...
+[2026-12-23T14:25:32.678Z] Running "npm run typecheck" inside backend/...
+[2026-12-23T14:25:33.962Z] Running "npm run build" inside backend/...
+[2026-12-23T14:25:35.250Z] Checking Python syntax on: backend/engine/dna_generator.py
+[2026-12-23T14:25:37.890Z] Pushed nightshift/fix-aakcy9x-xg_yn7gobx0s to origin.
+[2026-12-23T14:25:37.921Z] Stage 4 (Verifier): Completed AaKcy9x-Xg_YN7gobX0s (fixed).
+[2026-12-23T14:25:37.922Z] Stage 4 (Reporter): Updated /Users/himanshusingh/project/nightshift-tech-debt-crew/runs/morning-report.md.
+[2026-12-23T14:25:37.922Z] Pacing: waiting 300000ms before next issue...
+[2026-12-23T14:30:38.678Z] Stage 3 (Worker): Processing AaKcy9zCXg_YN7gobX05 on branch nightshift/fix-aakcy9zcxg_yn7gobx05 (backend/src/index.ts:48)
+[2026-12-23T14:30:38.717Z] Spawning tirion CLI for AaKcy9zCXg_YN7gobX05...
+[2026-12-23T14:32:44.002Z] Running "npm run typecheck" inside backend/...
+[2026-12-23T14:32:45.212Z] Running "npm run build" inside backend/...
+[2026-12-23T14:32:48.885Z] Pushed nightshift/fix-aakcy9zcxg_yn7gobx05 to origin.
+[2026-12-23T14:32:48.913Z] Stage 4 (Verifier): Completed AaKcy9zCXg_YN7gobX05 (fixed).
+[2026-12-23T14:32:48.914Z] Stage 4 (Reporter): Updated /Users/himanshusingh/project/nightshift-tech-debt-crew/runs/morning-report.md.
+[2026-12-23T14:32:48.914Z] Pacing: waiting 300000ms before next issue...
+[2026-12-23T14:37:49.389Z] Stage 3 (Worker): Processing AaKcy9wpXg_YN7gobX0q on branch nightshift/fix-aakcy9wpxg_yn7gobx0q (backend/tests/test-db.ts:25)
+[2026-12-23T14:37:49.425Z] Spawning tirion CLI for AaKcy9wpXg_YN7gobX0q...
+[2026-12-23T14:38:04.635Z] Running "npm run typecheck" inside backend/...
+[2026-12-23T14:38:05.813Z] Running "npm run build" inside backend/...
+[2026-12-23T14:38:09.689Z] Pushed nightshift/fix-aakcy9wpxg_yn7gobx0q to origin.
+[2026-12-23T14:38:09.719Z] Stage 4 (Verifier): Completed AaKcy9wpXg_YN7gobX0q (fixed).
+[2026-12-23T14:38:09.719Z] Stage 4 (Reporter): Updated /Users/himanshusingh/project/nightshift-tech-debt-crew/runs/morning-report.md.
+[2026-12-23T14:38:09.719Z] Stage 4 (Reporter): Updated /Users/himanshusingh/project/nightshift-tech-debt-crew/runs/morning-report.md.
+[2026-12-23T14:38:09.719Z] === Tech Debt Night Crew Completed ===

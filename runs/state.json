@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-12-22T09:20:09.857Z",
-  "lastUpdatedAt": "2026-12-22T15:34:02.947Z",
+  "lastUpdatedAt": "2026-12-23T14:38:09.718Z",
   "baseBranch": "main",
   "inProgress": null,
   "fixed": [
@@ -432,6 +432,149 @@
       ],
       "message": "A form label must be associated with a control.",
       "timestamp": "2026-12-22T15:28:55.880Z"
+    },
+    {
+      "issueKey": "AaKcy90RXg_YN7gobX1X",
+      "relPath": "frontend/src/components/modules/OnboardingModule.tsx",
+      "branch": "nightshift/fix-aakcy90rxg_yn7gobx1x",
+      "pushed": true,
+      "files": [
+        "frontend/src/components/modules/OnboardingModule.tsx"
+      ],
+      "message": "A form label must be associated with a control.",
+      "timestamp": "2026-12-23T09:13:12.298Z"
+    },
+    {
+      "issueKey": "AaKcy90RXg_YN7gobX1Y",
+      "relPath": "frontend/src/components/modules/OnboardingModule.tsx",
+      "branch": "nightshift/fix-aakcy90rxg_yn7gobx1y",
+      "pushed": true,
+      "files": [
+        "frontend/src/components/modules/OnboardingModule.tsx"
+      ],
+      "message": "A form label must be associated with a control.",
+      "timestamp": "2026-12-23T09:19:09.545Z"
+    },
+    {
+      "issueKey": "AaKcy90RXg_YN7gobX1Z",
+      "relPath": "frontend/src/components/modules/OnboardingModule.tsx",
+      "branch": "nightshift/fix-aakcy90rxg_yn7gobx1z",
+      "pushed": true,
+      "files": [
+        "frontend/src/components/modules/OnboardingModule.tsx"
+      ],
+      "message": "A form label must be associated with a control.",
+      "timestamp": "2026-12-23T09:24:32.339Z"
+    },
+    {
+      "issueKey": "AaKcy90RXg_YN7gobX1b",
+      "relPath": "frontend/src/components/modules/OnboardingModule.tsx",
+      "branch": "nightshift/fix-aakcy90rxg_yn7gobx1b",
+      "pushed": true,
+      "files": [
+        "frontend/src/components/modules/OnboardingModule.tsx"
+      ],
+      "message": "A form label must be associated with a control.",
+      "timestamp": "2026-12-23T09:34:00.635Z"
+    },
+    {
+      "issueKey": "AaKcy90RXg_YN7gobX1c",
+      "relPath": "frontend/src/components/modules/OnboardingModule.tsx",
+      "branch": "nightshift/fix-aakcy90rxg_yn7gobx1c",
+      "pushed": true,
+      "files": [
+        "frontend/src/components/modules/OnboardingModule.tsx"
+      ],
+      "message": "A form label must be associated with a control.",
+      "timestamp": "2026-12-23T09:39:34.620Z"
+    },
+    {
+      "issueKey": "AaKcy90RXg_YN7gobX1d",
+      "relPath": "frontend/src/components/modules/OnboardingModule.tsx",
+      "branch": "nightshift/fix-aakcy90rxg_yn7gobx1d",
+      "pushed": true,
+      "files": [
+        "frontend/src/components/modules/OnboardingModule.tsx"
+      ],
+      "message": "A form label must be associated with a control.",
+      "timestamp": "2026-12-23T09:45:29.400Z"
+    },
+    {
+      "issueKey": "AaKcy90RXg_YN7gobX1e",
+      "relPath": "frontend/src/components/modules/OnboardingModule.tsx",
+      "branch": "nightshift/fix-aakcy90rxg_yn7gobx1e",
+      "pushed": true,
+      "files": [
+        "frontend/src/components/modules/OnboardingModule.tsx"
+      ],
+      "message": "A form label must be associated with a control.",
+      "timestamp": "2026-12-23T09:51:04.140Z"
+    },
+    {
+      "issueKey": "AaKcy9yTXg_YN7gobX0t",
+      "relPath": "backend/src/services/llmService.ts",
+      "branch": "nightshift/fix-aakcy9ytxg_yn7gobx0t",
+      "pushed": true,
+      "files": [
+        "backend/src/services/llmService.ts"
+      ],
+      "message": "Simplify this regular expression to reduce its runtime, as it has super-linear performance due to backtracking.",
+      "timestamp": "2026-12-23T10:00:22.913Z"
+    },
+    {
+      "issueKey": "AaKcy9yTXg_YN7gobX0u",
+      "relPath": "backend/src/services/llmService.ts",
+      "branch": "nightshift/fix-aakcy9ytxg_yn7gobx0u",
+      "pushed": true,
+      "files": [
+        "backend/src/services/llmService.ts"
+      ],
+      "message": "Simplify this regular expression to reduce its runtime, as it has super-linear performance due to backtracking.",
+      "timestamp": "2026-12-23T14:13:48.220Z"
+    },
+    {
+      "issueKey": "AaKcy9x-Xg_YN7gobX0r",
+      "relPath": "backend/engine/dna_generator.py",
+      "branch": "nightshift/fix-aakcy9x-xg_yn7gobx0r",
+      "pushed": true,
+      "files": [
+        "backend/engine/dna_generator.py"
+      ],
+      "message": "Do not perform equality checks with floating point values.",
+      "timestamp": "2026-12-23T14:19:50.130Z"
+    },
+    {
+      "issueKey": "AaKcy9x-Xg_YN7gobX0s",
+      "relPath": "backend/engine/dna_generator.py",
+      "branch": "nightshift/fix-aakcy9x-xg_yn7gobx0s",
+      "pushed": true,
+      "files": [
+        "backend/engine/dna_generator.py"
+      ],
+      "message": "Do not perform equality checks with floating point values.",
+      "timestamp": "2026-12-23T14:25:37.921Z"
+    },
+    {
+      "issueKey": "AaKcy9zCXg_YN7gobX05",
+      "relPath": "backend/src/index.ts",
+      "branch": "nightshift/fix-aakcy9zcxg_yn7gobx05",
+      "pushed": true,
+      "files": [
+        "backend/src/index.ts"
+      ],
+      "message": "Promises must be awaited, end with a call to .catch, end with a call to .then with a rejection handler or be explicitly marked as ignored with the `void` operator.",
+      "timestamp": "2026-12-23T14:32:48.912Z"
+    },
+    {
+      "issueKey": "AaKcy9wpXg_YN7gobX0q",
+      "relPath": "backend/tests/test-db.ts",
+      "branch": "nightshift/fix-aakcy9wpxg_yn7gobx0q",
+      "pushed": true,
+      "files": [
+        "backend/tests/test-db.ts"
+      ],
+      "message": "Promises must be awaited, end with a call to .catch, end with a call to .then with a rejection handler or be explicitly marked as ignored with the `void` operator.",
+      "timestamp": "2026-12-23T14:38:09.718Z"
     }
   ],
   "crashRecovered": [
@@ -456,6 +599,17 @@
       ],
       "message": "Promises must be awaited, end with a call to .catch, end with a call to .then with a rejection handler or be explicitly marked as ignored with the `void` operator.",
       "timestamp": "2026-12-22T11:37:02.394Z"
+    },
+    {
+      "issueKey": "AaKcy90RXg_YN7gobX1W",
+      "relPath": "frontend/src/components/modules/OnboardingModule.tsx",
+      "branch": "nightshift/fix-aakcy90rxg_yn7gobx1w",
+      "pushed": true,
+      "files": [
+        "frontend/src/components/modules/OnboardingModule.tsx"
+      ],
+      "message": "A form label must be associated with a control.",
+      "timestamp": "2026-12-23T09:05:21.723Z"
     }
   ],
   "failed": [
@@ -524,12 +678,6 @@
       "relPath": "frontend/src/components/TrajectoryBifurcationInteractive.tsx",
       "reason": "Command failed: tirion --prompt Fix SonarQube issue AaKcy90oXg_YN7gobX1y in frontend/src/components/TrajectoryBifurcationInteractive.tsx around line 88: A form label must be associated with a control.. Make the smallest clean fix only in frontend/src/components/TrajectoryBifurcationInteractive.tsx. ",
       "timestamp": "2026-12-22T15:20:50.949Z"
-    },
-    {
-      "issueKey": "AaKcy90RXg_YN7gobX1W",
-      "relPath": "frontend/src/components/modules/OnboardingModule.tsx",
-      "reason": "Command failed: tirion --prompt Fix SonarQube issue AaKcy90RXg_YN7gobX1W in frontend/src/components/modules/OnboardingModule.tsx around line 200: A form label must be associated with a control.. Make the smallest clean fix only in frontend/src/components/modules/OnboardingModule.tsx. Do not touch .e",
-      "timestamp": "2026-12-22T15:34:02.898Z"
     }
   ],
   "skipped": [

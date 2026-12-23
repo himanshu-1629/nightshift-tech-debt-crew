@@ -1,13 +1,13 @@
 # Morning Report - Tech Debt Night Crew
 
-Generated at: Tue, 22 Dec 2026 15:34:03 GMT
+Generated at: Wed, 23 Dec 2026 14:38:09 GMT
 Target Repo: `/Users/himanshusingh/project/ALIGNX`
 SonarQube Project: `himanshu-1629_ALIGNX`
 
 ## Summary
-- **Fixed Issues:** 39
-- **Crash-Recovered Issues:** 2
-- **Failed / Reverted Issues:** 12
+- **Fixed Issues:** 52
+- **Crash-Recovered Issues:** 3
+- **Failed / Reverted Issues:** 11
 - **Skipped by Risk Gatekeeper:** 25
 - **Interrupted In-Progress:** None
 
@@ -51,10 +51,24 @@ SonarQube Project: `himanshu-1629_ALIGNX`
 - **AaKcy90lXg_YN7gobX1v** (`frontend/src/components/DualPlaneConstraintVisualizer.tsx` -> `nightshift/fix-aakcy90lxg_yn7gobx1v`, pushed: yes) at 2026-12-22T15:08:04.555Z
 - **AaKcy90oXg_YN7gobX1x** (`frontend/src/components/TrajectoryBifurcationInteractive.tsx` -> `nightshift/fix-aakcy90oxg_yn7gobx1x`, pushed: yes) at 2026-12-22T15:14:22.850Z
 - **AaKcy90oXg_YN7gobX1z** (`frontend/src/components/TrajectoryBifurcationInteractive.tsx` -> `nightshift/fix-aakcy90oxg_yn7gobx1z`, pushed: yes) at 2026-12-22T15:28:55.880Z
+- **AaKcy90RXg_YN7gobX1X** (`frontend/src/components/modules/OnboardingModule.tsx` -> `nightshift/fix-aakcy90rxg_yn7gobx1x`, pushed: yes) at 2026-12-23T09:13:12.298Z
+- **AaKcy90RXg_YN7gobX1Y** (`frontend/src/components/modules/OnboardingModule.tsx` -> `nightshift/fix-aakcy90rxg_yn7gobx1y`, pushed: yes) at 2026-12-23T09:19:09.545Z
+- **AaKcy90RXg_YN7gobX1Z** (`frontend/src/components/modules/OnboardingModule.tsx` -> `nightshift/fix-aakcy90rxg_yn7gobx1z`, pushed: yes) at 2026-12-23T09:24:32.339Z
+- **AaKcy90RXg_YN7gobX1b** (`frontend/src/components/modules/OnboardingModule.tsx` -> `nightshift/fix-aakcy90rxg_yn7gobx1b`, pushed: yes) at 2026-12-23T09:34:00.635Z
+- **AaKcy90RXg_YN7gobX1c** (`frontend/src/components/modules/OnboardingModule.tsx` -> `nightshift/fix-aakcy90rxg_yn7gobx1c`, pushed: yes) at 2026-12-23T09:39:34.620Z
+- **AaKcy90RXg_YN7gobX1d** (`frontend/src/components/modules/OnboardingModule.tsx` -> `nightshift/fix-aakcy90rxg_yn7gobx1d`, pushed: yes) at 2026-12-23T09:45:29.400Z
+- **AaKcy90RXg_YN7gobX1e** (`frontend/src/components/modules/OnboardingModule.tsx` -> `nightshift/fix-aakcy90rxg_yn7gobx1e`, pushed: yes) at 2026-12-23T09:51:04.140Z
+- **AaKcy9yTXg_YN7gobX0t** (`backend/src/services/llmService.ts` -> `nightshift/fix-aakcy9ytxg_yn7gobx0t`, pushed: yes) at 2026-12-23T10:00:22.913Z
+- **AaKcy9yTXg_YN7gobX0u** (`backend/src/services/llmService.ts` -> `nightshift/fix-aakcy9ytxg_yn7gobx0u`, pushed: yes) at 2026-12-23T14:13:48.220Z
+- **AaKcy9x-Xg_YN7gobX0r** (`backend/engine/dna_generator.py` -> `nightshift/fix-aakcy9x-xg_yn7gobx0r`, pushed: yes) at 2026-12-23T14:19:50.130Z
+- **AaKcy9x-Xg_YN7gobX0s** (`backend/engine/dna_generator.py` -> `nightshift/fix-aakcy9x-xg_yn7gobx0s`, pushed: yes) at 2026-12-23T14:25:37.921Z
+- **AaKcy9zCXg_YN7gobX05** (`backend/src/index.ts` -> `nightshift/fix-aakcy9zcxg_yn7gobx05`, pushed: yes) at 2026-12-23T14:32:48.912Z
+- **AaKcy9wpXg_YN7gobX0q** (`backend/tests/test-db.ts` -> `nightshift/fix-aakcy9wpxg_yn7gobx0q`, pushed: yes) at 2026-12-23T14:38:09.718Z
 
 ## Crash-Recovered & Resumed Issues
 - **AaKcy9yeXg_YN7gobX0y** (`backend/src/controllers/marketController.ts` -> `nightshift/fix-aakcy9yexg_yn7gobx0y`, pushed: yes) at 2026-12-22T09:26:31.891Z
 - **AaKcy90jXg_YN7gobX1q** (`frontend/src/components/portal/ParentInvitePortal.tsx` -> `nightshift/fix-aakcy90jxg_yn7gobx1q`, pushed: yes) at 2026-12-22T11:37:02.394Z
+- **AaKcy90RXg_YN7gobX1W** (`frontend/src/components/modules/OnboardingModule.tsx` -> `nightshift/fix-aakcy90rxg_yn7gobx1w`, pushed: yes) at 2026-12-23T09:05:21.723Z
 
 ## Failed / Reverted Issues
 - **AaKcy9zaXg_YN7gobX1I** (`frontend/src/components/modules/RoadmapModule.tsx`): Command failed: tirion --prompt Fix SonarQube issue AaKcy9zaXg_YN7gobX1I in frontend/src/components/modules/RoadmapModule.tsx around line 1646: Avoid non-native interactive elements. If using native HTML is not possible, add an appropriate role and support for tabbing, mouse, keyboard, and touch inp
@@ -68,7 +82,6 @@ SonarQube Project: `himanshu-1629_ALIGNX`
 - **AaKcy9zJXg_YN7gobX1B** (`backend/src/engine/scoringEngine.ts`): Command failed: tirion --prompt Fix SonarQube issue AaKcy9zJXg_YN7gobX1B in backend/src/engine/scoringEngine.ts around line 273: Prefer `Number.isNaN` over `isNaN`.. Make the smallest clean fix only in backend/src/engine/scoringEngine.ts. Do not touch .env, auth, security, or config files. Do not co
 - **AaKcy9zEXg_YN7gobX07** (`backend/src/validators/parentValidators.ts`): Command failed: tirion --prompt Fix SonarQube issue AaKcy9zEXg_YN7gobX07 in backend/src/validators/parentValidators.ts around line 36: Simplify this regular expression to reduce its runtime, as it has super-linear performance due to backtracking.. Make the smallest clean fix only in backend/src/vali
 - **AaKcy90oXg_YN7gobX1y** (`frontend/src/components/TrajectoryBifurcationInteractive.tsx`): Command failed: tirion --prompt Fix SonarQube issue AaKcy90oXg_YN7gobX1y in frontend/src/components/TrajectoryBifurcationInteractive.tsx around line 88: A form label must be associated with a control.. Make the smallest clean fix only in frontend/src/components/TrajectoryBifurcationInteractive.tsx. 
-- **AaKcy90RXg_YN7gobX1W** (`frontend/src/components/modules/OnboardingModule.tsx`): Command failed: tirion --prompt Fix SonarQube issue AaKcy90RXg_YN7gobX1W in frontend/src/components/modules/OnboardingModule.tsx around line 200: A form label must be associated with a control.. Make the smallest clean fix only in frontend/src/components/modules/OnboardingModule.tsx. Do not touch .e
 
 ## Skipped Issues (Risk Gatekeeper)
 - **AaKcy9yiXg_YN7gobX00** (`backend/src/controllers/parentController.ts`): Security issue (VULNERABILITY) left for human review
